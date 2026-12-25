@@ -84,7 +84,7 @@ function layoutTree(persons, byId) {
     u.x = x + (total - u.w) / 2;
     const years=u.members.map(m=>m.birth&&m.birth.year).filter(Boolean);
     const estYear=years.length?Math.min(...years):(2025-(Math.max(...u.members.map(m=>m.generation||1))-1)*28);
-    u.year=estYear; u.y=Math.max(0,(estYear-1720)*3);
+    u.year=estYear; u.y=Math.max(0,Math.floor((estYear-1700)/25))*112;
     let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
       + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
     for (const c of u.childUnits) {
@@ -144,7 +144,7 @@ function layoutTree(persons, byId) {
 
 function yearsLabel(p) {
   if (p.birth.year && p.death.year) return `${p.birth.year} – ${p.death.year}`;
-  if (p.birth.year) return `né en ${p.birth.year}`;
+  if (p.birth.year) return `${/^(Anna|Maria|Caterina|Nunzia|Grazia|Filomena|Pasqua|Nicolina|Annalisa|Paola|Palma|Cosima|Angela|Speramenthe|Antonietta|Agata|Célina|Juliette|Claire|Gilberte|Alphonsine|Rosalie)/.test(p.name)?"née":"né"} en ${p.birth.year}`;
   return "";
 }
 function wrapName(name) {
