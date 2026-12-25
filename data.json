@@ -22,7 +22,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "anna-vampo"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Mère d'Anna née Vampo, dit par Anna",
@@ -53,7 +55,11 @@
    ],
    "parentsUncertain": true,
    "parentLinkNote": "Enfant illégitime, père Pinto marié, nom Vampo de sa mère",
-   "childrenIds": [],
+   "childrenIds": [
+    "antonio-milito",
+    "speramenthe-milito",
+    "giovanni-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente. Épicerie confirmée par Clément, entreprise 2004-2010. Née d'une relation extra-conjugale entre Pinto, déjà marié avec enfants, et Maria Vampo, hérité du nom Vampo.",
@@ -86,7 +92,11 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "antonio-milito",
+    "speramenthe-milito",
+    "giovanni-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola.",
@@ -117,7 +127,9 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "anna-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Père d'Anna",
@@ -148,7 +160,9 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "aliyah"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Sœur d'Antonio",
@@ -176,7 +190,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "aliyah"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "",
@@ -207,7 +223,9 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "carla-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Frère d'Antonio",
@@ -235,7 +253,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "carla-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Épouse de Giovanni, ni la grand-mère ni la copine",
@@ -502,7 +522,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "anna-vampo"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Père d'Anna née Vampo, déjà marié avec des enfants, prénom inconnu, dit par Anna",
@@ -629,11 +651,955 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Tante d'Anna grand-mère, côté inconnu",
-   "childrenIds": [],
+   "childrenIds": [
+    "jean-pierre-vampo"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Tante d'Anna née Vampo, mère de Jean Pierre Vampo, dit par Clément",
    "sources": []
+  },
+  {
+   "id": "pietro-milito-nunzia",
+   "name": "Pietro Milito",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "nunzia-tramonte",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "caterina-milito-1818"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "nunzia-tramonte",
+   "name": "Nunzia Tramonte",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pietro-milito-nunzia",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "caterina-milito-1818"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère de Caterina Milito née 1818",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "caterina-milito-1818",
+   "name": "Caterina Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1818 Montemesola 🇮🇹",
+    "year": 1818,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "9 juin 1889 Tarente 🇮🇹",
+    "year": 1889,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "ciro-greco",
+   "parentIds": [
+    "pietro-milito-nunzia",
+    "nunzia-tramonte"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Pietro Milito et Nunzia Tramonte, indexée, non rattachée",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "ciro-greco",
+   "name": "Ciro Greco",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "caterina-milito-1818",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Conjoint de Caterina Milito 1818-1889",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "pietro-milito-grazia",
+   "name": "Pietro Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "grazia-sgobio",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "cosima-milito-1879",
+    "ciro-michele-milito-1880"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Pietro distinct, génération postérieure, père Cosima 1879 et Ciro Michele 1880, ne pas fusionner avec Pietro époux Nunzia",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "grazia-sgobio",
+   "name": "Grazia Sgobio",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pietro-milito-grazia",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "cosima-milito-1879",
+    "ciro-michele-milito-1880"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Cosima et Ciro Michele Milito",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "cosima-milito-1879",
+   "name": "Cosima Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1879 Montemesola 🇮🇹",
+    "year": 1879,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "30 déc. 1879 Tarente 🇮🇹",
+    "year": 1879,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille Pietro et Grazia, indexée",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "ciro-michele-milito-1880",
+   "name": "Ciro Michele Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "26 nov. 1880 Montemesola 🇮🇹",
+    "year": 1880,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "9 déc. 1880 Tarente 🇮🇹",
+    "year": 1880,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mort nourrisson, distinct des Michele ultérieurs",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "vito-milito-casarano",
+   "name": "Vito Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-casarano",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "belisario-milito-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père Belisario vers 1884, Montemesola",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "maria-casarano",
+   "name": "Maria Casarano",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vito-milito-casarano",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "belisario-milito-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Belisario Milito",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "belisario-milito-1884",
+   "name": "Belisario Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1884 Montemesola 🇮🇹",
+    "year": 1884,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "5 juill. 1885 Tarente 🇮🇹",
+    "year": 1885,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils Vito et Maria, homonyme éventuel dans groupe Michele-Pasqua non fusionné",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "michele-milito-pasqua",
+   "name": "Michele Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pasqua-ligorio",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "palma-rosa-milito-1893"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Michele XIXe siècle, distinct du frère d’Angelino, père Palma Rosa 1893",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-ligorio",
+   "name": "Pasqua Ligorio",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "michele-milito-pasqua",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "palma-rosa-milito-1893"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Palma Rosa Milito 1893",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "palma-rosa-milito-1893",
+   "name": "Palma Rosa Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1893 Montemesola 🇮🇹",
+    "year": 1893,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "25 sept. 1893 Tarente 🇮🇹",
+    "year": 1893,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-milito-pasqua",
+    "pasqua-ligorio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille Michele et Pasqua, indexée",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "cosimo-damiano-vampo",
+   "name": "Cosimo Damiano Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "agata-santa-cinieri",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "anna-leonarda-vampo-1887"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père Anna Leonarda née 1887 Tarente, non rattaché à Maria",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.givenName=Anna&q.givenName.exact=on&q.surname=Vampo&q.surname.exact=on&q.anyPlace=Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "agata-santa-cinieri",
+   "name": "Agata Santa Cinieri",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "cosimo-damiano-vampo",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "anna-leonarda-vampo-1887"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Anna Leonarda Vampo 1887",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.givenName=Anna&q.givenName.exact=on&q.surname=Vampo&q.surname.exact=on&q.anyPlace=Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "anna-leonarda-vampo-1887",
+   "name": "Anna Leonarda Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "18 nov. 1887 Tarente 🇮🇹",
+    "year": 1887,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cosimo-damiano-vampo",
+    "agata-santa-cinieri"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Indexée Tarente, distincte d’Anna grand-mère et d’Anna épouse Ciro Arcadio non établie",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.givenName=Anna&q.givenName.exact=on&q.surname=Vampo&q.surname.exact=on&q.anyPlace=Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "ciro-vampo-quaranta",
+   "name": "Ciro Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-carmela-quaranta",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "filomena-vampo-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père Filomena née 1891 Grottaglie, distinct Ciro jésuite né 1880",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "maria-carmela-quaranta",
+   "name": "Maria Carmela Quaranta",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "ciro-vampo-quaranta",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "filomena-vampo-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Filomena Vampo 1891",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "filomena-vampo-1891",
+   "name": "Filomena Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "20 avr. 1891 Grottaglie 🇮🇹",
+    "year": 1891,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "ciro-vampo-quaranta",
+    "maria-carmela-quaranta"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Indexée Grottaglie, non rattachée à Maria",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "ciro-vampo-jesuite-1880",
+   "name": "Ciro Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1880 Grottaglie 🇮🇹",
+    "year": 1880,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1970 Naples 🇮🇹",
+    "year": 1970,
+    "place": "Naples 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Jésuite, distinct du Ciro père de Filomena 1891",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-pinto-carriero",
+   "name": "Giuseppe Pinto",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-carriero",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "michele-pinto-1893"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père Michele Pinto né 1893 Grottaglie, lien père d’Anna non prouvé",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "maria-carriero",
+   "name": "Maria Carriero",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giuseppe-pinto-carriero",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "michele-pinto-1893"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère Michele Pinto 1893",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "michele-pinto-1893",
+   "name": "Michele Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "23 avr. 1893 Grottaglie 🇮🇹",
+    "year": 1893,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-carriero",
+    "maria-carriero"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Foyer Pinto Grottaglie indexé, non rattaché",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italie&count=100"
+    },
+    {
+     "label": "Antenati Archivio di Stato di Taranto 1809-1900",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
   }
  ],
  "stories": [],
