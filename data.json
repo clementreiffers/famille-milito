@@ -45,7 +45,7 @@
     "place": null,
     "actUrl": null
    },
-   "job": null,
+   "job": "Épicerie italienne « Aux Délices d'Italie »",
    "spouseId": "michele-milito",
    "parentIds": [
     "maria-vampo"
@@ -55,8 +55,13 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente.",
-   "sources": []
+   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente. Épicerie confirmée par Clément, entreprise 2004-2010.",
+   "sources": [
+    {
+     "label": "Vampo Milito Anna, Aux Délices d'Italie, 2004-2010",
+     "url": "https://www.verif.com/produits/VAMPO-MILITO-ANNA-478467764/"
+    }
+   ]
   },
   {
    "id": "michele-milito",
@@ -438,6 +443,39 @@
    "certainty": "famille",
    "notes": "",
    "sources": []
+  },
+  {
+   "id": "angelino-milito",
+   "name": "Angelino Milito",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "17 nov. 1946 Montemesola 🇮🇹",
+    "year": 1946,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "28 mai 2011 Lille",
+    "year": 2011,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Parent proche probable de Michele, même Montemesola, Lille",
+   "childrenIds": [],
+   "migration": "Montemesola → Lille",
+   "certainty": "hypothese",
+   "notes": "Dit possible par Clément, filiation non prouvée",
+   "sources": [
+    {
+     "label": "INSEE décès Angelino Milito",
+     "url": "https://www.deces-en-france.fr/resultats/19825303-milito-angelino"
+    }
+   ]
   }
  ],
  "stories": []
