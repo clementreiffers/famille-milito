@@ -2763,7 +2763,10 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "michele-milito",
+    "angelino-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna",
@@ -2791,7 +2794,10 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "michele-milito",
+    "angelino-milito"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna",
