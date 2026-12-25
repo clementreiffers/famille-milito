@@ -84,7 +84,7 @@ function layoutTree(persons, byId) {
     u.x = x + (total - u.w) / 2;
     const years=u.members.map(m=>m.birth&&m.birth.year).filter(Boolean);
     const estYear=years.length?Math.min(...years):(2025-u.depth*28);
-    u.year=estYear; u.y=Math.max(0,(estYear-1720)*4);
+    u.year=estYear; u.y=Math.max(0,(2030-estYear)*4);
     let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
       + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
     for (const c of u.childUnits) {
