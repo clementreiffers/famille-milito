@@ -429,7 +429,7 @@ function App() {
       window.matchMedia("(prefers-color-scheme: dark)").matches));
   const [selectedId, setSelectedId] = useState("anna-milito");
   const [showHelp, setShowHelp] = useState(() => { try { return !localStorage.getItem("aide-vues-centre"); } catch (e) { return true; } });
-  const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
+  const [mode, setMode] = useState(() => "fresque");
   const [highlightId, setHighlightId] = useState(null);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
   const [collapsed, setCollapsed] = useState(() => new Set());
