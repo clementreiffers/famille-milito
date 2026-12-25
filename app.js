@@ -335,8 +335,8 @@ function ThemeSwitch({ dark, onToggle }) {
 function FamilySelector({ family, onChange }) {
   const options = [
     ["milito", "Milito"],
-    ["gosteau", "Gosteau"],
-    ["brood", "Brood"],
+    
+    
     ["both", "Toutes"],
   ];
   return html`
@@ -353,7 +353,7 @@ function SearchBar({ persons, onSearch, onClear, hasPath }) {
   return html`
     <div className="search-bar">
       <label htmlFor="person-search">Prénom d'arrivée :</label>
-      <input id="person-search" list="person-list" placeholder="Ex. Clément, Gérard, Mathias…"
+      <input id="person-search" list="person-list" placeholder="Ex. Anna, Antonio, Michele…"
              autoComplete="off" value=${value}
              onChange=${(e) => { setValue(e.target.value); onSearch(e.target.value); }} />
       <datalist id="person-list">
@@ -468,15 +468,7 @@ function App() {
 
   const visiblePersons = data.persons.filter((p) => {
     if (family === "both") return true;
-    if (family === "gosteau")
-      return p.branch === "gosteau" || ["clement", "julien-milito"].includes(p.id)
-        || p.spouseId === "marie-claude-gosteau";
-    if (family === "brood")
-      return p.branch === "brood" || p.parentIds?.includes("rose-brood")
-        || ["denis", "geraldine", "jean-paul", "clement", "julien-milito",
-            "hanna-sabeg", "lina-sabeg", "apolline-milito", "arthur-milito", "baptiste-milito"].includes(p.id)
-        || p.spouseId === "marie-claire-brood";
-    return p.branch !== "gosteau" && p.branch !== "brood";
+    return true;
   });
   const byIdAll = Object.fromEntries(data.persons.map((p) => [p.id, p]));
   const hidden = new Set();
@@ -513,7 +505,7 @@ function App() {
     return { xml: new XMLSerializer().serializeToString(clone), w, h };
   };
   const saveBlob = (blob, ext) => {
-    const names = { milito: "milito", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
+    const names = { milito: "milito", both: "toutes-familles" };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.${ext}`;

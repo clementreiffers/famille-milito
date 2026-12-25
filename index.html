@@ -1,123 +1,29 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Famille Milito — arbre généalogique</title>
-  <meta name="description" content="Arbre généalogique de la famille Milito : du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique. Conjoints, enfants, pays d'immigration et sources.">
-  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famille Milito — arbre généalogique</title>
+<meta name="description" content="Arbre généalogique de la famille Milito, originaire des Pouilles, Grottaglie, arrivée en France.">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
 <body>
-  <header>
-    <h1>Famille Milito</h1>
-    <p class="tagline">Du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique.</p>
-    <p class="story">
-      La tradition familiale raconte une ferme brûlée par un éclair au Luxembourg, puis une famille
-      dispersée, dont une branche s'est installée près d'Auchel. Les liens en
-      <strong>pointillés avec un « ? »</strong> sont incertains.
-      Cliquez sur une personne pour le détail et toutes les sources qui la mentionnent.
-    </p>
-    <p class="journey">🇱🇺 Lentzweiler / Boevange, Luxembourg → 🇧🇪 Liège, Belgique → 🇫🇷 Auchel, Pas-de-Calais · 🇺🇸 et Chicago pour une branche</p>
-  </header>
-
-  <main>
-    <div id="root"></div>
-
-    <section class="storytelling tile">
-      <h2>Après l'incendie : un récit probable</h2>
-      <p class="story-note">Faits datés prouvés, enchaînements vraisemblables.</p>
-      <p>En août 1884, la maison du journalier Mathias Milito brûle à Uschler, près de Boxhorn.
-      Les journaux supposent un incendie volontaire ; la famille a retenu un éclair — sans doute
-      la pudeur plutôt que la honte. Ce foyer reste à Asselborn : une fille partira jusqu'à Chicago.</p>
-      <p>Son neveu Mathias, né en 1868 à Lentzweiler, prend la route de Liège et y épouse Célina Halleux
-      en 1892. Leurs enfants naissent à Liège, dont Mathieu Ferdinand en 1894. Avant 1919, Marie et
-      Mathieu gagnent les mines du bassin d'Auchel. La famille devient française, entre Auchel,
-      Lapugnoy et Calonne-Ricouart, jusqu'à Gérard, né à Calonne-Ricouart en 1942 et mort en décembre 2026 à 84 ans.</p>
-      <p>Les deux Mathias de Lentzweiler étaient frères : l'incendie de Boxhorn est bien une histoire de famille.</p>
-    </section>
-
-
-    <section class="tile press-tile">
-      <h2>L'incendie de Boxhorn dans la presse luxembourgeoise</h2>
-      <p class="story-note">Articles lus visuellement dans les journaux numérisés d'eLuxemburgensia (Bibliothèque nationale du Luxembourg).</p>
-      <p>Dans la nuit du 16 au 17 août 1884, vers 20 heures, la maison du journalier
-      <strong>Mathias Milito</strong>, au lieu-dit Uschler près de Boxhorn (commune d'Asselborn),
-      est détruite par le feu. Perte estimée à environ 700 francs, sans assurance.
-      Aucun éclair n'est mentionné : les journaux supposent un incendie mis par le propriétaire
-      lui-même, sur fond de troubles mentaux. C'est le seul incendie Milito réel retrouvé dans
-      la presse luxembourgeoise numérisée, et Mathias est le frère de l'ancêtre parti vers Liège.</p>
-      <ul>
-        <li><a href="https://viewer.eluxemburgensia.lu/ark:70795/h48x23zcx3/pages/3/articles/DIVL251" target="_blank" rel="noopener"><em>Luxemburger Zeitung</em>, 19 août 1884</a> — première mention, en allemand.</li>
-        <li><a href="https://viewer.eluxemburgensia.lu/ark:70795/g81stk/pages/2/articles/DTL90" target="_blank" rel="noopener"><em>L'Indépendance luxembourgeoise</em>, 20 août 1884</a> — récit en français, perte et absence d'assurance.</li>
-      </ul>
-      <p>Deux autres pistes ont été vérifiées et écartées : en 1897, un incendie de ferme par la
-      foudre à Perle concernait la veuve Patrin, pas un Milito ; en 1904, un Johann Milito II
-      arrêté à la frontière belge n'avait aucun lien avec un incendie. Dans les deux cas, la
-      recherche plein texte juxtaposait le nom et le feu dans la même colonne de journal.</p>
-    </section>
-
-    <section class="stories">
-      <h2 class="stories-title">Histoires de famille</h2>
-      <p class="story-note">Une histoire par tuile, d'après les actes et la presse d'époque. Le niveau de certitude est indiqué quand il n'est pas prouvé.</p>
-      <div class="stories-grid">
-        <article class="tile story-tile"><h3>🇱🇺 Deux frères prénommés Mathias</h3><p>Johann Milito et Margaretha Schwinden, journaliers à Lentzweiler, ont eu deux fils prénommés Mathias, nés en 1833 et 1849. L'aîné est l'ancêtre de la branche partie à Liège puis dans le Pas-de-Calais ; le cadet est celui dont la maison a brûlé à Uschler en 1884. Leurs actes de mariage, en 1859 et 1870, nomment les mêmes parents : c'est ce recoupement qui a prouvé le lien entre l'incendie de la tradition familiale et notre branche.</p></article>
-        <article class="tile story-tile"><h3>🇱🇺🇧🇪 Le colporteur devenu liégeois</h3><p>Mathias Milito, né en 1868 à Lentzweiler, fils d'un colporteur, quitte le Luxembourg pour Liège. Il y épouse Célina Halleux le 23 janvier 1892. Leurs six enfants naissent à Liège entre 1892 et 1906, dont Mathieu Ferdinand en 1894. Le « passage par la Belgique » raconté par la famille n'était pas un simple transit : la famille y a vécu au moins quatorze ans.</p></article>
-        <article class="tile story-tile"><h3>🇧🇪🇫🇷 De Liège aux mines d'Auchel</h3><p>Avant 1919, Marie et Mathieu Ferdinand Milito, nés à Liège, gagnent le bassin minier du Pas-de-Calais. Mathieu devient houilleur, s'installe dans le triangle Camblain-Châtelain, Lapugnoy, Calonne-Ricouart, et épouse Sidonie Beauprez. La famille, luxembourgeoise puis belge, devient française en une génération.</p></article>
-        <article class="tile story-tile"><h3>🇺🇸 Anna, de Boxhorn à Chicago</h3><p>Anna Maria Milito, née le 4 décembre 1879 à Boxhorn, fille de Mathias de l'incendie, émigre aux États-Unis. Elle meurt à Chicago le 7 septembre 1934, sous le nom d'Anna Mary Hansen, et est enterrée à Evergreen Park. Pendant que son cousin partait vers les mines françaises, elle traversait l'Atlantique.</p></article>
-        <article class="tile story-tile"><h3>🇺🇸 Deux frères dans le Michigan</h3><p>Pierre Milito, né en 1874, et son frère Wilhelm, né en 1879, fils de Mathias et Catherine Flesch, émigrent eux aussi. Tous deux finissent à Escanaba, dans le Michigan, et reposent au cimetière Holy Cross : Pierre y meurt en 1933, Wilhelm en 1963. La dispersion racontée par la famille a donc aussi eu une branche américaine.</p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Les mineurs résistants de Marles</h3><p>En juin 1944, cinq jours après le Débarquement, des mineurs Doolaeghe de Marles, famille alliée aux Milito, tentent de rejoindre le maquis du bois de Bourlon. Arrêtés le 11 juin, déportés par la procédure « NN » via Bruxelles et Cologne vers Flossenbürg, Gustave meurt à Dachau en mai 1945, après la libération, et Théodore sur la marche d'Hersbruck en avril 1945. <em>Parenté exacte avec Théodore Camille Doolaeghe non encore établie.</em></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Le coup de grisou de Divion, 1954</h3><p>Le 20 juin 1954, Fernand Brood meurt dans l'explosion de grisou de la fosse La Clarence, à Divion. Le livret de famille confirme Fernand Léon Eugène Brood, décédé avant le mariage de Marie-Claire en 1964, et Rose Emma Goudmetz, sa veuve présente et consentante. Le magazine municipal de Divion a publié en 2024 la liste des 10 morts, dont « Fernand Brood » : reste à confirmer par l'acte de décès, qui donnera son âge, sa naissance et ses parents, et la tombe de Rose, que la famille visite depuis toujours, peut-être à Divion.</p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Mineurs et ferblantiers à Onnaing</h3><p>Côté Gosteau, Victor est mineur à Onnaing vers 1860. Son fils Désiré Émile devient ferblantier puis zingueur, et son petit-fils Georges, né en 1897 rue du Petit Quesnoy, dessinateur industriel. En trois générations, la famille passe de la fosse à l'atelier, puis au bureau d'études.</p></article>
-        <article class="tile story-tile"><h3>🇩🇪 Une baptisée de Speicher</h3><p>Christine Lauterborn est baptisée le 11 novembre 1816 à Speicher, dans l'Eifel allemand, avant d'épouser Wilhelm Flesch au Luxembourg en 1837 et de mourir à Boevange-sur-Attert en 1901. Sa fille Catherine épousera Mathias Milito. Les racines de la famille plongent donc aussi de l'autre côté de la frontière allemande.</p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Gérard, l'homme aux mille métiers</h3><p>Gérard Milito, grand-père de la famille, né le 8 juin 1942 à Calonne-Ricouart et mort le 11 décembre 2026 à 84 ans, était connu localement pour avoir exercé mille métiers. <em>Dit par la famille ; aucune trace publique retrouvée pour l'instant.</em> Le livret de famille a tranché la grande question de l'arbre : son acte de mariage, le 4 avril 1964 à Auchel avec Marie Claire Hortense Brood, le dit fils d'Alphonse Mathieu Léopold Milito, né en 1901 à Liège, et de Marthe Marie Louise Portemont, décédée avant le mariage. Denis avait raison sur l'année 1901.</p></article>
-        <article class="tile story-tile"><h3>🇱🇺 Mathias retrouvé mort dans les prés, 1899</h3><p>Le <em>Luxemburger Wort</em> du 15 avril 1899 raconte qu'on a retrouvé, la veille au soir, le corps de Mathias Milito, ouvrier né à Lentzweiler et habitant Uschler, dans les prés de Boxhorn. Le journal parle d'une attaque et précise qu'il laisse une veuve et six enfants, le plus jeune âgé de 14 ans. C'est Mathias de l'incendie de 1884, quinze ans plus tard. <a href="https://viewer.eluxemburgensia.lu/ark:70795/ptb0pn/pages/3/articles/DTL45" target="_blank" rel="noopener">Article</a></p></article>
-        <article class="tile story-tile"><h3>🇱🇺 Heinrich blessé dans une mine de fer, 1898</h3><p>À Obercorn, en septembre 1898, des blocs de roche tombent dans une mine de fer : un mineur prussien est tué, et Heinrich Milito, 23 ans, de Lentzweiler, est grièvement blessé mais survit. Heinrich est le fils de Mathias d'Uschler, né en 1872. Avant les mines du Pas-de-Calais, la famille connaissait déjà la mine au Luxembourg. <a href="https://viewer.eluxemburgensia.lu/ark:70795/51qxkc/pages/3/articles/DTL46" target="_blank" rel="noopener">Article</a></p></article>
-        <article class="tile story-tile"><h3>🇱🇺 L'auberge Milito de Lentzweiler</h3><p>En 1907, une « bagarre capitale » éclate dans une auberge de Lentzweiler : un blessé part chez le médecin de Wiltz et le mobilier de l'aubergiste Milito est saccagé. Le « Café Milito » sert ensuite de repère dans les horaires d'autobus des années 1920, et en 1921 on cambriole l'étable de la veuve Milito, aubergiste, pour lui voler ses poules. <em>Quel Milito tenait le café ? À établir.</em> <a href="https://viewer.eluxemburgensia.lu/ark:70795/xh1xsv/pages/2/articles/DTL45" target="_blank" rel="noopener">Article 1907</a> · <a href="https://viewer.eluxemburgensia.lu/ark:70795/vwm9xk/pages/3/articles/DTL38" target="_blank" rel="noopener">Article 1921</a></p></article>
-        <article class="tile story-tile"><h3>🇱🇺 Trois maisons de journaliers brûlent à Rumlange, 1893</h3><p>En avril 1893, le feu détruit trois maisons contiguës de journaliers à Rumlange, commune d'Asselborn, dont celles de Wilhelm Milito-Gottfried et Johann Milito-Dengler. Toits de chaume, presque rien de sauvé, aucun assuré. Neuf ans après Uschler, un autre incendie Milito dans la même commune. <em>Parenté avec notre branche à établir.</em> <a href="https://viewer.eluxemburgensia.lu/ark:70795/ksjcqzr9mn/articles/DIVL95" target="_blank" rel="noopener">Article</a></p></article>
-        <article class="tile story-tile"><h3>🇱🇺 Les frères de Neumühle, braconniers et meurtrier</h3><p>Matthias Milito de Neumühle est décrit en 1906 comme un braconnier notoire, vivant avec son frère Johann de la charité des gens. En 1917, Johann tue son beau-frère Mehlen à coups de couteau de poche, lors d'une querelle pour le partage de la viande d'un porc mort ; il est condamné à cinq ans de réclusion. <em>Milito du même secteur, rattachement à notre branche non prouvé.</em> <a href="https://viewer.eluxemburgensia.lu/ark:70795/pv32mw/pages/2/articles/DTL45" target="_blank" rel="noopener">Article 1906</a> · <a href="https://viewer.eluxemburgensia.lu/ark:70795/jnh859/pages/2/articles/DTL36" target="_blank" rel="noopener">Procès 1918</a></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Mathias déjà mineur à Auchel en 1913</h3><p>La <em>Revue artésienne</em> du 20 mai 1913 signale l'accident de mine de Mathias Milito, 45 ans, demeurant à Auchel, ouvrier à la fosse n°5 des mines de Marles, blessé en abattant du charbon à 260 mètres de fond. 45 ans en 1913, c'est l'âge de Mathias né en 1868 à Lentzweiler, le père de Mathieu Ferdinand : la famille était donc déjà dans le bassin d'Auchel avant 1919, et le père y était mineur avant le fils. <a href="https://gallica.bnf.fr/ark:/12148/bd6t51627298r/f3.image" target="_blank" rel="noopener">Article</a></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Fernand Brood remplaçait un camarade</h3><p>Le dimanche 20 juin 1954, à 4h15, le grisou explose à la fosse La Clarence de Divion, à plus de 800 mètres de fond. Fernand Brood ne devait pas être là : il remplaçait un camarade qui n'avait pu prendre son service, lui qui ne descendait jamais le samedi soir mais toujours le dimanche. Enseveli sous l'éboulement avec Gustave Pauwels, son corps est dégagé le lundi après-midi. Bilan final : neuf morts. Le délégué mineur avait demandé l'arrêt du travail dans ce quartier dès le 11 juin. <a href="https://gallica.bnf.fr/ark:/12148/bpt6k4156079n/f5.image" target="_blank" rel="noopener">Libération, 21 juin 1954</a></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Sidonie, chaussée Brunehaut</h3><p>En novembre-décembre 1924, plusieurs journaux publient une liste de noms et d'adresses où figure « Mme Milito Sidonie, chaussée Brunehaut, à Camblain-Châtelain ». C'est l'adresse de la famille à cette date, sur l'ancienne voie romaine qui traverse le bassin minier. <a href="https://gallica.bnf.fr/ark:/12148/bpt6k4759805g/f7.image" target="_blank" rel="noopener">Le Grand écho du Nord, 1er décembre 1924</a></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Michel et Charles, faits divers à Lapugnoy</h3><p>En 1938, Michel Milito, 42 ans, manœuvre à Lapugnoy, écope de 100 francs d'amende pour un délit de chasse. En 1941, Charles Milito, 41 ans, voiturier à Lapugnoy, est visé par une plainte pour coup après une dispute, et soutient qu'on l'aurait menacé d'un rasoir. Charles, né vers 1899, correspond au frère de Mathieu Ferdinand né à Liège ; Michel, né vers 1896, pourrait être le Michel Mathieu né à Liège en 1895, jamais confirmé. <em>Identités probables, non prouvées.</em></p></article>
-        <article class="tile story-tile"><h3>🇫🇷 Les deux Christiane Goudmetz</h3><p>Correction familiale du 17 décembre 2026 : Christiane, demi-sœur de Marie-Claire, n'était finalement pas résistante. L'identification à Christiane Pruvost, autre nom Darras, déportée et internée de la Résistance, est retirée de l'arbre. La confusion vient de ce que le fils de Christiane a épousé une autre Christianne, devenue Christianne Goudmetz par mariage : deux femmes ont porté le même nom, la mère et sa belle-fille. <em>Dit par la famille ; parent commun avec Marie-Claire à préciser.</em></p></article>
-        <article class="tile story-tile"><h3>🇬🇧🇫🇷 William Broad, le Cornouaillais de Lucheux</h3><p>Le 16 octobre 1822, à Lucheux, <strong>William Broad</strong> épouse Marie Marguerite Pauchet. L'acte le dit né vers novembre 1791 en <strong>Cornouailles, en Angleterre</strong>, avec une autorisation venue de Londres, attestée par le lord-maire et visée par le consul général de France. Aucune naissance Broad à Lucheux avant lui : le nom arrive avec cet homme, et devient Brood en une génération. Son fils William, charpentier, épouse Célina Bethune à Humbercourt en 1846 ; leur fils Léon, né en 1851, est très probablement le père des sabotiers de Lucheux, dont Léon Fernand, père de Fernand, mineur tué à La Clarence en 1954. <em>La tante qui parlait de traces dans l'ouest de l'Angleterre avait raison.</em></p></article>
-      </div>
-    </section>
-
-    <section class="tile map-tile">
-      <h2>Les trajets, génération après génération</h2>
-      <p class="story-note">Trajets probables d'après les actes : chaque couleur est une génération.</p>
-      <div id="map"></div>
-      <div class="map-legend" id="map-legend"></div>
-    </section>
-
-    <section class="missing">
-      <h2>Le lien est établi</h2>
-      <p>
-        Les actes de mariage de 1859 et 1870 nomment les mêmes parents : <strong>Johann Milito et
-        Margaretha Schwinden</strong>, journaliers à Lentzweiler. Leurs fils <strong>Mathias, né en 1833</strong>
-        (ancêtre de la branche de Liège puis d'Auchel) et <strong>Mathias, né en 1849</strong> (dont la maison
-        d'Uschler a brûlé en 1884) étaient donc frères. Le trajet complet est documenté :
-        🇱🇺 Lentzweiler → 🇧🇪 Liège → 🇫🇷 Auchel.
-      </p>
-    </section>
-  </main>
-
-  <footer>
-    <p>Arbre construit à partir de sources publiques : presse luxembourgeoise numérisée (eLuxemburgensia),
-    fichier INSEE des décès, arbres généalogiques publics, archives du Pas-de-Calais.</p>
-    <p><a href="https://github.com/clementmilito/famille-milito">Code source et données sur GitHub</a> ·
-    <a href="https://github.com/clementmilito/famille-milito/blob/main/AGENTS.md">Méthodologie de recherche (AGENTS.md)</a></p>
-  </footer>
-
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/htm@3/dist/htm.umd.js"></script>
-  <script src="map.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<header>
+<h1>Famille Milito</h1>
+<p class="tagline">Des Pouilles à la France, autour de Grottaglie.</p>
+<p class="story">Famille originaire d'Italie du sud, principalement autour de Grottaglie, connue à certaines époques pour ses céramiques. Michele Milito et Anna née Vampo sont arrivés en France. Les prénoms se répètent d'une génération à l'autre, les dates peuvent varier de quelques années sur les papiers. Les liens en <strong>pointillés avec un « ? »</strong> sont incertains.</p>
+<p class="journey">🇮🇹 Grottaglie, Pouilles → 🇫🇷 France</p>
+</header>
+<main><div id="root"></div>
+<section class="storytelling tile"><h2>Histoires de famille</h2><p>Recherches en cours dans les registres italiens et français, noms Milito, Vampo et Pinto.</p></section>
+</main>
+<footer><p>Arbre construit à partir de la mémoire familiale et de sources publiques, certitudes distinguées.</p></footer>
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/htm@3/dist/htm.umd.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body></html>
