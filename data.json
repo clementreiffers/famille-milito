@@ -36,6 +36,41 @@
    ]
   },
   {
+   "id": "michele-milito",
+   "name": "Michele Milito",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "Montemesola 🇮🇹",
+    "year": null,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "anna-vampo",
+   "parentIds": [
+    "giovanni-milito-pere",
+    "speramenthe-mere-michele"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonio-milito",
+    "speramenthe-milito",
+    "giovanni-milito"
+   ],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola.",
+   "sources": []
+  },
+  {
    "id": "anna-vampo",
    "name": "Anna Milito née Vampo",
    "generation": 3,
@@ -175,41 +210,6 @@
    "migration": null,
    "certainty": "famille",
    "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026.",
-   "sources": []
-  },
-  {
-   "id": "michele-milito",
-   "name": "Michele Milito",
-   "generation": 3,
-   "branch": "milito",
-   "birth": {
-    "label": "Montemesola 🇮🇹",
-    "year": null,
-    "place": "Montemesola 🇮🇹",
-    "actUrl": null
-   },
-   "death": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "anna-vampo",
-   "parentIds": [
-    "giovanni-milito-pere",
-    "speramenthe-mere-michele"
-   ],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "antonio-milito",
-    "speramenthe-milito",
-    "giovanni-milito"
-   ],
-   "migration": null,
-   "certainty": "famille",
-   "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola.",
    "sources": []
   },
   {
