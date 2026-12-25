@@ -88,7 +88,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Né à Montemesola, Pouilles.",
+   "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola.",
    "sources": []
   },
   {
@@ -465,11 +465,11 @@
    "spouseId": null,
    "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": "Parent proche probable de Michele, même Montemesola, Lille",
+   "parentLinkNote": "Frère de Michele, dit par Anna",
    "childrenIds": [],
    "migration": "Montemesola → Lille",
-   "certainty": "hypothese",
-   "notes": "Dit possible par Clément, filiation non prouvée",
+   "certainty": "famille",
+   "notes": "Frère de Michele Milito, confirmé par Anna, né 1946 Montemesola, décédé 2011 Lille",
    "sources": [
     {
      "label": "INSEE décès Angelino Milito",
