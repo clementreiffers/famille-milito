@@ -2,7 +2,7 @@
  "persons": [
   {
    "id": "maria-vampo",
-   "name": "Maria",
+   "name": "Maria Vampo",
    "generation": 4,
    "branch": "milito",
    "birth": {
@@ -25,7 +25,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère d'Anna Vampo, dit par Clément",
+   "notes": "Mère d'Anna née Vampo, dit par Anna",
    "sources": []
   },
   {
@@ -48,14 +48,15 @@
    "job": "Épicerie italienne « Aux Délices d'Italie »",
    "spouseId": "michele-milito",
    "parentIds": [
-    "maria-vampo"
+    "maria-vampo",
+    "pinto-pere-anna"
    ],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentsUncertain": true,
+   "parentLinkNote": "Enfant illégitime, père Pinto marié, nom Vampo de sa mère",
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente. Épicerie confirmée par Clément, entreprise 2004-2010.",
+   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente. Épicerie confirmée par Clément, entreprise 2004-2010. Née d'une relation extra-conjugale entre Pinto, déjà marié avec enfants, et Maria Vampo, hérité du nom Vampo.",
    "sources": [
     {
      "label": "Vampo Milito Anna, Aux Délices d'Italie, 2004-2010",
@@ -476,6 +477,34 @@
      "url": "https://www.deces-en-france.fr/resultats/19825303-milito-angelino"
     }
    ]
+  },
+  {
+   "id": "pinto-pere-anna",
+   "name": "Pinto",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Père d'Anna née Vampo, déjà marié avec des enfants, prénom inconnu, dit par Anna",
+   "sources": []
   }
  ],
  "stories": []
