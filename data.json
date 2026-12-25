@@ -3228,6 +3228,39 @@
      "url": "https://deces.matchid.io/id/55yylQ8zzMOJ"
     }
    ]
+  },
+  {
+   "id": "pasquale-mannara-1919",
+   "name": "Pasquale Mannara",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": "20 sept. 1919 Montemesola 🇮🇹",
+    "year": 1919,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "24 mars 1993 La Tronche",
+    "year": 1993,
+    "place": "La Tronche",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché à la famille d'Anna, lien en hypothèse",
+   "childrenIds": [],
+   "migration": "Montemesola → France",
+   "certainty": "hypothese",
+   "notes": "Index INSEE relu le 25 déc. 2026, acte n°447 de 1993 à La Tronche : Mannara né à Montemesola comme les Mannara alliés aux Milito de Montemesola au XIXe siècle (Giuseppe Mannara époux d'Angela Raffaella Milito, en hypothèse), descendant possible en hypothèse seulement, aucun parent nommé dans l'index, non rattaché, homonymes séparés.",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID, nés à Montemesola",
+     "url": "https://deces.matchid.io/deces/api/v1/search?birthCity=Montemesola&size=100"
+    }
+   ]
   }
  ],
  "stories": [],
