@@ -76,6 +76,108 @@
    ]
   },
   {
+   "id": "angelino-milito",
+   "name": "Angelino Milito",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "17 nov. 1946 Montemesola 🇮🇹",
+    "year": 1946,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "28 mai 2011 Lille",
+    "year": 2011,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-pere",
+    "speramenthe-mere-michele"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": "Frère de Michele, dit par Anna",
+   "childrenIds": [],
+   "migration": "Montemesola → Lille",
+   "certainty": "famille",
+   "notes": "Frère de Michele Milito, confirmé par Anna. Index INSEE via MatchID relu le 25 déc. 2026 : acte de décès Lille 2011 n°1702 (le n°2767 noté un temps était erroné). L'acte nommera père et mère, rien demandé sans accord.",
+   "sources": [
+    {
+     "label": "INSEE décès Angelino Milito",
+     "url": "https://www.deces-en-france.fr/resultats/19825303-milito-angelino"
+    },
+    {
+     "label": "INSEE décès via MatchID, Angelino Milito",
+     "url": "https://deces.matchid.io/search?q=Angelino+Milito"
+    }
+   ]
+  },
+  {
+   "id": "giovanni-milito-pere",
+   "name": "Giovanni Milito",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "Pouilles 🇮🇹",
+    "year": null,
+    "place": "Pouilles 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "speramenthe-mere-michele",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "michele-milito",
+    "angelino-milito"
+   ],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément.",
+   "sources": []
+  },
+  {
+   "id": "speramenthe-mere-michele",
+   "name": "Speramenthe",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "Pouilles 🇮🇹",
+    "year": null,
+    "place": "Pouilles 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giovanni-milito-pere",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "michele-milito",
+    "angelino-milito"
+   ],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026.",
+   "sources": []
+  },
+  {
    "id": "michele-milito",
    "name": "Michele Milito",
    "generation": 3,
@@ -474,46 +576,6 @@
    "certainty": "famille",
    "notes": "",
    "sources": []
-  },
-  {
-   "id": "angelino-milito",
-   "name": "Angelino Milito",
-   "generation": 3,
-   "branch": "milito",
-   "birth": {
-    "label": "17 nov. 1946 Montemesola 🇮🇹",
-    "year": 1946,
-    "place": "Montemesola 🇮🇹",
-    "actUrl": null
-   },
-   "death": {
-    "label": "28 mai 2011 Lille",
-    "year": 2011,
-    "place": "Lille",
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": null,
-   "parentIds": [
-    "giovanni-milito-pere",
-    "speramenthe-mere-michele"
-   ],
-   "parentsUncertain": false,
-   "parentLinkNote": "Frère de Michele, dit par Anna",
-   "childrenIds": [],
-   "migration": "Montemesola → Lille",
-   "certainty": "famille",
-   "notes": "Frère de Michele Milito, confirmé par Anna. Index INSEE via MatchID relu le 25 déc. 2026 : acte de décès Lille 2011 n°1702 (le n°2767 noté un temps était erroné). L'acte nommera père et mère, rien demandé sans accord.",
-   "sources": [
-    {
-     "label": "INSEE décès Angelino Milito",
-     "url": "https://www.deces-en-france.fr/resultats/19825303-milito-angelino"
-    },
-    {
-     "label": "INSEE décès via MatchID, Angelino Milito",
-     "url": "https://deces.matchid.io/search?q=Angelino+Milito"
-    }
-   ]
   },
   {
    "id": "pinto-pere-anna",
@@ -2757,68 +2819,6 @@
      "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
     }
    ]
-  },
-  {
-   "id": "giovanni-milito-pere",
-   "name": "Giovanni Milito",
-   "generation": 4,
-   "branch": "milito",
-   "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": "Pouilles 🇮🇹",
-    "year": null,
-    "place": "Pouilles 🇮🇹",
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "speramenthe-mere-michele",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "michele-milito",
-    "angelino-milito"
-   ],
-   "migration": null,
-   "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément.",
-   "sources": []
-  },
-  {
-   "id": "speramenthe-mere-michele",
-   "name": "Speramenthe",
-   "generation": 4,
-   "branch": "milito",
-   "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": "Pouilles 🇮🇹",
-    "year": null,
-    "place": "Pouilles 🇮🇹",
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "giovanni-milito-pere",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "michele-milito",
-    "angelino-milito"
-   ],
-   "migration": null,
-   "certainty": "famille",
-   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026.",
-   "sources": []
   },
   {
    "id": "michel-vampo-1960",
