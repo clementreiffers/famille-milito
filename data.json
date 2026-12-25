@@ -507,5 +507,24 @@
    "sources": []
   }
  ],
- "stories": []
+ "stories": [],
+ "schemaVersion": 1,
+ "certaintyLevels": {
+  "prouve": {
+   "label": "Prouvé par les sources",
+   "color": "#2e7d32"
+  },
+  "probable": {
+   "label": "Probable",
+   "color": "#b97a0a"
+  },
+  "hypothese": {
+   "label": "Hypothèse à vérifier",
+   "color": "#8e24aa"
+  },
+  "famille": {
+   "label": "Dit par la famille",
+   "color": "#1565c0"
+  }
+ }
 }
