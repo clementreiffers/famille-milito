@@ -379,7 +379,7 @@ function FocusCard({ person, data, onSelect, main }) {
 
 function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
-  const person = byId[selectedId] || byId["clement"] || data.persons[0];
+  const person = byId[selectedId] || byId["anna-milito"] || data.persons[0];
   if (!person) return null;
   const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
                                                  onSelect=${onSelect} main=${main} />`;
@@ -427,7 +427,7 @@ function App() {
     document.documentElement.dataset.theme === "dark" ||
     (!document.documentElement.dataset.theme &&
       window.matchMedia("(prefers-color-scheme: dark)").matches));
-  const [selectedId, setSelectedId] = useState("clement");
+  const [selectedId, setSelectedId] = useState("anna-milito");
   const [showHelp, setShowHelp] = useState(() => { try { return !localStorage.getItem("aide-vues-centre"); } catch (e) { return true; } });
   const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
   const [highlightId, setHighlightId] = useState(null);
@@ -454,7 +454,7 @@ function App() {
     if (data) requestAnimationFrame(() => {
       const el = scrollRef.current;
       if (!el || !Tree.layout) return;
-      const focusId = Tree.layout.pos["clement"] ? "clement"
+      const focusId = Tree.layout.pos["anna-milito"] ? "anna-milito"
         : Object.keys(Tree.layout.pos)[0];
       const pos = Tree.layout.pos[focusId];
       const k = el.clientWidth < 700 ? 0.72 : 0.9;
