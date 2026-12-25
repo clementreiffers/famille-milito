@@ -34,9 +34,9 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": null,
+    "label": "Tarente 🇮🇹",
     "year": null,
-    "place": null,
+    "place": "Tarente 🇮🇹",
     "actUrl": null
    },
    "death": {
@@ -55,7 +55,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie",
+   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie Née à Tarente.",
    "sources": []
   },
   {
@@ -64,9 +64,9 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": null,
+    "label": "Montemesola 🇮🇹",
     "year": null,
-    "place": null,
+    "place": "Montemesola 🇮🇹",
     "actUrl": null
    },
    "death": {
@@ -83,7 +83,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "",
+   "notes": "Né à Montemesola, Pouilles.",
    "sources": []
   },
   {
