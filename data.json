@@ -3073,7 +3073,9 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Non rattaché, lien en hypothèse",
-   "childrenIds": [],
+   "childrenIds": [
+    "paola-pinto"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Maître céramiste de Grottaglie, enseignant à l'Istituto Statale d'Arte, décédé avant l'hommage de décembre 2026. Homonyme à garder séparé : aucun élément ne le relie à Maria Vampo ni au père Pinto d'Anna, Pinto étant fréquent dans la province de Tarente.",
@@ -3081,6 +3083,74 @@
     {
      "label": "Hommage à Domenico Pinto, Grottaglie, décembre 2026",
      "url": "https://www.newmediaeuropeanpress.eu/2026/12/03/il-natale-a-grottaglie-nel-cuore-della-ceramica/"
+    }
+   ]
+  },
+  {
+   "id": "paola-pinto",
+   "name": "Paola Pinto",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Céramiste à Grottaglie, gardienne de la bottega de son père",
+   "spouseId": null,
+   "parentIds": [
+    "domenico-pinto-ceramiste"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Filiation sourcée, rattachement à la famille d'Anna en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Domenico Pinto, maître céramiste de Grottaglie, son élève et collaboratrice ; elle garde la bottega historique sous le Castello Episcopio. Filiation d'après la presse locale, aucun élément ne la relie au père Pinto d'Anna née Vampo, homonymes séparés.",
+   "sources": [
+    {
+     "label": "Botteghe de Grottaglie, Domenico Pinto et sa fille Paola",
+     "url": "https://menafueco.studio/blogs/storie-mena-fueco/cosa-vedere-grottaglie-quartiere-ceramiche"
+    }
+   ]
+  },
+  {
+   "id": "salvatore-vampo-grottaglie",
+   "name": "Salvatore Vampo",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché à la famille d'Anna, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo de Grottaglie contemporain : pétitions au Sénat italien présentées les 11 déc. 2012 et 23 mai 2013 comme « Salvatore Vampo, di Grottaglie (Taranto) ». Noyau Vampo toujours présent à Grottaglie, aucun parent nommé, lien avec Maria Vampo en hypothèse seulement, non rattaché.",
+   "sources": [
+    {
+     "label": "Sénat italien, pétition n°1678 de Salvatore Vampo de Grottaglie, 2012",
+     "url": "https://www.senato.it/leg/16/BGT/Schede/docnonleg/24011.htm"
     }
    ]
   }
