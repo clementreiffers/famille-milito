@@ -505,6 +505,105 @@
    "certainty": "famille",
    "notes": "Père d'Anna née Vampo, déjà marié avec des enfants, prénom inconnu, dit par Anna",
    "sources": []
+  },
+  {
+   "id": "giovanni-vampo",
+   "name": "Giovanni Vampo",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1929 Matera 🇮🇹",
+    "year": 1929,
+    "place": "Matera 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "2000 Lille",
+    "year": 2000,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien avec Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lien avec Anna non prouvé",
+   "sources": [
+    {
+     "label": "INSEE décès",
+     "url": "https://www.deces-en-france.fr/resultats/14061739-vampo-giovanni"
+    }
+   ]
+  },
+  {
+   "id": "pietrino-vampo",
+   "name": "Pietrino Vampo",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1939 Italie 🇮🇹",
+    "year": 1939,
+    "place": "Italie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "2014 Lille",
+    "year": 2014,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien avec Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lien avec Anna non prouvé",
+   "sources": [
+    {
+     "label": "INSEE décès",
+     "url": "https://mesorigines.fr/deces/e4137bd9eeeafbdcdc43fc55f337ae56"
+    }
+   ]
+  },
+  {
+   "id": "palma-milito",
+   "name": "Palma Milito",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1932 Italie 🇮🇹",
+    "year": 1932,
+    "place": "Italie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1992 Lille",
+    "year": 1992,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien avec Michele non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lien avec Michele non prouvé",
+   "sources": [
+    {
+     "label": "INSEE décès",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-milito"
+    }
+   ]
   }
  ],
  "stories": [],
