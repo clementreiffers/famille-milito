@@ -89,7 +89,10 @@
    },
    "job": null,
    "spouseId": "anna-vampo",
-   "parentIds": [],
+   "parentIds": [
+    "giovanni-milito-pere",
+    "speramenthe-mere-michele"
+   ],
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
@@ -486,8 +489,11 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
-   "parentsUncertain": true,
+   "parentIds": [
+    "giovanni-milito-pere",
+    "speramenthe-mere-michele"
+   ],
+   "parentsUncertain": false,
    "parentLinkNote": "Frère de Michele, dit par Anna",
    "childrenIds": [],
    "migration": "Montemesola → Lille",
@@ -2734,6 +2740,62 @@
      "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
     }
    ]
+  },
+  {
+   "id": "giovanni-milito-pere",
+   "name": "Giovanni Milito",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "Pouilles 🇮🇹",
+    "year": null,
+    "place": "Pouilles 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "speramenthe-mere-michele",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna",
+   "sources": []
+  },
+  {
+   "id": "speramenthe-mere-michele",
+   "name": "Speramenthe",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "Pouilles 🇮🇹",
+    "year": null,
+    "place": "Pouilles 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giovanni-milito-pere",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna",
+   "sources": []
   }
  ],
  "stories": [],
