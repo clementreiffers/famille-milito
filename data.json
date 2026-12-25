@@ -498,7 +498,7 @@
    "childrenIds": [],
    "migration": "Montemesola → Lille",
    "certainty": "famille",
-   "notes": "Frère de Michele Milito, confirmé par Anna, né 1946 Montemesola, décédé 2011 Lille MatchID donne acte de décès n°2767, à confronter au n°1702 noté précédemment avant toute demande.",
+   "notes": "Frère de Michele Milito, confirmé par Anna. Index INSEE via MatchID relu le 25 déc. 2026 : acte de décès Lille 2011 n°1702 (le n°2767 noté un temps était erroné). L'acte nommera père et mère, rien demandé sans accord.",
    "sources": [
     {
      "label": "INSEE décès Angelino Milito",
@@ -546,13 +546,13 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": "1929 Matera 🇮🇹",
+    "label": "24 juin 1929 Matera 🇮🇹",
     "year": 1929,
     "place": "Matera 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": "2000 Lille",
+    "label": "11 déc. 2000 Lille",
     "year": 2000,
     "place": "Lille",
     "actUrl": null
@@ -565,11 +565,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Lien avec Anna non prouvé",
+   "notes": "Index INSEE, acte n°4024 de 2000. Lien avec Anna non prouvé.",
    "sources": [
     {
      "label": "INSEE décès",
      "url": "https://www.deces-en-france.fr/resultats/14061739-vampo-giovanni"
+    },
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampo&fuzzy=false&size=100"
     }
    ]
   },
@@ -579,13 +583,13 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": "1939 Italie 🇮🇹",
+    "label": "15 janv. 1939 San Vito dei Normanni 🇮🇹",
     "year": 1939,
-    "place": "Italie 🇮🇹",
+    "place": "San Vito dei Normanni 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": "2014 Lille",
+    "label": "8 août 2014 Lille",
     "year": 2014,
     "place": "Lille",
     "actUrl": null
@@ -598,11 +602,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Lien avec Anna non prouvé",
+   "notes": "Index INSEE, acte n°2451 de 2014, né à San Vito dei Normanni (Pouilles) et non simplement en Italie. Lien avec Anna non prouvé.",
    "sources": [
     {
      "label": "INSEE décès",
      "url": "https://mesorigines.fr/deces/e4137bd9eeeafbdcdc43fc55f337ae56"
+    },
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampo&fuzzy=false&size=100"
     }
    ]
   },
@@ -612,13 +620,13 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": "1932 Italie 🇮🇹",
+    "label": "6 août 1932 Montemesola 🇮🇹",
     "year": 1932,
-    "place": "Italie 🇮🇹",
+    "place": "Montemesola 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": "1992 Lille",
+    "label": "7 avr. 1992 Lille",
     "year": 1992,
     "place": "Lille",
     "actUrl": null
@@ -631,11 +639,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Lien avec Michele non prouvé",
+   "notes": "Née à Montemesola comme Michele et Angelino, décédée à Lille, acte n°01240 de 1992 (index INSEE). Sœur ou parente de Michele et Angelino en hypothèse, lien non prouvé, parents non nommés dans l'index.",
    "sources": [
     {
      "label": "INSEE décès",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-milito"
+    },
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Milito&birthCity=Montemesola&fuzzy=false&size=100"
     }
    ]
   },
@@ -698,7 +710,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte.",
+   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte. Relecture Geneanet peppecappe le 25 déc. 2026 : né en 1779, contadino, un seul enfant affiché Vito Michele Giuseppe 1817, aucun parent nommé ; les années 1788/1854 ici restent à confronter à l'acte, écart non tranché.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -743,7 +755,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère de Caterina Milito née 1818 Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte.",
+   "notes": "Mère de Caterina Milito née 1818 Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte. Relecture Geneanet le 25 déc. 2026 : née en 1786 d'après peppecappe, écart avec 1794 ici, à confronter à l'acte.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -2113,13 +2125,13 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": "23 oct. 1934 Grottaglie 🇮🇹",
+    "label": "9 déc. 1934 Grottaglie 🇮🇹",
     "year": 1934,
     "place": "Grottaglie 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": "2 janv. 2004 Saint-Étienne",
+    "label": "2 juin 2004 Saint-Étienne",
     "year": 2004,
     "place": "Saint-Étienne",
     "actUrl": null
@@ -2132,7 +2144,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Index INSEE des décès, acte n°20 de 2004. Lien avec Anna non prouvé, distinct de Ciro Vampo jésuite 1880-1970 et de Ciro époux de Maria Carmela Quaranta",
+   "notes": "Index INSEE relu le 25 déc. 2026 : né le 9 déc. 1934 à Grottaglie, décédé le 2 juin 2004 à Saint-Étienne, acte n°830 (dates corrigées). Lien avec Anna non prouvé, distinct de Ciro Vampo jésuite 1880-1970 et de Ciro époux de Maria Carmela Quaranta.",
    "sources": [
     {
      "label": "INSEE décès via MatchID, Ciro Vampo",
@@ -2146,13 +2158,13 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": "15 févr. 1928 Grottaglie 🇮🇹",
+    "label": "16 sept. 1928 Grottaglie 🇮🇹",
     "year": 1928,
     "place": "Grottaglie 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": "22 mars 1998 Lille",
+    "label": "26 mars 1998 Lille",
     "year": 1998,
     "place": "Lille",
     "actUrl": null
@@ -2165,7 +2177,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Index INSEE des décès, acte n°1400 de 1998. Lien avec Cosimo Alapide en hypothèse, nom rare, né à Grottaglie et décédé à Lille, parents non nommés dans l'index",
+   "notes": "Index INSEE relu le 25 déc. 2026 : né le 16 sept. 1928 à Grottaglie, décédé le 26 mars 1998 à Lille, acte n°01059 (dates et numéro corrigés). Seul Alapide du fichier INSEE des décès en France depuis 1970. Lien avec Cosimo Alapide en hypothèse, parents et conjoint non nommés dans l'index, son acte de décès les nommerait.",
    "sources": [
     {
      "label": "INSEE décès via MatchID, Vito Alapide",
@@ -2802,6 +2814,105 @@
    "certainty": "famille",
    "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna",
    "sources": []
+  },
+  {
+   "id": "michel-vampo-1960",
+   "name": "Michel Vampo",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": "1er févr. 1960 Saint-Étienne",
+    "year": 1960,
+    "place": "Saint-Étienne",
+    "actUrl": null
+   },
+   "death": {
+    "label": "28 nov. 2021 Saint-Priest-en-Jarez",
+    "year": 2021,
+    "place": "Saint-Priest-en-Jarez",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE, acte n°1447 de 2021. Né à Saint-Étienne où Ciro Vampo de Grottaglie est décédé en 2004 : fils de Ciro en hypothèse, non rattaché, parents non nommés dans l'index.",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampo&fuzzy=false&size=100"
+    }
+   ]
+  },
+  {
+   "id": "augusto-cesare-vampa-1940",
+   "name": "Augusto Cesare Vampa",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "20 juill. 1940 Tarente 🇮🇹",
+    "year": 1940,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "3 juill. 2009 Bobigny",
+    "year": 2009,
+    "place": "Bobigny",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE, acte n°374 de 2009. Variante Vampa, né à Tarente comme Anna née Vampo : parenté lointaine en hypothèse seulement, orthographe différente, non rattaché.",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampa&fuzzy=false&size=100"
+    }
+   ]
+  },
+  {
+   "id": "guglielmo-vampa-1948",
+   "name": "Guglielmo Vampa",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "18 janv. 1948 Tarente 🇮🇹",
+    "year": 1948,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "14 déc. 2019 Caen",
+    "year": 2019,
+    "place": "Caen",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE, acte n°3023 de 2019. Variante Vampa, né à Tarente : parenté lointaine en hypothèse seulement, orthographe différente, non rattaché, homonyme séparé d'Augusto Cesare Vampa.",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampa&fuzzy=false&size=100"
+    }
+   ]
   }
  ],
  "stories": [],
