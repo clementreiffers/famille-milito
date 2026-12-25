@@ -440,7 +440,7 @@ function App() {
   const scrollRef = useRef(null);
 
   useEffect(() => {
-    fetch("data.json")
+    fetch("data.json?v=" + Date.now())
       .then((r) => r.json())
       .then(setData);
   }, []);
