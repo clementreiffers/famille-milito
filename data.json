@@ -1,0 +1,444 @@
+{
+ "persons": [
+  {
+   "id": "maria-vampo",
+   "name": "Maria",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Mère d'Anna Vampo, dit par Clément",
+   "sources": []
+  },
+  {
+   "id": "anna-vampo",
+   "name": "Anna Milito née Vampo",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "michele-milito",
+   "parentIds": [
+    "maria-vampo"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Grand-mère d'Anna, arrivée en France avec Michele, originaire des Pouilles, Grottaglie",
+   "sources": []
+  },
+  {
+   "id": "michele-milito",
+   "name": "Michele Milito",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "anna-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  },
+  {
+   "id": "antonio-milito",
+   "name": "Antonio Milito",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-milito",
+    "anna-vampo"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Père d'Anna",
+   "sources": []
+  },
+  {
+   "id": "speramenthe-milito",
+   "name": "Speramenthe Milito",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "omar",
+   "parentIds": [
+    "michele-milito",
+    "anna-vampo"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Sœur d'Antonio",
+   "sources": []
+  },
+  {
+   "id": "omar",
+   "name": "Omar",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "speramenthe-milito",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  },
+  {
+   "id": "giovanni-milito",
+   "name": "Giovanni Milito",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "anna-milito-epouse-giovanni",
+   "parentIds": [
+    "michele-milito",
+    "anna-vampo"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Frère d'Antonio",
+   "sources": []
+  },
+  {
+   "id": "anna-milito-epouse-giovanni",
+   "name": "Anna Milito",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giovanni-milito",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Épouse de Giovanni, ni la grand-mère ni la copine",
+   "sources": []
+  },
+  {
+   "id": "anna-milito",
+   "name": "Anna Milito",
+   "generation": 1,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-milito"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Copine de Clément",
+   "sources": []
+  },
+  {
+   "id": "aliyah",
+   "name": "Aliyah",
+   "generation": 1,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "omar",
+    "speramenthe-milito"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  },
+  {
+   "id": "carla-milito",
+   "name": "Carla Milito",
+   "generation": 1,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito",
+    "anna-milito-epouse-giovanni"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  },
+  {
+   "id": "jean-pierre-vampo",
+   "name": "Jean Pierre Vampo",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "sylviane-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Cousin, place exacte inconnue",
+   "sources": []
+  },
+  {
+   "id": "sylviane-vampo",
+   "name": "Sylviane",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "jean-pierre-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  },
+  {
+   "id": "cosimo-alapide",
+   "name": "Cosimo Alapide",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "sylviane-de-landtsheer",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Cousin, place exacte inconnue",
+   "sources": []
+  },
+  {
+   "id": "sylviane-de-landtsheer",
+   "name": "Sylviane De Landtsheer",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "cosimo-alapide",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "",
+   "sources": []
+  }
+ ],
+ "stories": []
+}
