@@ -492,11 +492,15 @@
    "childrenIds": [],
    "migration": "Montemesola → Lille",
    "certainty": "famille",
-   "notes": "Frère de Michele Milito, confirmé par Anna, né 1946 Montemesola, décédé 2011 Lille",
+   "notes": "Frère de Michele Milito, confirmé par Anna, né 1946 Montemesola, décédé 2011 Lille MatchID donne acte de décès n°2767, à confronter au n°1702 noté précédemment avant toute demande.",
    "sources": [
     {
      "label": "INSEE décès Angelino Milito",
      "url": "https://www.deces-en-france.fr/resultats/19825303-milito-angelino"
+    },
+    {
+     "label": "INSEE décès via MatchID, Angelino Milito",
+     "url": "https://deces.matchid.io/search?q=Angelino+Milito"
     }
    ]
   },
@@ -665,15 +669,15 @@
    "generation": 8,
    "branch": "milito",
    "birth": {
-    "label": null,
-    "year": null,
+    "label": "1788",
+    "year": 1788,
     "place": null,
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "2 oct. 1854 Montemesola 🇮🇹",
+    "year": 1854,
+    "place": "Montemesola 🇮🇹",
     "actUrl": null
    },
    "job": null,
@@ -682,11 +686,13 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "caterina-milito-1818"
+    "caterina-milito-1818",
+    "vito-michele-giuseppe-milito-1817",
+    "grazia-milito-1831"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino",
+   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -695,6 +701,10 @@
     {
      "label": "Antenati Archivio di Stato di Taranto 1809-1900",
      "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    },
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=pietro"
     }
    ]
   },
@@ -704,14 +714,14 @@
    "generation": 8,
    "branch": "milito",
    "birth": {
-    "label": null,
-    "year": null,
+    "label": "1794",
+    "year": 1794,
     "place": null,
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
+    "label": "14 févr. 1869",
+    "year": 1869,
     "place": null,
     "actUrl": null
    },
@@ -721,11 +731,13 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "caterina-milito-1818"
+    "caterina-milito-1818",
+    "vito-michele-giuseppe-milito-1817",
+    "grazia-milito-1831"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère de Caterina Milito née 1818",
+   "notes": "Mère de Caterina Milito née 1818 Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -734,6 +746,10 @@
     {
      "label": "Antenati Archivio di Stato di Taranto 1809-1900",
      "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    },
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=pietro"
     }
    ]
   },
@@ -1598,6 +1614,1124 @@
     {
      "label": "Antenati Archivio di Stato di Taranto 1809-1900",
      "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    }
+   ]
+  },
+  {
+   "id": "vito-michele-giuseppe-milito-1817",
+   "name": "Vito Michele Giuseppe Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "17 sept. 1817 Montemesola 🇮🇹",
+    "year": 1817,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "caterina-interno",
+   "parentIds": [
+    "pietro-milito-nunzia",
+    "nunzia-tramonte"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [
+    "angela-raffaella-milito-1845",
+    "nunzia-milito-1849",
+    "pietro-milito-1852"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Pietro Milito et Nunzia Tramonte d'après arbre Geneanet sans source, frère de Caterina 1818, non rattaché à Michele et Angelino",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=vito+michele+giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "caterina-interno-1818",
+   "name": "Caterina Interno'",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1818",
+    "year": 1818,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vito-michele-giuseppe-milito-1817",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "angela-raffaella-milito-1845",
+    "nunzia-milito-1849",
+    "pietro-milito-1852"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Vito Michele Giuseppe Milito d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=vito+michele+giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "angela-raffaella-milito-1845",
+   "name": "Angela Raffaella Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "15 juin 1845 Montemesola 🇮🇹",
+    "year": 1845,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "6 juin 1880 Montemesola 🇮🇹",
+    "year": 1880,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giuseppe-mannara-1839",
+   "parentIds": [
+    "vito-michele-giuseppe-milito-1817",
+    "caterina-interno-1818"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [
+    "caterina-mannara-1866",
+    "maria-mannara-1868",
+    "nunzia-mannara-1870",
+    "giuseppe-mannara-1873",
+    "filomena-mannara-1875",
+    "vincenzo-mannara-1877"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Vito Michele Giuseppe Milito et Caterina Interno' d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-mannara-1839",
+   "name": "Giuseppe Giovanni Battista Mannara",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1839",
+    "year": 1839,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1879",
+    "year": 1879,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "angela-raffaella-milito-1845",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "caterina-mannara-1866",
+    "maria-mannara-1868",
+    "nunzia-mannara-1870",
+    "giuseppe-mannara-1873",
+    "filomena-mannara-1875",
+    "vincenzo-mannara-1877"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux d'Angela Raffaella Milito d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "nunzia-milito-1849",
+   "name": "Nunzia Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1849 Montemesola 🇮🇹",
+    "year": 1849,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-michele-giuseppe-milito-1817",
+    "caterina-interno-1818"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Vito Michele Giuseppe Milito et Caterina Interno' d'après arbre Geneanet sans source, prénom répété",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=vito+michele+giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "pietro-milito-1852",
+   "name": "Pietro Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1852 Montemesola 🇮🇹",
+    "year": 1852,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-michele-giuseppe-milito-1817",
+    "caterina-interno-1818"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Vito Michele Giuseppe Milito et Caterina Interno' d'après arbre Geneanet sans source, homonyme de son grand-père, ne pas fusionner avec les autres Pietro",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=vito+michele+giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "grazia-milito-1831",
+   "name": "Grazia Milito",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1831 Montemesola 🇮🇹",
+    "year": 1831,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-nunzia",
+    "nunzia-tramonte"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Pietro Milito et Nunzia Tramonte d'après arbre Geneanet sans source, sœur de Caterina 1818 et Vito Michele Giuseppe 1817",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=pietro"
+    }
+   ]
+  },
+  {
+   "id": "caterina-mannara-1866",
+   "name": "Caterina Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1866 Montemesola 🇮🇹",
+    "year": 1866,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "maria-mannara-1868",
+   "name": "Maria Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1868 Montemesola 🇮🇹",
+    "year": 1868,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "nunzia-mannara-1870",
+   "name": "Nunzia Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1870 Montemesola 🇮🇹",
+    "year": 1870,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-mannara-1873",
+   "name": "Giuseppe Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1873 Montemesola 🇮🇹",
+    "year": 1873,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "filomena-mannara-1875",
+   "name": "Filomena Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1875 Montemesola 🇮🇹",
+    "year": 1875,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "vincenzo-mannara-1877",
+   "name": "Vincenzo Mannara",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1877 Montemesola 🇮🇹",
+    "year": 1877,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-mannara-1839",
+    "angela-raffaella-milito-1845"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant d'Angela Raffaella Milito et Giuseppe Mannara d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/peppecappe?lang=fr&n=milito&p=angela+raffaella"
+    }
+   ]
+  },
+  {
+   "id": "ciro-vampo-1934",
+   "name": "Ciro Vampo",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "23 oct. 1934 Grottaglie 🇮🇹",
+    "year": 1934,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "2 janv. 2004 Saint-Étienne",
+    "year": 2004,
+    "place": "Saint-Étienne",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE des décès, acte n°20 de 2004. Lien avec Anna non prouvé, distinct de Ciro Vampo jésuite 1880-1970 et de Ciro époux de Maria Carmela Quaranta",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID, Ciro Vampo",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampo&birthCity=Grottaglie&size=100"
+    }
+   ]
+  },
+  {
+   "id": "vito-alapide-1928",
+   "name": "Vito Alapide",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "15 févr. 1928 Grottaglie 🇮🇹",
+    "year": 1928,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "22 mars 1998 Lille",
+    "year": 1998,
+    "place": "Lille",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE des décès, acte n°1400 de 1998. Lien avec Cosimo Alapide en hypothèse, nom rare, né à Grottaglie et décédé à Lille, parents non nommés dans l'index",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID, Vito Alapide",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Alapide&birthCity=Grottaglie&size=100"
+    }
+   ]
+  },
+  {
+   "id": "carlo-vampo-1700",
+   "name": "Carlo Vampo",
+   "generation": 11,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1700 Grottaglie 🇮🇹",
+    "year": 1700,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-giuseppa-pignatelli-1700",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "pasqua-vampo-1730"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/mtflagrotta?lang=fr&n=vampo&p=pasqua"
+    }
+   ]
+  },
+  {
+   "id": "maria-giuseppa-pignatelli-1700",
+   "name": "Maria Giuseppa Pignatelli",
+   "generation": 11,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1700 Grottaglie 🇮🇹",
+    "year": 1700,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "carlo-vampo-1700",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "pasqua-vampo-1730"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/mtflagrotta?lang=fr&n=vampo&p=pasqua"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-vampo-1730",
+   "name": "Pasqua Vampo",
+   "generation": 10,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1730 Grottaglie 🇮🇹",
+    "year": 1730,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "donato-fedele-raguso-1730",
+   "parentIds": [
+    "carlo-vampo-1700",
+    "maria-giuseppa-pignatelli-1700"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Carlo Vampo et Maria Giuseppa Pignatelli, épouse de Donato Fedele Raguso, d'après arbre Geneanet sans source, non rattachée à Maria Vampo",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/mtflagrotta?lang=fr&n=vampo&p=pasqua"
+    }
+   ]
+  },
+  {
+   "id": "donato-fedele-raguso-1730",
+   "name": "Donato Fedele Raguso",
+   "generation": 10,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1730 Grottaglie 🇮🇹",
+    "year": 1730,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pasqua-vampo-1730",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Pasqua Vampo d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/mtflagrotta?lang=fr&n=vampo&p=pasqua"
+    }
+   ]
+  },
+  {
+   "id": "nicolina-vampo-1760",
+   "name": "Nicolina Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1760 Grottaglie 🇮🇹",
+    "year": 1760,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-greco",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo ancien de Grottaglie d'après résultats d'arbres Geneanet sans source, date approximative, non rattaché, homonymes séparés",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "vito-antonio-vampo-1764",
+   "name": "Vito Antonio Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1764 Grottaglie 🇮🇹",
+    "year": 1764,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo ancien de Grottaglie d'après résultats d'arbres Geneanet sans source, date approximative, non rattaché, homonymes séparés",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "domenico-vampo-1768",
+   "name": "Domenico Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1768 Grottaglie 🇮🇹",
+    "year": 1768,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo ancien de Grottaglie d'après résultats d'arbres Geneanet sans source, date approximative, non rattaché, homonymes séparés",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "angelo-vampo-1784",
+   "name": "Angelo Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1784 Grottaglie 🇮🇹",
+    "year": 1784,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo ancien de Grottaglie d'après résultats d'arbres Geneanet sans source, date approximative, non rattaché, homonymes séparés",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "domenico-antonio-vampo-1794",
+   "name": "Domenico Antonio Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1794 Grottaglie 🇮🇹",
+    "year": 1794,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Vampo ancien de Grottaglie d'après résultats d'arbres Geneanet sans source, date approximative, non rattaché, homonymes séparés",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "francesco-greco",
+   "name": "Francesco Greco",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "nicolina-vampo-1760",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Nicolina Vampo d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Vampo&go=1"
+    }
+   ]
+  },
+  {
+   "id": "cosimo-pinto-1879",
+   "name": "Cosimo Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1879 Grottaglie 🇮🇹",
+    "year": 1879,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Pinto de Grottaglie d'après arbre Geneanet sans source, parents non lus, lien avec le père Pinto d'Anna non prouvé",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://gw.geneanet.org/enaphets?lang=fr&n=pinto&p=cosimo"
+    }
+   ]
+  },
+  {
+   "id": "ciro-giovanni-pinto",
+   "name": "Ciro Giovanni Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Marié le 5 févr. 1907 à Acquaviva delle Fonti d'après arbre Geneanet sans source, événement rattaché à Grottaglie dans la recherche, conjoint non affiché, lien non prouvé",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Pinto&place__0__=Grottaglie&go=1"
+    }
+   ]
+  },
+  {
+   "id": "vito-lapide-1814",
+   "name": "Vito Lapide",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1814 Grottaglie 🇮🇹",
+    "year": 1814,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-domenica-delia",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Variante Lapide à Grottaglie d'après arbre Geneanet sans source, lien avec Alapide non prouvé",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
+    }
+   ]
+  },
+  {
+   "id": "maria-domenica-delia",
+   "name": "Maria Domenica D'Elia",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vito-lapide-1814",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Vito Lapide d'après arbre Geneanet sans source",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
+    }
+   ]
+  },
+  {
+   "id": "grazia-lapide-1843",
+   "name": "Grazia Lapide",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1843 Grottaglie 🇮🇹",
+    "year": 1843,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lapide de Grottaglie d'après arbre Geneanet sans source, parents non nommés, non rattaché aux autres Lapide ni à Cosimo Alapide",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
+    }
+   ]
+  },
+  {
+   "id": "palma-lapide-1861",
+   "name": "Palma Lapide",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1861 Grottaglie 🇮🇹",
+    "year": 1861,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lapide de Grottaglie d'après arbre Geneanet sans source, parents non nommés, non rattaché aux autres Lapide ni à Cosimo Alapide",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
+    }
+   ]
+  },
+  {
+   "id": "giovanni-lapide-1877",
+   "name": "Giovanni Lapide",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1877 Grottaglie 🇮🇹",
+    "year": 1877,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lapide de Grottaglie d'après arbre Geneanet sans source, parents non nommés, non rattaché aux autres Lapide ni à Cosimo Alapide",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
+     "url": "https://www.geneanet.org/fonds/individus/?nom=Lapide&place__0__=Grottaglie&go=1"
     }
    ]
   }
