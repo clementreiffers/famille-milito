@@ -178,8 +178,17 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément.",
-   "sources": []
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir).",
+   "sources": [
+    {
+     "label": "Antenati, Archivio di Stato di Taranto, listes de leva 1868-1948",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-taranto/"
+    },
+    {
+     "label": "Antenati, Archivio di Stato di Lecce, ruoli matricolari 1844-1925",
+     "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-lecce"
+    }
+   ]
   },
   {
    "id": "speramenthe-mere-michele",
@@ -209,7 +218,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026.",
+   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026. Prénom Speramenthe : 0 occurrence dans tout le fichier INSEE des décès interrogé le 25 déc. 2026, et 0 avec Milito/Vampo/Pinto/Alapide pour Speranza et Speranzina.",
    "sources": []
   },
   {
@@ -3151,6 +3160,72 @@
     {
      "label": "Sénat italien, pétition n°1678 de Salvatore Vampo de Grottaglie, 2012",
      "url": "https://www.senato.it/leg/16/BGT/Schede/docnonleg/24011.htm"
+    }
+   ]
+  },
+  {
+   "id": "maria-pinto-1935",
+   "name": "Maria Pinto",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1935 Grottaglie 🇮🇹",
+    "year": 1935,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattachée à la famille d'Anna, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Pinto née à Grottaglie en 1935, citée dans la Gazzetta Ufficiale du 12 janv. 2004 (indemnités d'expropriation Grottaglie-Brindisi), sans parent ni conjoint nommé. Génération compatible avec la famille du père Pinto d'Anna née Vampo, lien en hypothèse seulement, non rattachée, homonymes séparés.",
+   "sources": [
+    {
+     "label": "Gazzetta Ufficiale 12 janv. 2004, Maria Pinto née à Grottaglie en 1935",
+     "url": "https://www.gazzettaufficiale.it/atto/parte_seconda/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2004-01-12&atto.codiceRedazionale=C-222"
+    }
+   ]
+  },
+  {
+   "id": "alfredo-vampa-1921",
+   "name": "Alfredo Vampa",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": "18 sept. 1921 Trieste 🇮🇹",
+    "year": 1921,
+    "place": "Trieste 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "9 mai 1993 Bobigny",
+    "year": 1993,
+    "place": "Bobigny",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché à la famille d'Anna, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Index INSEE, acte n°00353 de 1993. Vampa né à Trieste, hors des Pouilles, décédé à Bobigny comme Augusto Cesare Vampa né à Tarente : voisinage en hypothèse seulement, aucun lien nommé, non rattaché, homonyme séparé.",
+   "sources": [
+    {
+     "label": "INSEE décès via MatchID, Alfredo Vampa",
+     "url": "https://deces.matchid.io/id/55yylQ8zzMOJ"
     }
    ]
   }
