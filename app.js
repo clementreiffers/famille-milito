@@ -84,7 +84,7 @@ function layoutTree(persons, byId) {
     u.x = x + (total - u.w) / 2;
     const years=u.members.map(m=>m.birth&&m.birth.year).filter(Boolean);
     const estYear=years.length?Math.min(...years):(2025-u.depth*28);
-    u.year=estYear; u.y=Math.max(0,(2030-estYear)*4);
+    u.year=estYear; u.y=Math.max(0,(estYear-1720)*3);
     let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
       + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
     for (const c of u.childUnits) {
@@ -218,7 +218,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
   // La descente part du point de jonction du couple (milieu de la hauteur),
   // entre les deux cases ; pour un parent seul, du bas de sa case.
   const yTop = unit.members.length === 2 ? unit.y + NODE_H / 2 : unit.y + NODE_H;
-  const yBus = unit.y - 22 - (family.busLevel || 0) * 20;
+  const yBus = unit.y + NODE_H + 22 + (family.busLevel || 0) * 20;
   const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
   const xMin = Math.min(cx, ...childCenters);
   const xMax = Math.max(cx, ...childCenters);
@@ -238,7 +238,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
       })}
       ${children.map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
-        const y2 = pos[c.id].y + NODE_H;
+        const y2 = pos[c.id].y;
         const onPath = pathIds.has(c.id);
         const stroke = onPath ? "#e91e63" : line;
         return html`
@@ -246,10 +246,10 @@ function FamilyBus({ family, pos, dark, pathIds }) {
             <path d=${`M ${x2} ${yBus} V ${y2}`} stroke=${stroke}
                   strokeWidth=${onPath ? 5 : 1.6}
                   strokeDasharray=${c.parentsUncertain ? "6 5" : "none"} />
-            <path d=${`M ${x2 - 5} ${y2 + 9} L ${x2 + 5} ${y2 + 9} L ${x2} ${y2} Z`}
+            <path d=${`M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z`}
                   fill=${stroke} stroke="none" />
             ${c.parentsUncertain && html`
-              <text x=${x2 + 8} y=${yBus - 6} fontSize="15" fontWeight="700"
+              <text x=${x2 + 8} y=${yBus + 16} fontSize="15" fontWeight="700"
                     fill="#b97a0a" stroke="none">?</text>`}
           </g>`;
       })}
