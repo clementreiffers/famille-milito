@@ -27,8 +27,13 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère d'Anna née Vampo, dit par Anna",
-   "sources": []
+   "notes": "Mère d'Anna née Vampo, dit par Anna Piste en hypothèse : Vampo figure parmi les cognomi arbëreshë (italo-albanais) de San Marzano di San Giuseppe, près de Grottaglie, avec mention « trasferitosi o estinto » ; chercher aussi les Vampo anciens à San Marzano, aucun lien prouvé avec Maria.",
+   "sources": [
+    {
+     "label": "Cognomi arbëreshë de San Marzano di San Giuseppe, Vampo",
+     "url": "http://www.mondoarberesh.altervista.org/038.html"
+    }
+   ]
   },
   {
    "id": "anna-vampo",
@@ -2781,7 +2786,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément.",
    "sources": []
   },
   {
@@ -2812,7 +2817,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna",
+   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026.",
    "sources": []
   },
   {
@@ -2911,6 +2916,171 @@
     {
      "label": "INSEE décès via MatchID",
      "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Vampa&fuzzy=false&size=100"
+    }
+   ]
+  },
+  {
+   "id": "francesco-paolo-alapide-1924",
+   "name": "Francesco Paolo Alapide",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1924 Grottaglie 🇮🇹",
+    "year": 1924,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Journaliste",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Recueil biographique local Grottagliesi – XX secolo : né en 1924, journaliste dès les années 1940, directeur de publications locales de Grottaglie. Contemporain de Vito Alapide né en 1928 à Grottaglie : frère, cousin ou homonyme du même noyau local, lien non prouvé, acte de naissance non lu.",
+   "sources": [
+    {
+     "label": "Grottagliesi – XX secolo, Francesco Paolo Alapide",
+     "url": "http://it.scribd.com/doc/18374646/Grottagliesi-XX-secolo"
+    }
+   ]
+  },
+  {
+   "id": "leonardo-alapide-1944",
+   "name": "Leonardo Alapide",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "1944 Grottaglie 🇮🇹",
+    "year": 1944,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Comptable, réviseur légal",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Gazzetta Ufficiale 2022 : né en 1944 à Grottaglie, réviseur légal. Génération suivante par rapport à Francesco Paolo (1924) et Vito (1928) Alapide : fils, neveu ou cousin non démontré, aucun parent nommé dans les sources vues.",
+   "sources": [
+    {
+     "label": "Gazzetta Ufficiale, liste des réviseurs légaux 2022",
+     "url": "https://www.gazzettaufficiale.it/do/atto/concorsi/caricaPdf?cdimg=22E07987999901001&dgu=2022-06-28&art.dataPubblicazioneGazzetta=2022-06-28&art.codiceRedazionale=22E07987&art.num=9999&art.tiposerie=S4"
+    }
+   ]
+  },
+  {
+   "id": "dominique-alapide-1960",
+   "name": "Dominique Alapide",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": "1960",
+    "year": 1960,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Artisan du bâtiment, Lille puis Wavrin",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Registre public d'entreprise : entrepreneur individuel né en 1960, ancien établissement à Lille, établissement principal à Wavrin. Âge compatible avec un fils de Vito Alapide (1928-1998), mais simple compatibilité chronologique : lien avec Cosimo et Vito en hypothèse, non rattaché.",
+   "sources": [
+    {
+     "label": "INPI, entreprise Dominique Alapide",
+     "url": "https://data.inpi.fr/entreprises/503374357"
+    }
+   ]
+  },
+  {
+   "id": "annalisa-alapide-1973",
+   "name": "Annalisa Alapide",
+   "generation": 2,
+   "branch": "milito",
+   "birth": {
+    "label": "1973 Grottaglie 🇮🇹",
+    "year": 1973,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Réviseure légale, experte près le tribunal de Tarente",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Listes officielles des réviseurs légaux : née en 1973 à Grottaglie. Descendante possible du noyau Alapide de Grottaglie, aucun parent nommé dans les sources vues, lien non prouvé.",
+   "sources": [
+    {
+     "label": "Gazzetta Ufficiale, liste des réviseurs légaux 2022",
+     "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaArticolo?art.versione=1&art.idGruppo=0&art.codiceRedazionale=22E08801&art.idArticolo=9999&art.idSottoArticolo=1&art.dataPubblicazioneGazzetta=2022-07-15&art.progressivo=0"
+    }
+   ]
+  },
+  {
+   "id": "domenico-pinto-ceramiste",
+   "name": "Domenico Pinto",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "avant déc. 2026",
+    "year": 2026,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Maître céramiste de Grottaglie",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Maître céramiste de Grottaglie, enseignant à l'Istituto Statale d'Arte, décédé avant l'hommage de décembre 2026. Homonyme à garder séparé : aucun élément ne le relie à Maria Vampo ni au père Pinto d'Anna, Pinto étant fréquent dans la province de Tarente.",
+   "sources": [
+    {
+     "label": "Hommage à Domenico Pinto, Grottaglie, décembre 2026",
+     "url": "https://www.newmediaeuropeanpress.eu/2026/12/03/il-natale-a-grottaglie-nel-cuore-della-ceramica/"
     }
    ]
   }
