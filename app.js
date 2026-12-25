@@ -308,6 +308,7 @@ function DetailPanel({ data, personId, onSelect }) {
       ${p.birth.label && html`<p>🎂 <strong>Naissance :</strong> ${p.birth.label}</p>`}
       ${p.death.label && html`<p>✝️ <strong>Décès :</strong> ${p.death.label}</p>`}
       ${p.job && html`<p>⚒️ <strong>Métier :</strong> ${p.job}</p>`}
+      <div className="focus-row">${card(person, true)}</div>
       ${spouse && html`<p>💍 <strong>Conjoint :</strong> ${link(spouse)}</p>`}
       ${parents.length > 0 && html`
         <p>👨‍👩‍👧 <strong>Parents${p.parentsUncertain ? " (incertains ?)" : ""} :</strong>
@@ -405,8 +406,7 @@ function FocusView({ data, selectedId, onSelect }) {
   const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
   return html`
     <div className="focus-view">
-      <p className="focus-hint">Touchez un nom pour recentrer l'arbre sur cette personne.</p>
-      <div className="focus-row">${card(person, true)}</div>
+      <p className="focus-hint">Ancêtres en haut, enfants en bas.</p>
       ${parents.length > 0 && html`
         <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
         <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>
@@ -415,6 +415,7 @@ function FocusView({ data, selectedId, onSelect }) {
             <h3 className="focus-title">${i === 0 ? "Côté paternel" : "Côté maternel"} : ascendance de ${par.name}</h3>
             <ul className="tree-root">${branch(par, 1, new Set([person.id, par.id]))}</ul>
           </section>`)}`}
+      <div className="focus-row">${card(person, true)}</div>
       ${spouse && html`
         <h3 className="focus-title">Conjoint</h3>
         <div className="focus-row">${card(spouse)}</div>`}
