@@ -352,13 +352,15 @@
    },
    "job": null,
    "spouseId": "sylviane-vampo",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "antonietta"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Mère Antonietta, tante d'Anna grand-mère",
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Cousin, place exacte inconnue",
+   "notes": "Cousin, mère Antonietta tante d'Anna grand-mère, dit par Clément",
    "sources": []
   },
   {
@@ -604,6 +606,34 @@
      "url": "https://www.acte-deces.fr/recherche-deces-famille-milito"
     }
    ]
+  },
+  {
+   "id": "antonietta",
+   "name": "Antonietta",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Tante d'Anna grand-mère, côté inconnu",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Tante d'Anna née Vampo, mère de Jean Pierre Vampo, dit par Clément",
+   "sources": []
   }
  ],
  "stories": [],
