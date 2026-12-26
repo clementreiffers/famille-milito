@@ -308,7 +308,6 @@ function DetailPanel({ data, personId, onSelect }) {
       ${p.birth.label && html`<p>🎂 <strong>Naissance :</strong> ${p.birth.label}</p>`}
       ${p.death.label && html`<p>✝️ <strong>Décès :</strong> ${p.death.label}</p>`}
       ${p.job && html`<p>⚒️ <strong>Métier :</strong> ${p.job}</p>`}
-      <div className="focus-row">${card(person, true)}</div>
       ${spouse && html`<p>💍 <strong>Conjoint :</strong> ${link(spouse)}</p>`}
       ${parents.length > 0 && html`
         <p>👨‍👩‍👧 <strong>Parents${p.parentsUncertain ? " (incertains ?)" : ""} :</strong>
