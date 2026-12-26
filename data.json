@@ -27,7 +27,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère d'Anna née Vampo, dit par Anna Piste en hypothèse : Vampo figure parmi les cognomi arbëreshë (italo-albanais) de San Marzano di San Giuseppe, près de Grottaglie, avec mention « trasferitosi o estinto » ; chercher aussi les Vampo anciens à San Marzano, aucun lien prouvé avec Maria.",
+   "notes": "Mère d'Anna née Vampo, dit par Anna Piste en hypothèse : Vampo figure parmi les cognomi arbëreshë (italo-albanais) de San Marzano di San Giuseppe, près de Grottaglie, avec mention « trasferitosi o estinto » ; chercher aussi les Vampo anciens à San Marzano, aucun lien prouvé avec Maria. Pont vers les Vampo anciens non prouvé : aucun acte en ligne ne relie Maria à Anna Leonarda Vampo (1887 Tarente), Filomena Vampo (1891 Grottaglie) ni aux Vampo de Grottaglie des XVIIIe-XIXe siècles.",
    "sources": [
     {
      "label": "Cognomi arbëreshë de San Marzano di San Giuseppe, Vampo",
@@ -174,11 +174,12 @@
    "parentLinkNote": null,
    "childrenIds": [
     "michele-milito",
-    "angelino-milito"
+    "angelino-milito",
+    "palma-milito"
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir).",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents.",
    "sources": [
     {
      "label": "Antenati, Archivio di Stato di Taranto, listes de leva 1868-1948",
@@ -214,7 +215,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "michele-milito",
-    "angelino-milito"
+    "angelino-milito",
+    "palma-milito"
    ],
    "migration": null,
    "certainty": "famille",
@@ -613,7 +615,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père d'Anna née Vampo, déjà marié avec des enfants, prénom inconnu, dit par Anna",
+   "notes": "Père d'Anna née Vampo, déjà marié avec des enfants, prénom inconnu, dit par Anna Aucun candidat Pinto privilégié : Giuseppe Pinto époux de Maria Carriero, Cosimo Pinto (1879), Ciro Giovanni Pinto (marié en 1907), Domenico Pinto céramiste et Maria Pinto (1935) restent séparés, sans lien prouvé avec le père d’Anna née Vampo.",
    "sources": []
   },
   {
@@ -709,13 +711,16 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "giovanni-milito-pere",
+    "speramenthe-mere-michele"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien avec Michele non prouvé",
+   "parentLinkNote": "Hypothèse en pointillés : sœur possible de Michele et Angelino, non prouvée par acte",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Née à Montemesola comme Michele et Angelino, décédée à Lille, acte n°01240 de 1992 (index INSEE). Sœur ou parente de Michele et Angelino en hypothèse, lien non prouvé, parents non nommés dans l'index.",
+   "notes": "Née à Montemesola comme Michele et Angelino, décédée à Lille, acte n°01240 de 1992 (index INSEE). Sœur ou parente de Michele et Angelino en hypothèse, lien non prouvé, parents non nommés dans l'index. Rattachement en hypothèse seulement à Giovanni × Speramenthe : même nom rare, née à Montemesola comme Michele et Angelino, décédée à Lille, génération compatible (1932, avant Angelino 1946). Aucun acte lu ne nomme ses parents ; son acte de décès Lille 1992 n°01240 trancherait, non demandé.",
    "sources": [
     {
      "label": "INSEE décès",
@@ -927,7 +932,7 @@
   {
    "id": "pietro-milito-grazia",
    "name": "Pietro Milito",
-   "generation": 7,
+   "generation": 6,
    "branch": "milito",
    "birth": {
     "label": null,
@@ -943,16 +948,19 @@
    },
    "job": null,
    "spouseId": "grazia-sgobio",
-   "parentIds": [],
+   "parentIds": [
+    "vito-michele-giuseppe-milito-1817",
+    "caterina-interno-1818"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "parentLinkNote": "Hypothèse en pointillés : peut-être le Pietro Milito né en 1852, identité non prouvée",
    "childrenIds": [
     "cosima-milito-1879",
     "ciro-michele-milito-1880"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Pietro distinct, génération postérieure, père Cosima 1879 et Ciro Michele 1880, ne pas fusionner avec Pietro époux Nunzia",
+   "notes": "Pietro distinct, génération postérieure, père Cosima 1879 et Ciro Michele 1880, ne pas fusionner avec Pietro époux Nunzia Identification en hypothèse seulement avec Pietro Milito né en 1852 à Montemesola, fils de Vito Michele Giuseppe × Caterina Interno’ : même nom et commune, âge compatible (27-28 ans aux naissances de Cosima 1879 et Ciro Michele 1880). Aucun acte lu ne nomme les parents de l’époux de Grazia Sgobio ; ne pas fusionner les deux fiches Pietro.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -967,7 +975,7 @@
   {
    "id": "grazia-sgobio",
    "name": "Grazia Sgobio",
-   "generation": 7,
+   "generation": 6,
    "branch": "milito",
    "birth": {
     "label": null,
@@ -1007,7 +1015,7 @@
   {
    "id": "cosima-milito-1879",
    "name": "Cosima Milito",
-   "generation": 6,
+   "generation": 5,
    "branch": "milito",
    "birth": {
     "label": "1879 Montemesola 🇮🇹",
@@ -1047,7 +1055,7 @@
   {
    "id": "ciro-michele-milito-1880",
    "name": "Ciro Michele Milito",
-   "generation": 6,
+   "generation": 5,
    "branch": "milito",
    "birth": {
     "label": "26 nov. 1880 Montemesola 🇮🇹",
@@ -1739,7 +1747,8 @@
    "childrenIds": [
     "angela-raffaella-milito-1845",
     "nunzia-milito-1849",
-    "pietro-milito-1852"
+    "pietro-milito-1852",
+    "pietro-milito-grazia"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1776,7 +1785,8 @@
    "childrenIds": [
     "angela-raffaella-milito-1845",
     "nunzia-milito-1849",
-    "pietro-milito-1852"
+    "pietro-milito-1852",
+    "pietro-milito-grazia"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1823,7 +1833,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Fille de Vito Michele Giuseppe Milito et Caterina Interno' d'après arbre Geneanet sans source",
+   "notes": "Fille de Vito Michele Giuseppe Milito et Caterina Interno' d'après arbre Geneanet sans source Attention contradiction : l’arbre Geneanet peppecappe relu le 26 déc. 2026 la donne née le 7 avr. 1845, mariée le 28 nov. 1869 à Francesco Paolo Mannara, fille Caterina Loreta née en 1877 ; la fiche actuelle (15 juin 1845, Giuseppe Mannara, six enfants 1866-1877) peut mélanger deux Angela ou deux mariages, à trancher sur actes Montemesola.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2217,7 +2227,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "michel-vampo-1960"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Index INSEE relu le 25 déc. 2026 : né le 9 déc. 1934 à Grottaglie, décédé le 2 juin 2004 à Saint-Étienne, acte n°830 (dates corrigées). Lien avec Anna non prouvé, distinct de Ciro Vampo jésuite 1880-1970 et de Ciro époux de Maria Carmela Quaranta.",
@@ -2359,7 +2371,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Fille de Carlo Vampo et Maria Giuseppa Pignatelli, épouse de Donato Fedele Raguso, d'après arbre Geneanet sans source, non rattachée à Maria Vampo",
+   "notes": "Fille de Carlo Vampo et Maria Giuseppa Pignatelli, épouse de Donato Fedele Raguso, d'après arbre Geneanet sans source, non rattachée à Maria Vampo Attention contradiction : l’arbre Geneanet mtflagrotta relu le 26 déc. 2026 donne une Pasqua Vampo de Grottaglie mariée à Antonio La Grotta, sans parents Carlo × Maria Giuseppa Pignatelli ni époux Donato Fedele Raguso ; homonymes ou conflation possibles, liens actuels en hypothèse seulement.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2848,13 +2860,15 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "ciro-vampo-1934"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "parentLinkNote": "Hypothèse en pointillés : fils possible de Ciro Vampo, non prouvé par acte",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Index INSEE, acte n°1447 de 2021. Né à Saint-Étienne où Ciro Vampo de Grottaglie est décédé en 2004 : fils de Ciro en hypothèse, non rattaché, parents non nommés dans l'index.",
+   "notes": "Index INSEE, acte n°1447 de 2021. Né à Saint-Étienne où Ciro Vampo de Grottaglie est décédé en 2004 : fils de Ciro en hypothèse, non rattaché, parents non nommés dans l'index. Rattachement en hypothèse seulement à Ciro Vampo (1934 Grottaglie – 2004 Saint-Étienne) : même nom rare, Michel né en 1960 à Saint-Étienne, Ciro avait 25 ans. Aucun acte lu ne nomme ses parents.",
    "sources": [
     {
      "label": "INSEE décès via MatchID",
