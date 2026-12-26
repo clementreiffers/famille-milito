@@ -2295,12 +2295,10 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [
-    "pasqua-vampo-1730"
-   ],
+   "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative",
+   "notes": "Père de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative Lien de parenté avec Pasqua Vampo détaché, source citée insuffisante.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2330,12 +2328,10 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [
-    "pasqua-vampo-1730"
-   ],
+   "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative",
+   "notes": "Mère de Pasqua Vampo d'après arbre Geneanet sans source, date ronde approximative Lien de parenté avec Pasqua Vampo détaché, source citée insuffisante.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2361,17 +2357,14 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": "donato-fedele-raguso-1730",
-   "parentIds": [
-    "carlo-vampo-1700",
-    "maria-giuseppa-pignatelli-1700"
-   ],
+   "spouseId": null,
+   "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien d'après arbre en ligne sans source citée, à vérifier sur acte",
+   "parentLinkNote": "Parents et époux détachés : source citée ne les soutient pas",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Fille de Carlo Vampo et Maria Giuseppa Pignatelli, épouse de Donato Fedele Raguso, d'après arbre Geneanet sans source, non rattachée à Maria Vampo Attention contradiction : l’arbre Geneanet mtflagrotta relu le 26 déc. 2026 donne une Pasqua Vampo de Grottaglie mariée à Antonio La Grotta, sans parents Carlo × Maria Giuseppa Pignatelli ni époux Donato Fedele Raguso ; homonymes ou conflation possibles, liens actuels en hypothèse seulement.",
+   "notes": "Fille de Carlo Vampo et Maria Giuseppa Pignatelli, épouse de Donato Fedele Raguso, d'après arbre Geneanet sans source, non rattachée à Maria Vampo Attention contradiction : l’arbre Geneanet mtflagrotta relu le 26 déc. 2026 donne une Pasqua Vampo de Grottaglie mariée à Antonio La Grotta, sans parents Carlo × Maria Giuseppa Pignatelli ni époux Donato Fedele Raguso ; homonymes ou conflation possibles, liens actuels en hypothèse seulement. Liens Carlo × Maria Giuseppa et Donato Fedele Raguso détachés le 26 déc. 2026 : la page Geneanet citée donne Antonio La Grotta comme époux et aucun parent.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2397,14 +2390,14 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": "pasqua-vampo-1730",
+   "spouseId": null,
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux de Pasqua Vampo d'après arbre Geneanet sans source",
+   "notes": "Époux de Pasqua Vampo d'après arbre Geneanet sans source Lien d’époux avec Pasqua Vampo détaché, source citée insuffisante.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -2616,7 +2609,7 @@
    "generation": 6,
    "branch": "milito",
    "birth": {
-    "label": "1879 Grottaglie 🇮🇹",
+    "label": "18 oct. 1879 Grottaglie 🇮🇹",
     "year": 1879,
     "place": "Grottaglie 🇮🇹",
     "actUrl": null
@@ -2629,13 +2622,16 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse Geneanet sans source, à vérifier sur acte de naissance 1879",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Pinto de Grottaglie d'après arbre Geneanet sans source, parents non lus, lien avec le père Pinto d'Anna non prouvé",
+   "notes": "Pinto de Grottaglie d'après arbre Geneanet sans source, parents non lus, lien avec le père Pinto d'Anna non prouvé Parents supposés Giuseppe Pinto vers 1833 × Pasqua Maria La Grotta vers 1841, arbre Geneanet sans source.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -3080,8 +3076,8 @@
    "generation": 3,
    "branch": "milito",
    "birth": {
-    "label": null,
-    "year": null,
+    "label": "28 mai 1945 Grottaglie 🇮🇹 (déduit, à confirmer)",
+    "year": 1945,
     "place": "Grottaglie 🇮🇹",
     "actUrl": null
    },
@@ -3101,11 +3097,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Maître céramiste de Grottaglie, enseignant à l'Istituto Statale d'Arte, décédé avant l'hommage de décembre 2026. Homonyme à garder séparé : aucun élément ne le relie à Maria Vampo ni au père Pinto d'Anna, Pinto étant fréquent dans la province de Tarente.",
+   "notes": "Maître céramiste de Grottaglie, enseignant à l'Istituto Statale d'Arte, décédé avant l'hommage de décembre 2026. Homonyme à garder séparé : aucun élément ne le relie à Maria Vampo ni au père Pinto d'Anna, Pinto étant fréquent dans la province de Tarente. Né probablement le 28 mai 1945 d’après presse locale de mars 2026 : trop jeune pour être le père d’Anna née Vampo, parent collatéral possible seulement, aucun lien démontré.",
    "sources": [
     {
      "label": "Hommage à Domenico Pinto, Grottaglie, décembre 2026",
      "url": "https://www.newmediaeuropeanpress.eu/2026/12/03/il-natale-a-grottaglie-nel-cuore-della-ceramica/"
+    },
+    {
+     "label": "Oraquadra, hommage Domenico Pinto, 25 mars 2026",
+     "url": "https://oraquadra.info/2026/03/25/francesco-occhibianco-ricorda-il-prof-domenico-pinto-grande-interprete-dellarte-figulina-che-ci-ha-lasciati/"
     }
    ]
   },
@@ -3273,6 +3273,76 @@
     {
      "label": "INSEE décès via MatchID, nés à Montemesola",
      "url": "https://deces.matchid.io/deces/api/v1/search?birthCity=Montemesola&size=100"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-pinto-1833",
+   "name": "Giuseppe Pinto",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1833",
+    "year": 1833,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pasqua-maria-la-grotta-1841",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse Geneanet sans source, à vérifier sur acte",
+   "childrenIds": [
+    "cosimo-pinto-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père supposé de Cosimo Pinto né en 1879, d’après arbre Geneanet sans source. Distinct, jusqu’à preuve, du Giuseppe Pinto époux de Maria Carriero.",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée",
+     "url": "https://gw.geneanet.org/enaphets?lang=fr&n=pinto&p=giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-maria-la-grotta-1841",
+   "name": "Pasqua Maria La Grotta",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "vers 1841",
+    "year": 1841,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giuseppe-pinto-1833",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse Geneanet sans source, à vérifier sur acte",
+   "childrenIds": [
+    "cosimo-pinto-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère supposée de Cosimo Pinto né en 1879, d’après arbre Geneanet sans source.",
+   "sources": [
+    {
+     "label": "Arbre Geneanet, sans source citée",
+     "url": "https://gw.geneanet.org/enaphets?lang=fr&n=la+grotta&p=pasqua+maria"
     }
    ]
   }
