@@ -174,8 +174,8 @@
    "job": null,
    "spouseId": "speramenthe-mere-michele",
    "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents inconnus : pont possible vers les Milito anciens de Montemesola, aucun père précis justifié par un acte public lu",
    "childrenIds": [
     "michele-milito",
     "angelino-milito",
@@ -183,7 +183,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents. Inventaire SIUSA de l'archivio storico du Comune di Montemesola (2007) : séries Liste elettorali, Liste di leva, Ruoli matricolari, Censimenti et anagrafe conservées au Comune, accès sur demande, aucun index nominatif en ligne ; rien demandé, recherches en ligne seulement. Épouse Speramante Aquaviva, mère de Michele et Angelino confirmée par Anna le 27 déc. 2026.",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents. Inventaire SIUSA de l'archivio storico du Comune di Montemesola (2007) : séries Liste elettorali, Liste di leva, Ruoli matricolari, Censimenti et anagrafe conservées au Comune, accès sur demande, aucun index nominatif en ligne ; rien demandé, recherches en ligne seulement. Épouse Speramante Aquaviva, mère de Michele et Angelino confirmée par Anna le 27 déc. 2026. Pont vers les chaînes anciennes recherché le 27 déc. 2026 : aucun acte public lu ne nomme ses parents, donc aucun lien dessiné. Chronologiquement, s'il est né vers 1900-1915, son père peut appartenir à la génération de Rosario Milito (1887) et Cataldo Milito (1895), fils de Giovanni 1857 × Caterina Morelli, mais aussi aux enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano ou Michele × Pasqua Ligorio. Les prénoms Michele, Palma possible et Angelino peuvent évoquer la tradition italienne des prénoms de grands-parents, sans identifier un couple : indice faible seulement. FamilySearch Taranto 1809-1926 couvre la période utile mais l'index nominatif exige la connexion ; Antenati Taranto état civil Montemesola s'arrête à 1900, listes de leva 1868-1948 non nominatives en ligne.",
    "sources": [
     {
      "label": "Antenati, Archivio di Stato di Taranto, listes de leva 1868-1948",
@@ -196,6 +196,10 @@
     {
      "label": "SIUSA, archivio storico du Comune di Montemesola",
      "url": "https://siusa-archivi.cultura.gov.it/cgi-bin/siusa/pagina.pl?TuttoAperto=1&TipoPag=comparc&Chiave=278840&ChiaveAlbero=&RicVM=indice&RicSez=fondi&RicTipoScheda=ca&RicLin=en"
+    },
+    {
+     "label": "FamilySearch, Taranto civil registration 1809-1926 (collection, index nominatif connecté)",
+     "url": "https://www.familysearch.org/en/search/collection/1937541"
     }
    ]
   },
@@ -808,7 +812,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte. Relecture Geneanet peppecappe le 25 déc. 2026 : né en 1779, contadino, un seul enfant affiché Vito Michele Giuseppe 1817, aucun parent nommé ; les années 1788/1854 ici restent à confronter à l'acte, écart non tranché.",
+   "notes": "Montemesola, père de Caterina née 1818, indexé FamilySearch, non rattaché à Michele et Angelino Dates et mariage 1814 d'après arbre Geneanet peppecappe sans source, à vérifier sur acte. Relecture Geneanet peppecappe le 25 déc. 2026 : né en 1779, contadino, un seul enfant affiché Vito Michele Giuseppe 1817, aucun parent nommé ; les années 1788/1854 ici restent à confronter à l'acte, écart non tranché. Pont vers le noyau Giovanni × Speramante Aquaviva recherché le 27 déc. 2026 : chaîne chronologiquement compatible via Vito Michele Giuseppe puis Pietro 1852 / Pietro époux de Grazia Sgobio, mais la génération née vers 1880-1915 qui donnerait Giovanni père de Michele n'est pas nommée par un acte public lu ; aucun rattachement dessiné au noyau.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -3453,8 +3457,8 @@
    "job": null,
    "spouseId": "caterina-morelli-1864",
    "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents inconnus : rattachement à Pietro × Nunzia / Vito Michele Giuseppe non prouvé",
    "childrenIds": [
     "maria-annunziata-milito-1884",
     "rosario-milito-1887",
@@ -3465,7 +3469,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Profil d'arbre FamilySearch (8 sources annoncées, 3 titres visibles sans connexion : actes de Cosimo Damiano et Cataldo) : né en 1857 à Montemesola, époux de Caterina Morelli, 6 enfants 1884-1902. Homonyme ancien du père de Michele, aucun rattachement prouvé ; ses fils Rosario (1887) et Cataldo (1895) sont de la génération qui pourrait donner un Giovanni né vers 1900-1915, sans candidat prouvé.",
+   "notes": "Profil d'arbre FamilySearch (8 sources annoncées, 3 titres visibles sans connexion : actes de Cosimo Damiano et Cataldo) : né en 1857 à Montemesola, époux de Caterina Morelli, 6 enfants 1884-1902. Homonyme ancien du père de Michele, aucun rattachement prouvé ; ses fils Rosario (1887) et Cataldo (1895) sont de la génération qui pourrait donner un Giovanni né vers 1900-1915, sans candidat prouvé. Pont recherché le 27 déc. 2026 : ses parents restent inconnus dans les sources publiques lues ; il n'est donc pas rattaché à Pietro × Nunzia Tramonte ni à Vito Michele Giuseppe. Ses fils Rosario (1887) et Cataldo (1895) sont chronologiquement des pères possibles d'un Giovanni né vers 1900-1915, père de Michele et Angelino, mais aucun acte lu ne les nomme comme tels.",
    "sources": [
     {
      "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
@@ -3577,7 +3581,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé. Père possible, en hypothèse non dessinée, de Giovanni Milito époux de Speramante Aquaviva si celui-ci est né vers 1900-1915 : âge et commune compatibles, aucun acte public lu ne nomme ce lien.",
    "sources": [
     {
      "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
@@ -3649,7 +3653,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé. Père possible, en hypothèse non dessinée, de Giovanni Milito époux de Speramante Aquaviva si celui-ci est né vers 1900-1915 : âge et commune compatibles, aucun acte public lu ne nomme ce lien.",
    "sources": [
     {
      "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
