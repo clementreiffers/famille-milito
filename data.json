@@ -27,11 +27,15 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère d'Anna née Vampo, dit par Anna Piste en hypothèse : Vampo figure parmi les cognomi arbëreshë (italo-albanais) de San Marzano di San Giuseppe, près de Grottaglie, avec mention « trasferitosi o estinto » ; chercher aussi les Vampo anciens à San Marzano, aucun lien prouvé avec Maria. Pont vers les Vampo anciens non prouvé : aucun acte en ligne ne relie Maria à Anna Leonarda Vampo (1887 Tarente), Filomena Vampo (1891 Grottaglie) ni aux Vampo de Grottaglie des XVIIIe-XIXe siècles.",
+   "notes": "Mère d'Anna née Vampo, dit par Anna Piste en hypothèse : Vampo figure parmi les cognomi arbëreshë (italo-albanais) de San Marzano di San Giuseppe, près de Grottaglie, avec mention « trasferitosi o estinto » ; chercher aussi les Vampo anciens à San Marzano, aucun lien prouvé avec Maria. Pont vers les Vampo anciens non prouvé : aucun acte en ligne ne relie Maria à Anna Leonarda Vampo (1887 Tarente), Filomena Vampo (1891 Grottaglie) ni aux Vampo de Grottaglie des XVIIIe-XIXe siècles. Index FamilySearch Tarente 1809-1926 (cartes publiques du 27 déc. 2026, actes non datés affichés) : quatre Maria Vampo filles de Giuseppe × Vittoria Bruno, Nicola × Anna Maria Fanelli, Tommaso × Carmela Quaranta, Giovanni × Antonia Maria D'Amato, aucune identifiée à la mère d'Anna. Un profil d'arbre sans dates vu une fois donnait une Maria Vampo de Tarente épouse d'un Domenico Pinto, non retrouvé ensuite : non retenu comme preuve.",
    "sources": [
     {
      "label": "Cognomi arbëreshë de San Marzano di San Giuseppe, Vampo",
      "url": "http://www.mondoarberesh.altervista.org/038.html"
+    },
+    {
+     "label": "FamilySearch Discovery, Maria Vampo à Tarente, index 1809-1926",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Vampo&q.givenName=Maria&q.anyPlace=Taranto%2C%20Taranto%2C%20Apulia%2C%20Italy"
     }
    ]
   },
@@ -224,11 +228,15 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026. Prénom Speramenthe : 0 occurrence dans tout le fichier INSEE des décès interrogé le 25 déc. 2026, et 0 avec Milito/Vampo/Pinto/Alapide pour Speranza et Speranzina. Speranza/Speranzia est un prénom féminin italien attesté : « Speramenthe » est très probablement sa forme orale, pas un nom de famille ; c'est son nom de jeune fille, inconnu, qu'il faut retrouver.",
+   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026. Prénom Speramenthe : 0 occurrence dans tout le fichier INSEE des décès interrogé le 25 déc. 2026, et 0 avec Milito/Vampo/Pinto/Alapide pour Speranza et Speranzina. Speranza/Speranzia est un prénom féminin italien attesté : « Speramenthe » est très probablement sa forme orale, pas un nom de famille ; c'est son nom de jeune fille, inconnu, qu'il faut retrouver. Piste neuve du 27 déc. 2026 : un profil d'arbre FamilySearch sans source (PF2T-46F) nomme « Speramante Aquaviva » comme mère d'Angelino Milito (1946-2011), sans dates ni conjoint affiché ; nom de jeune fille Aquaviva/Acquaviva en hypothèse seulement, à confirmer par la famille ou un acte. Une Speramante Acquaviva née en 1891 à Grottaglie existe dans l'index, trop âgée d'environ 55 ans en 1946 pour être identifiée à elle sans preuve.",
    "sources": [
     {
      "label": "Speranza, prénom italien, variante Speranzia",
      "url": "https://it.wikipedia.org/wiki/Speranza_(nome)"
+    },
+    {
+     "label": "FamilySearch, profil Speramante Aquaviva, mère d'Angelino (arbre, sans source)",
+     "url": "https://ancestors.familysearch.org/en/PF2T-46F/speramante-aquaviva-"
     }
    ]
   },
@@ -3422,6 +3430,420 @@
     {
      "label": "INSEE décès, Pinto du Nord (acte-deces.fr)",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-pinto"
+    }
+   ]
+  },
+  {
+   "id": "giovanni-milito-1857",
+   "name": "Giovanni Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1857 Montemesola 🇮🇹",
+    "year": 1857,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "caterina-morelli-1864",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-annunziata-milito-1884",
+    "rosario-milito-1887",
+    "cosimo-damiano-milito-1893",
+    "cataldo-milito-1895",
+    "maria-nunziata-milito-1898",
+    "anna-lucia-milito-1902"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Profil d'arbre FamilySearch (8 sources annoncées, 3 titres visibles sans connexion : actes de Cosimo Damiano et Cataldo) : né en 1857 à Montemesola, époux de Caterina Morelli, 6 enfants 1884-1902. Homonyme ancien du père de Michele, aucun rattachement prouvé ; ses fils Rosario (1887) et Cataldo (1895) sont de la génération qui pourrait donner un Giovanni né vers 1900-1915, sans candidat prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "caterina-morelli-1864",
+   "name": "Caterina Morelli",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1864",
+    "year": 1864,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giovanni-milito-1857",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-annunziata-milito-1884",
+    "rosario-milito-1887",
+    "cosimo-damiano-milito-1893",
+    "cataldo-milito-1895",
+    "maria-nunziata-milito-1898",
+    "anna-lucia-milito-1902"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Giovanni Milito (1857) selon profil d'arbre FamilySearch, mariage sans date ni lieu affichés. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "maria-annunziata-milito-1884",
+   "name": "Maria Annunziata Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1884 Montemesola 🇮🇹",
+    "year": 1884,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "rosario-milito-1887",
+   "name": "Rosario Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1887 Montemesola 🇮🇹",
+    "year": 1887,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "cosimo-damiano-milito-1893",
+   "name": "Cosimo Damiano Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1893 Montemesola 🇮🇹",
+    "year": 1893,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1893",
+    "year": 1893,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé. Décédé en 1893 selon le profil.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "cataldo-milito-1895",
+   "name": "Cataldo Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1895 Montemesola 🇮🇹",
+    "year": 1895,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "maria-nunziata-milito-1898",
+   "name": "Maria Nunziata Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1898 Montemesola 🇮🇹",
+    "year": 1898,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "anna-lucia-milito-1902",
+   "name": "Anna Lucia Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1902 Montemesola 🇮🇹",
+    "year": 1902,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito (1857) × Caterina Morelli selon profil d'arbre FamilySearch. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Giovanni Milito 1857 (arbre, 8 sources annoncées)",
+     "url": "https://ancestors.familysearch.org/en/G8S4-75X/giovanni-milito-1857"
+    }
+   ]
+  },
+  {
+   "id": "angelo-ciro-acquaviva-1870",
+   "name": "Angelo Ciro Acquaviva",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1870",
+    "year": 1870,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "angela-cira-scaglioso-1874",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "speramante-acquaviva-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père de Speramante Acquaviva (1891, Grottaglie) selon index FamilySearch Tarente 1809-1926 et profil d'arbre. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Speramante Acquaviva 1891 (arbre)",
+     "url": "https://ancestors.familysearch.org/en/L2GN-P8V/speramante-acquaviva-1891"
+    },
+    {
+     "label": "FamilySearch Discovery, Speramante Acquaviva, index Tarente 1809-1926",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Acquaviva&q.givenName=Speramante"
+    }
+   ]
+  },
+  {
+   "id": "angela-cira-scaglioso-1874",
+   "name": "Angela Cira Scaglioso",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1874",
+    "year": 1874,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "angelo-ciro-acquaviva-1870",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "speramante-acquaviva-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère de Speramante Acquaviva (1891, Grottaglie) selon index FamilySearch Tarente 1809-1926 et profil d'arbre. Rattachement à la famille non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Speramante Acquaviva 1891 (arbre)",
+     "url": "https://ancestors.familysearch.org/en/L2GN-P8V/speramante-acquaviva-1891"
+    },
+    {
+     "label": "FamilySearch Discovery, Speramante Acquaviva, index Tarente 1809-1926",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Acquaviva&q.givenName=Speramante"
+    }
+   ]
+  },
+  {
+   "id": "speramante-acquaviva-1891",
+   "name": "Speramante Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "20 janv. 1891 Grottaglie 🇮🇹",
+    "year": 1891,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "angelo-ciro-acquaviva-1870",
+    "angela-cira-scaglioso-1874"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne FamilySearch, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Née le 20 janv. 1891 à Grottaglie (index FamilySearch Tarente 1809-1926), fille d'Angelo Ciro × Angela Cira Scaglioso, aucun conjoint ni enfant affiché sur son profil. À distinguer de la mère d'Angelino : elle aurait eu environ 55 ans à sa naissance en 1946, identité non établie, homonyme ou parente possible seulement.",
+   "sources": [
+    {
+     "label": "FamilySearch, profil Speramante Acquaviva 1891 (arbre)",
+     "url": "https://ancestors.familysearch.org/en/L2GN-P8V/speramante-acquaviva-1891"
+    },
+    {
+     "label": "FamilySearch Discovery, Speramante Acquaviva, index Tarente 1809-1926",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Acquaviva&q.givenName=Speramante"
     }
    ]
   }
