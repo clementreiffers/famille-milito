@@ -71,7 +71,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola.",
+   "notes": "Né à Montemesola, Pouilles. Frère Angelino né 1946 Montemesola. Mère Speramante Aquaviva confirmée par Anna le 27 déc. 2026.",
    "sources": []
   },
   {
@@ -142,7 +142,7 @@
    "childrenIds": [],
    "migration": "Montemesola → Lille",
    "certainty": "famille",
-   "notes": "Frère de Michele Milito, confirmé par Anna. Index INSEE via MatchID relu le 25 déc. 2026 : acte de décès Lille 2011 n°1702 (le n°2767 noté un temps était erroné). L'acte nommera père et mère, rien demandé sans accord.",
+   "notes": "Frère de Michele Milito, confirmé par Anna. Index INSEE via MatchID relu le 25 déc. 2026 : acte de décès Lille 2011 n°1702 (le n°2767 noté un temps était erroné). L'acte nommera père et mère, rien demandé sans accord. Mère Speramante Aquaviva confirmée par Anna le 27 déc. 2026.",
    "sources": [
     {
      "label": "INSEE décès Angelino Milito",
@@ -183,7 +183,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents. Inventaire SIUSA de l'archivio storico du Comune di Montemesola (2007) : séries Liste elettorali, Liste di leva, Ruoli matricolari, Censimenti et anagrafe conservées au Comune, accès sur demande, aucun index nominatif en ligne ; rien demandé, recherches en ligne seulement.",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents. Inventaire SIUSA de l'archivio storico du Comune di Montemesola (2007) : séries Liste elettorali, Liste di leva, Ruoli matricolari, Censimenti et anagrafe conservées au Comune, accès sur demande, aucun index nominatif en ligne ; rien demandé, recherches en ligne seulement. Épouse Speramante Aquaviva, mère de Michele et Angelino confirmée par Anna le 27 déc. 2026.",
    "sources": [
     {
      "label": "Antenati, Archivio di Stato di Taranto, listes de leva 1868-1948",
@@ -201,7 +201,7 @@
   },
   {
    "id": "speramenthe-mere-michele",
-   "name": "Speramenthe",
+   "name": "Speramante Aquaviva",
    "generation": 4,
    "branch": "milito",
    "birth": {
@@ -228,11 +228,11 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Mère de Michele, épouse Giovanni Milito, morte dans les Pouilles, dit par Anna Orthographe transmise par la famille, formes Speranza ou Speranzina possibles en hypothèse de lecture, nom de naissance inconnu ; aucun résultat nominatif en ligne au 25 déc. 2026. Prénom Speramenthe : 0 occurrence dans tout le fichier INSEE des décès interrogé le 25 déc. 2026, et 0 avec Milito/Vampo/Pinto/Alapide pour Speranza et Speranzina. Speranza/Speranzia est un prénom féminin italien attesté : « Speramenthe » est très probablement sa forme orale, pas un nom de famille ; c'est son nom de jeune fille, inconnu, qu'il faut retrouver. Piste neuve du 27 déc. 2026 : un profil d'arbre FamilySearch sans source (PF2T-46F) nomme « Speramante Aquaviva » comme mère d'Angelino Milito (1946-2011), sans dates ni conjoint affiché ; nom de jeune fille Aquaviva/Acquaviva en hypothèse seulement, à confirmer par la famille ou un acte. Une Speramante Acquaviva née en 1891 à Grottaglie existe dans l'index, trop âgée d'environ 55 ans en 1946 pour être identifiée à elle sans preuve.",
+   "notes": "Épouse de Giovanni Milito, mère de Michele et d'Angelino, morte dans les Pouilles. Confirmé par Anna le 27 déc. 2026 : Speramante Aquaviva est bien la mère de son grand-père Michele et d'Angelino. La forme orale transmise d'abord était « Speramenthe ». Palma Milito reste seulement une fille possible en hypothèse, non confirmée. À distinguer de Speramante Acquaviva née le 20 janv. 1891 à Grottaglie, fille d'Angelo Ciro × Angela Cira Scaglioso : elle aurait eu environ 55 ans à la naissance d'Angelino en 1946, identité non établie, homonyme ou parente possible seulement. Parents et fratrie de Speramante Aquaviva introuvables en ligne libre au 27 déc. 2026 sous Aquaviva/Acquaviva à Montemesola et Grottaglie ; aucun acte nominatif du couple Giovanni × Speramante trouvé.",
    "sources": [
     {
-     "label": "Speranza, prénom italien, variante Speranzia",
-     "url": "https://it.wikipedia.org/wiki/Speranza_(nome)"
+     "label": "Confirmé par Anna le 27 déc. 2026 : Speramante Aquaviva, mère de Michele et Angelino",
+     "url": null
     },
     {
      "label": "FamilySearch, profil Speramante Aquaviva, mère d'Angelino (arbre, sans source)",
@@ -733,11 +733,11 @@
     "speramenthe-mere-michele"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Hypothèse en pointillés : sœur possible de Michele et Angelino, non prouvée par acte",
+   "parentLinkNote": "Hypothèse en pointillés : sœur possible de Michele et Angelino, fille possible de Giovanni × Speramante Aquaviva, non confirmée",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Née à Montemesola comme Michele et Angelino, décédée à Lille, acte n°01240 de 1992 (index INSEE). Sœur ou parente de Michele et Angelino en hypothèse, lien non prouvé, parents non nommés dans l'index. Rattachement en hypothèse seulement à Giovanni × Speramenthe : même nom rare, née à Montemesola comme Michele et Angelino, décédée à Lille, génération compatible (1932, avant Angelino 1946). Aucun acte lu ne nomme ses parents ; son acte de décès Lille 1992 n°01240 trancherait, non demandé.",
+   "notes": "Née à Montemesola comme Michele et Angelino, décédée à Lille, acte n°01240 de 1992 (index INSEE). Sœur ou parente de Michele et Angelino en hypothèse, lien non prouvé, parents non nommés dans l'index. Rattachement en hypothèse seulement à Giovanni × Speramante Aquaviva : même nom rare, née à Montemesola comme Michele et Angelino, décédée à Lille, génération compatible (1932, avant Angelino 1946). Aucun acte lu ne nomme ses parents ; son acte de décès Lille 1992 n°01240 trancherait, non demandé.",
    "sources": [
     {
      "label": "INSEE décès",
@@ -3835,7 +3835,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Née le 20 janv. 1891 à Grottaglie (index FamilySearch Tarente 1809-1926), fille d'Angelo Ciro × Angela Cira Scaglioso, aucun conjoint ni enfant affiché sur son profil. À distinguer de la mère d'Angelino : elle aurait eu environ 55 ans à sa naissance en 1946, identité non établie, homonyme ou parente possible seulement.",
+   "notes": "Née le 20 janv. 1891 à Grottaglie (index FamilySearch Tarente 1809-1926), fille d'Angelo Ciro × Angela Cira Scaglioso, aucun conjoint ni enfant affiché. À distinguer de Speramante Aquaviva, mère confirmée par Anna de Michele et Angelino : la candidate de 1891 aurait eu environ 55 ans à la naissance d'Angelino en 1946, identité non établie, homonyme ou parente possible seulement, aucun lien dessiné.",
    "sources": [
     {
      "label": "FamilySearch, profil Speramante Acquaviva 1891 (arbre)",
