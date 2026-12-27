@@ -179,7 +179,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents.",
+   "notes": "Père de Michele, marié à Speramenthe, mort dans les Pouilles, dit par Anna Recherches en ligne du 25 déc. 2026 : aucun acte, avis ni arbre public ne nomme ce couple à Montemesola, Grottaglie ou Tarente ; Antenati Taranto couvre Montemesola 1809-1900 et les listes de leva classes 1868-1948, FamilySearch Taranto 1809-1926 exige la connexion de Clément. Sa liste de leva (classes 1868-1948) serait à l'Archivio di Stato di Taranto et son ruolo matricolare de terre au Distretto militare de Lecce (classes 1844-1925) : les deux nomment père et mère, aucun n'est consultable nominativement en ligne ; Antenati ne publie aucune documentation militaire. Aucun arbre public indexé ni necrologio ne nomme le couple (recherches du 25 déc. 2026 au soir). Pont vers les Milito anciens de Montemesola non prouvé : né probablement vers 1900-1915, il serait de la génération des enfants des couples Pietro × Grazia Sgobio, Vito × Maria Casarano et Michele × Pasqua Ligorio (enfants nés 1879-1893), sans candidat privilégié. Sa naissance ou son mariage nommerait ses parents. Inventaire SIUSA de l'archivio storico du Comune di Montemesola (2007) : séries Liste elettorali, Liste di leva, Ruoli matricolari, Censimenti et anagrafe conservées au Comune, accès sur demande, aucun index nominatif en ligne ; rien demandé, recherches en ligne seulement.",
    "sources": [
     {
      "label": "Antenati, Archivio di Stato di Taranto, listes de leva 1868-1948",
@@ -188,6 +188,10 @@
     {
      "label": "Antenati, Archivio di Stato di Lecce, ruoli matricolari 1844-1925",
      "url": "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-lecce"
+    },
+    {
+     "label": "SIUSA, archivio storico du Comune di Montemesola",
+     "url": "https://siusa-archivi.cultura.gov.it/cgi-bin/siusa/pagina.pl?TuttoAperto=1&TipoPag=comparc&Chiave=278840&ChiaveAlbero=&RicVM=indice&RicSez=fondi&RicTipoScheda=ca&RicLin=en"
     }
    ]
   },
@@ -1795,7 +1799,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Épouse de Vito Michele Giuseppe Milito d'après arbre Geneanet sans source",
+   "notes": "Épouse de Vito Michele Giuseppe Milito d'après arbre Geneanet sans source Relecture Geneanet peppecappe le 27 déc. 2026 : née en 1817 d'après cet arbre (1818 ici, écart d'un an non tranché), un seul enfant affiché, Angela Raffaella 1845 ; Nunzia 1849 et Pietro 1852 n'y figurent pas, leur filiation reste à re-sourcer sur acte.",
    "sources": [
     {
      "label": "Arbre Geneanet, sans source citée, hypothèse à vérifier sur acte",
@@ -3352,6 +3356,72 @@
     {
      "label": "Arbre Geneanet, sans source citée",
      "url": "https://gw.geneanet.org/enaphets?lang=fr&n=la+grotta&p=pasqua+maria"
+    }
+   ]
+  },
+  {
+   "id": "sebastiano-pinto-1916",
+   "name": "Sebastiano Pinto",
+   "generation": 4,
+   "branch": "milito",
+   "birth": {
+    "label": "1er mai 1916 Italie 🇮🇹 (commune inconnue)",
+    "year": 1916,
+    "place": "Italie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "26 oct. 2001 Tourcoing",
+    "year": 2001,
+    "place": "Tourcoing",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": "Italie → Nord",
+   "certainty": "hypothese",
+   "notes": "Index INSEE des décès, acte n°000000895 de 2001 à Tourcoing : Pinto né en Italie en 1916, commune de naissance non indiquée dans le rendu consulté, décédé dans le Nord comme la famille d'Anna. Génération compatible avec le père Pinto d'Anna née Vampo, mais aucun élément ne le relie aux Pouilles ni à Maria Vampo : homonyme séparé, non rattaché, hypothèse seulement.",
+   "sources": [
+    {
+     "label": "INSEE décès, Pinto du Nord (acte-deces.fr)",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-pinto"
+    }
+   ]
+  },
+  {
+   "id": "domenico-pinto-1930-roncq",
+   "name": "Domenico Pinto",
+   "generation": 3,
+   "branch": "milito",
+   "birth": {
+    "label": "5 oct. 1930 Italie 🇮🇹 (commune inconnue)",
+    "year": 1930,
+    "place": "Italie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "14 avr. 2025 Roncq",
+    "year": 2025,
+    "place": "Roncq",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Non rattaché, lien en hypothèse",
+   "childrenIds": [],
+   "migration": "Italie → Nord",
+   "certainty": "hypothese",
+   "notes": "Index INSEE des décès, acte n°52 de 2025 à Roncq : Pinto né en Italie en 1930, commune de naissance non indiquée dans le rendu consulté, décédé près de Lille. Homonyme distinct de Domenico Pinto, maître céramiste de Grottaglie né vers 1945 ; aucun élément ne le relie aux Pouilles ni à Maria Vampo : non rattaché, hypothèse seulement.",
+   "sources": [
+    {
+     "label": "INSEE décès, Pinto du Nord (acte-deces.fr)",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-pinto"
     }
    ]
   }
