@@ -996,7 +996,8 @@
    "parentLinkNote": "Parents nommés par l'index Tarente 1809-1926, rattachement de la chaîne au noyau non prouvé",
    "childrenIds": [
     "cosima-milito-1879",
-    "ciro-michele-milito-1880"
+    "ciro-michele-milito-1880",
+    "angelo-milito-1884"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1040,7 +1041,8 @@
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
     "cosima-milito-1879",
-    "ciro-michele-milito-1880"
+    "ciro-michele-milito-1880",
+    "angelo-milito-1884"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -5569,6 +5571,42 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index Acquaviva à Grottaglie (cartes publiques du 28 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "angelo-milito-1884",
+   "name": "Angelo Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "11 juin 1884 Montemesola 🇮🇹",
+    "year": 1884,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Pietro Milito × Grazia Sgobio d'après l'index FamilySearch Tarente 1809-1926 (carte publique relue le 28 déc. 2026 au soir), frère de Cosima (1879) et Ciro Michele (1880) dans la même chaîne ancienne non rattachée au noyau d'Anna. Aucun conjoint affiché. À ne pas confondre avec Angelino Milito (1946-2011), frère de Michele.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angelo Milito à Montemesola (cartes publiques du 28 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Milito&q.givenName=Angelo&q.anyPlace=Montemesola"
     }
    ]
   }
