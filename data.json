@@ -1012,11 +1012,16 @@
     "maria-milito-1880-pietro",
     "cosimo-milito-1883-pietro",
     "angelo-milito-1884",
-    "giovanna-milito-1878-pietro"
+    "giovanna-milito-1878-pietro",
+    "maria-giuseppa-milito-1854-pietro",
+    "rosa-milito-1859-pietro",
+    "pasquale-milito-1862-pietro",
+    "maria-antonia-milito-1865-pietro",
+    "cataldo-milito-1874-pietro"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Pietro distinct, génération postérieure, père Cosima 1879 et Ciro Michele 1880, ne pas fusionner avec Pietro époux Nunzia Identification en hypothèse seulement avec Pietro Milito né en 1852 à Montemesola, fils de Vito Michele Giuseppe × Caterina Interno’ : même nom et commune, âge compatible (27-28 ans aux naissances de Cosima 1879 et Ciro Michele 1880). Aucun acte lu ne nomme les parents de l’époux de Grazia Sgobio ; ne pas fusionner les deux fiches Pietro. Index FamilySearch Tarente 1809-1926 lu le 28 déc. 2026 : Pietro Milito né en 1838 à Montemesola, décédé le 17 févr. 1896 à Montemesola, fils de Vito Milito × Caterina Internò, époux de Grazia Sgobio. L'identification au Pietro né en 1852 de l'arbre Geneanet sans source est donc contredite par l'index : fiches gardées séparées, la fiche 1852 est probablement une erreur ou un homonyme. Relevé connecté du 29 déc. 2026 : fratrie complétée Grazia 1868-1873, Giovanni 1871, Annunziata 1874, Annunziata 1876, Maria 1880, Cosimo 1883, en plus de Cosima 1879, Ciro Michele 1880 et Angelo 1884 déjà présents, sans doublon.",
+   "notes": "Pietro distinct, génération postérieure, père Cosima 1879 et Ciro Michele 1880, ne pas fusionner avec Pietro époux Nunzia Identification en hypothèse seulement avec Pietro Milito né en 1852 à Montemesola, fils de Vito Michele Giuseppe × Caterina Interno’ : même nom et commune, âge compatible (27-28 ans aux naissances de Cosima 1879 et Ciro Michele 1880). Aucun acte lu ne nomme les parents de l’époux de Grazia Sgobio ; ne pas fusionner les deux fiches Pietro. Index FamilySearch Tarente 1809-1926 lu le 28 déc. 2026 : Pietro Milito né en 1838 à Montemesola, décédé le 17 févr. 1896 à Montemesola, fils de Vito Milito × Caterina Internò, époux de Grazia Sgobio. L'identification au Pietro né en 1852 de l'arbre Geneanet sans source est donc contredite par l'index : fiches gardées séparées, la fiche 1852 est probablement une erreur ou un homonyme. Relevé connecté du 29 déc. 2026 : fratrie complétée Grazia 1868-1873, Giovanni 1871, Annunziata 1874, Annunziata 1876, Maria 1880, Cosimo 1883, en plus de Cosima 1879, Ciro Michele 1880 et Angelo 1884 déjà présents, sans doublon. Généalogies publiques FamilySearch relevées le 29 déc. 2026 au soir : enfants aînés Maria Giuseppa 1854, Rosa 1859, Pasquale 1862, Maria Antonia 1865 et Cataldo 1874 ajoutés en hypothèse (fiches soumises, actes non lus) ; écart à trancher, Pietro né en 1838 aurait environ 16 ans en 1854, et aucun Giovanni 1857 fils de Pietro × Grazia n'apparaît dans ces fiches, le conflit Giovanni 1857 reste ouvert.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -1068,7 +1073,12 @@
     "maria-milito-1880-pietro",
     "cosimo-milito-1883-pietro",
     "angelo-milito-1884",
-    "giovanna-milito-1878-pietro"
+    "giovanna-milito-1878-pietro",
+    "maria-giuseppa-milito-1854-pietro",
+    "rosa-milito-1859-pietro",
+    "pasquale-milito-1862-pietro",
+    "maria-antonia-milito-1865-pietro",
+    "cataldo-milito-1874-pietro"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -6852,6 +6862,186 @@
     {
      "label": "FamilySearch connecté, 2e passe index Tarente 1809-1926 (29 déc. 2026)",
      "url": "https://www.familysearch.org/fr/search/collection/1937541"
+    }
+   ]
+  },
+  {
+   "id": "maria-giuseppa-milito-1854-pietro",
+   "name": "Maria Giuseppa Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1854 Montemesola 🇮🇹",
+    "year": 1854,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fiche généalogique soumise FamilySearch, acte non lu, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Pietro Milito × Grazia Sgobio selon les généalogies publiques FamilySearch (fiches soumises par des utilisateurs, relevé du 29 déc. 2026) ; source secondaire, acte d'état civil non lu, à confirmer dans l'index Tarente 1809-1926 connecté ou sur Antenati. Homonymes gardés séparés, aucun lien dessiné vers le noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
+    }
+   ]
+  },
+  {
+   "id": "rosa-milito-1859-pietro",
+   "name": "Rosa Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1859 Montemesola 🇮🇹",
+    "year": 1859,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fiche généalogique soumise FamilySearch, acte non lu, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Pietro Milito × Grazia Sgobio selon les généalogies publiques FamilySearch (fiches soumises par des utilisateurs, relevé du 29 déc. 2026) ; source secondaire, acte d'état civil non lu, à confirmer dans l'index Tarente 1809-1926 connecté ou sur Antenati. Homonymes gardés séparés, aucun lien dessiné vers le noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
+    }
+   ]
+  },
+  {
+   "id": "pasquale-milito-1862-pietro",
+   "name": "Pasquale Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1862 Montemesola 🇮🇹",
+    "year": 1862,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fiche généalogique soumise FamilySearch, acte non lu, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Pietro Milito × Grazia Sgobio selon les généalogies publiques FamilySearch (fiches soumises par des utilisateurs, relevé du 29 déc. 2026) ; source secondaire, acte d'état civil non lu, à confirmer dans l'index Tarente 1809-1926 connecté ou sur Antenati. Homonymes gardés séparés, aucun lien dessiné vers le noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
+    }
+   ]
+  },
+  {
+   "id": "maria-antonia-milito-1865-pietro",
+   "name": "Maria Antonia Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1865 Montemesola 🇮🇹",
+    "year": 1865,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fiche généalogique soumise FamilySearch, acte non lu, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Pietro Milito × Grazia Sgobio selon les généalogies publiques FamilySearch (fiches soumises par des utilisateurs, relevé du 29 déc. 2026) ; source secondaire, acte d'état civil non lu, à confirmer dans l'index Tarente 1809-1926 connecté ou sur Antenati. Homonymes gardés séparés, aucun lien dessiné vers le noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
+    }
+   ]
+  },
+  {
+   "id": "cataldo-milito-1874-pietro",
+   "name": "Cataldo Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1874 Montemesola 🇮🇹",
+    "year": 1874,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-grazia",
+    "grazia-sgobio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fiche généalogique soumise FamilySearch, acte non lu, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Pietro Milito × Grazia Sgobio selon les généalogies publiques FamilySearch (fiches soumises par des utilisateurs, relevé du 29 déc. 2026) ; source secondaire, acte d'état civil non lu, à confirmer dans l'index Tarente 1809-1926 connecté ou sur Antenati. Homonymes gardés séparés, aucun lien dessiné vers le noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
     }
    ]
   }
