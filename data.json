@@ -4271,7 +4271,9 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "pietro-antonio-bagordo-1883"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Époux de Vita Nicola Milito née en 1850, selon index. Non rattaché au noyau.",
@@ -4307,7 +4309,9 @@
    ],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "pietro-antonio-bagordo-1883"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Fille de Vito Milito × Caterina Internò, épouse de Nunzio Bagordo, selon index. Rattachement au noyau non prouvé.",
@@ -4822,7 +4826,9 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "vito-nicola-blasi-1885"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Époux de Francesca Acquaviva née en 1860, selon index. Non rattaché au noyau.",
@@ -4858,7 +4864,9 @@
    ],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "vito-nicola-blasi-1885"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Fille de Mosè Acquaviva × Maria Lucia Gerunda, épouse de Francesco Blasi, selon index. Non rattachée au noyau.",
@@ -7880,6 +7888,78 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index Pietro Milito × Cosima Corrente (carte publique du 30 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Pietro&q.fatherSurname=Milito&q.motherGivenName=Cosima&q.motherSurname=Corrente"
+    }
+   ]
+  },
+  {
+   "id": "vito-nicola-blasi-1885",
+   "name": "Vito Nicola Blasi",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1885 Montemesola 🇮🇹",
+    "year": 1885,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "3 juin 1885 Tarente 🇮🇹",
+    "year": 1885,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-blasi",
+    "francesca-acquaviva-1860"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Francesco Blasi × Francesca Acquaviva née en 1860, né en 1885 à Montemesola et décédé le 3 juin 1885 à Tarente selon l'index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026, acte non lu). Hypothèse, chaîne ancienne non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Blasi&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "pietro-antonio-bagordo-1883",
+   "name": "Pietro Antonio Bagordo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1883 Montemesola 🇮🇹",
+    "year": 1883,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "15 juill. 1884 Tarente 🇮🇹",
+    "year": 1884,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "nunzio-bagordo",
+    "vita-nicola-milito-1850"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Nunzio Bagordo × Vita Nicola Milito née en 1850, né en 1883 à Montemesola et décédé le 15 juillet 1884 à Tarente selon l'index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026, acte non lu). Hypothèse, chaîne ancienne non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Bagordo&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy&q.birthLikeDate.from=1880"
     }
    ]
   }
