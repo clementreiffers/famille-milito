@@ -1202,7 +1202,11 @@
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
     "belisario-milito-1884",
-    "giuseppe-cataldo-milito-1894"
+    "giuseppe-cataldo-milito-1894",
+    "maria-nunziata-milito-1887-casarano",
+    "belisario-milito-1888-casarano",
+    "giuseppe-milito-1892-casarano",
+    "pietro-antonio-milito-1898-casarano"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1242,7 +1246,11 @@
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
     "belisario-milito-1884",
-    "giuseppe-cataldo-milito-1894"
+    "giuseppe-cataldo-milito-1894",
+    "maria-nunziata-milito-1887-casarano",
+    "belisario-milito-1888-casarano",
+    "giuseppe-milito-1892-casarano",
+    "pietro-antonio-milito-1898-casarano"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1323,7 +1331,9 @@
    "childrenIds": [
     "palma-rosa-milito-1893",
     "domenico-milito-1895",
-    "giuseppe-domenico-milito-1899"
+    "giuseppe-domenico-milito-1899",
+    "belisario-milito-1890-ligorio",
+    "nunziata-milito-1895-ligorio"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1364,7 +1374,9 @@
    "childrenIds": [
     "palma-rosa-milito-1893",
     "domenico-milito-1895",
-    "giuseppe-domenico-milito-1899"
+    "giuseppe-domenico-milito-1899",
+    "belisario-milito-1890-ligorio",
+    "nunziata-milito-1895-ligorio"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1386,7 +1398,7 @@
    "generation": 6,
    "branch": "milito",
    "birth": {
-    "label": "1893 Montemesola 🇮🇹",
+    "label": "1er avr. 1893 Montemesola 🇮🇹",
     "year": 1893,
     "place": "Montemesola 🇮🇹",
     "actUrl": null
@@ -4419,7 +4431,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Fils de Michele Milito × Pasqua Ligorio selon index ; une autre carte donne Domenico Cosimo Milito né le 7 févr. 1896, mêmes parents : probablement la même personne, année à vérifier sur acte, fiches non dédoublées. Rattachement au noyau non prouvé.",
+   "notes": "Fils de Michele Milito × Pasqua Ligorio selon index ; une autre carte donne Domenico Cosimo Milito né le 7 févr. 1896, mêmes parents : probablement la même personne, année à vérifier sur acte, fiches non dédoublées. Rattachement au noyau non prouvé. Passe du 30 déc. 2026 : une carte publique attribue Domenico Cosimo né le 7 févr. 1896 à Vito × Maria Casarano, contre Michele × Pasqua noté avant ; conflit non tranché, aucune fiche séparée ajoutée.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -4433,7 +4445,7 @@
    "generation": 6,
    "branch": "milito",
    "birth": {
-    "label": "1899 Montemesola 🇮🇹",
+    "label": "14 janv. 1899 Montemesola 🇮🇹",
     "year": 1899,
     "place": "Montemesola 🇮🇹",
     "actUrl": null
@@ -7042,6 +7054,222 @@
     {
      "label": "FamilySearch, généalogies publiques (fiches soumises, relevé du 29 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/genealogies/results?q.surname=Milito&q.surname.exact=on&q.anyPlace=Montemesola"
+    }
+   ]
+  },
+  {
+   "id": "maria-nunziata-milito-1887-casarano",
+   "name": "Maria Nunziata Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "21 janv. 1887 Montemesola 🇮🇹",
+    "year": 1887,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "12 août 1887 Montemesola 🇮🇹",
+    "year": 1887,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Vito Milito × Maria Casarano selon index, morte nourrisson ; homonyme distincte des Maria Nunziata filles de Giovanni 1857 × Caterina Morelli (1880 et 1898). Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "belisario-milito-1888-casarano",
+   "name": "Belisario Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "13 sept. 1888 Montemesola 🇮🇹",
+    "year": 1888,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Vito Milito × Maria Casarano selon index ; prénom probablement repris après Belisario né vers 1884 et mort en 1885, fiches séparées. Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-milito-1892-casarano",
+   "name": "Giuseppe Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "8 févr. 1892 Montemesola 🇮🇹",
+    "year": 1892,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Vito Milito × Maria Casarano selon index ; frère de Giuseppe Cataldo né en 1894, prénoms proches à vérifier sur actes. Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "pietro-antonio-milito-1898-casarano",
+   "name": "Pietro Antonio Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "2 juill. 1898 Tarente 🇮🇹",
+    "year": 1898,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Vito Milito × Maria Casarano selon index ressorti sur recherche Montemesola, lieu d'événement affiché Tarente, à vérifier sur acte. Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "belisario-milito-1890-ligorio",
+   "name": "Belisario Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "3 oct. 1890 Montemesola 🇮🇹",
+    "year": 1890,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-milito-pasqua",
+    "pasqua-ligorio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Michele Milito × Pasqua Ligorio selon index ; homonyme distinct des Belisario fils de Vito × Maria Casarano (vers 1884 et 1888) et de Belisario fils de Cosimo × Marina Renò (1893). Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "nunziata-milito-1895-ligorio",
+   "name": "Nunziata Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "25 avr. 1895 Montemesola 🇮🇹",
+    "year": 1895,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-milito-pasqua",
+    "pasqua-ligorio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Michele Milito × Pasqua Ligorio selon index ; homonyme distincte de Nunziata née le 4 févr. 1895, fille de Cosimo Milito × Marina Renò. Rattachement au noyau non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
     }
    ]
   }
