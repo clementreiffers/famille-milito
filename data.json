@@ -4980,11 +4980,12 @@
    "childrenIds": [
     "francesca-acquaviva-1891",
     "mose-acquaviva-1893",
-    "maria-lucia-acquaviva-1896"
+    "maria-lucia-acquaviva-1896",
+    "mose-acquaviva-1898"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Épouse d'Onofrio Acquaviva, mère d'enfants nés à Montemesola en 1891-1896, selon index. Non rattachée au noyau.",
+   "notes": "Épouse d'Onofrio Acquaviva, mère d'enfants nés à Montemesola en 1891-1898, selon index. Non rattachée au noyau.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -5017,11 +5018,12 @@
    "childrenIds": [
     "francesca-acquaviva-1891",
     "mose-acquaviva-1893",
-    "maria-lucia-acquaviva-1896"
+    "maria-lucia-acquaviva-1896",
+    "mose-acquaviva-1898"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux d'Angela Caliandro, père d'enfants nés à Montemesola en 1891-1896, selon index. Parents inconnus : fils possible de Mosè Acquaviva (prénom du grand-père repris chez son fils Mosè), non prouvé, aucun lien dessiné. Aucun lien prouvé avec Speramante Aquaviva.",
+   "notes": "Époux d'Angela Caliandro, père d'enfants nés à Montemesola en 1891-1898, selon index. Parents inconnus : fils possible de Mosè Acquaviva (prénom du grand-père repris chez son fils Mosè), non prouvé, aucun lien dessiné. Aucun lien prouvé avec Speramante Aquaviva.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -7270,6 +7272,42 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026, actes non lus)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.birthLikeDate.from=1890&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "mose-acquaviva-1898",
+   "name": "Mosè Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "19 nov. 1898 Montemesola 🇮🇹",
+    "year": 1898,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "onofrio-acquaviva-caliandro",
+    "angela-caliandro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils d'Onofrio Acquaviva × Angela Caliandro, selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026). Prénom repris après Mosè né en 1893, dont une carte donne le décès en 1898 : homonymes gardés séparés, acte non lu. Non rattaché au noyau, aucun lien prouvé avec Speramante Aquaviva.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Onofrio Acquaviva × Angela Caliandro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Onofrio&q.fatherSurname=Acquaviva&q.motherGivenName=Angela&q.motherSurname=Caliandro"
     }
    ]
   }
