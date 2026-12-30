@@ -1455,11 +1455,14 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "anna-leonarda-vampo-1887"
+    "anna-leonarda-vampo-1887",
+    "maria-lume-vampo-1884",
+    "leonardo-vampo-1885",
+    "cosima-vampo-1890"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père Anna Leonarda née 1887 Tarente, non rattaché à Maria",
+   "notes": "Père de Maria Lume 1884, Leonardo 1885, Anna Leonarda 1887 et Cosima 1890 avec Agata Santa Cinieri, selon index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026, naissances affichées à Grottaglie). Non rattaché à Maria Vampo, mère d'Anna née Vampo.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -1494,11 +1497,14 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "anna-leonarda-vampo-1887"
+    "anna-leonarda-vampo-1887",
+    "maria-lume-vampo-1884",
+    "leonardo-vampo-1885",
+    "cosima-vampo-1890"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère Anna Leonarda Vampo 1887",
+   "notes": "Mère de Maria Lume 1884, Leonardo 1885 (prénom affiché « Angela Santa » sur sa carte), Anna Leonarda 1887 et Cosima 1890 avec Cosimo Damiano Vampo, selon index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026). Non rattachée au noyau.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -4725,7 +4731,8 @@
     "francesca-acquaviva-1860",
     "elisabetta-acquaviva-1870",
     "salvadore-acquaviva-1873",
-    "maria-acquaviva-1875"
+    "maria-acquaviva-1875",
+    "onofrio-acquaviva-1863"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -4766,7 +4773,8 @@
     "francesca-acquaviva-1860",
     "elisabetta-acquaviva-1870",
     "salvadore-acquaviva-1873",
-    "maria-acquaviva-1875"
+    "maria-acquaviva-1875",
+    "onofrio-acquaviva-1863"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -5418,11 +5426,16 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "virgilia-aquaviva-1900"
+    "virgilia-aquaviva-1900",
+    "maria-teresa-acquaviva-1887",
+    "giovanna-acquaviva-1889",
+    "francesco-fedele-acquaviva-1892",
+    "vita-chiara-acquaviva-1895",
+    "maria-sofia-acquaviva-1897"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Épouse de Francesco Aquaviva, mère de Virgilia née en 1900 à Grottaglie, selon index. Non rattachée au noyau.",
+   "notes": "Épouse de Francesco Acquaviva/Aquaviva, mère de Maria Teresa 1887, Giovanna 1889, Francesco Fedele 1892, Vita Chiara 1895, Maria Sofia 1897 et Virgilia 1900, selon index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026). Non rattachée au noyau.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -5453,11 +5466,16 @@
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
    "childrenIds": [
-    "virgilia-aquaviva-1900"
+    "virgilia-aquaviva-1900",
+    "maria-teresa-acquaviva-1887",
+    "giovanna-acquaviva-1889",
+    "francesco-fedele-acquaviva-1892",
+    "vita-chiara-acquaviva-1895",
+    "maria-sofia-acquaviva-1897"
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux de Filomena Fornaro, père de Virgilia née en 1900 à Grottaglie, selon index. Aucun lien prouvé avec Speramante Aquaviva, mère de Michele et Angelino.",
+   "notes": "Époux de Filomena Fornaro, père de Maria Teresa 1887, Giovanna 1889, Francesco Fedele 1892, Vita Chiara 1895, Maria Sofia 1897 et Virgilia 1900, selon index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026) ; affiché aussi « Francesco di Paolo/di Paola » et nom de famille « Acquaviva » sur ces cartes, contre « Aquaviva » plus tôt. Aucun lien prouvé avec Speramante Aquaviva, mère de Michele et Angelino.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -7308,6 +7326,330 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index Onofrio Acquaviva × Angela Caliandro (cartes publiques du 30 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Onofrio&q.fatherSurname=Acquaviva&q.motherGivenName=Angela&q.motherSurname=Caliandro"
+    }
+   ]
+  },
+  {
+   "id": "maria-teresa-acquaviva-1887",
+   "name": "Maria Teresa Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "23 juin 1887 Grottaglie 🇮🇹",
+    "year": 1887,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-aquaviva-fornaro",
+    "filomena-fornaro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Francesco Acquaviva × Filomena Fornaro selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), sœur de Virgilia née en 1900 dans cette chaîne. Acte non lu, non rattachée au noyau, aucun lien prouvé avec Speramante Aquaviva.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesco Acquaviva × Filomena Fornaro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Francesco&q.fatherSurname=Acquaviva&q.motherGivenName=Filomena&q.motherSurname=Fornaro"
+    }
+   ]
+  },
+  {
+   "id": "giovanna-acquaviva-1889",
+   "name": "Giovanna Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "23 oct. 1889 Tarente 🇮🇹",
+    "year": 1889,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-aquaviva-fornaro",
+    "filomena-fornaro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Francesco Acquaviva × Filomena Fornaro selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), naissance affichée à Tarente alors que ses frères et sœurs de cette chaîne sont affichés à Grottaglie. Acte non lu, non rattachée au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesco Acquaviva × Filomena Fornaro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Francesco&q.fatherSurname=Acquaviva&q.motherGivenName=Filomena&q.motherSurname=Fornaro"
+    }
+   ]
+  },
+  {
+   "id": "francesco-fedele-acquaviva-1892",
+   "name": "Francesco Fedele Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "27 juill. 1892 Grottaglie 🇮🇹",
+    "year": 1892,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-aquaviva-fornaro",
+    "filomena-fornaro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Francesco di Paolo Acquaviva × Filomena Fornaro selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026) : le père est affiché « Francesco di Paolo/di Paola » sur certaines cartes et « Francesco » sur d'autres, variantes non fusionnées au-delà de cette chaîne. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesco Acquaviva × Filomena Fornaro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Francesco&q.fatherSurname=Acquaviva&q.motherGivenName=Filomena&q.motherSurname=Fornaro"
+    }
+   ]
+  },
+  {
+   "id": "vita-chiara-acquaviva-1895",
+   "name": "Vita Chiara Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "18 févr. 1895 Grottaglie 🇮🇹",
+    "year": 1895,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-aquaviva-fornaro",
+    "filomena-fornaro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Francesco di Paola Acquaviva × Filomena Fornaro selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026). Acte non lu, non rattachée au noyau, aucun lien prouvé avec Speramante Aquaviva.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesco Acquaviva × Filomena Fornaro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Francesco&q.fatherSurname=Acquaviva&q.motherGivenName=Filomena&q.motherSurname=Fornaro"
+    }
+   ]
+  },
+  {
+   "id": "maria-sofia-acquaviva-1897",
+   "name": "Maria Sofia Acquaviva",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "2 déc. 1897 Grottaglie 🇮🇹",
+    "year": 1897,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-aquaviva-fornaro",
+    "filomena-fornaro"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Francesco di Paola Acquaviva × Filomena Fornaro selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026). Acte non lu, non rattachée au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesco Acquaviva × Filomena Fornaro (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Francesco&q.fatherSurname=Acquaviva&q.motherGivenName=Filomena&q.motherSurname=Fornaro"
+    }
+   ]
+  },
+  {
+   "id": "maria-lume-vampo-1884",
+   "name": "Maria Lume Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "4 janv. 1884 Grottaglie 🇮🇹",
+    "year": 1884,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "14 juin 1884 Grottaglie 🇮🇹",
+    "year": 1884,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cosimo-damiano-vampo",
+    "agata-santa-cinieri"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Cosimo Damiano Vampo × Agata Santa Cinieri selon index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026) : naissance le 4 janv. 1884 et décès le 14 juin 1884 affichés sur deux cartes, lus comme la même enfant morte en bas âge. Acte non lu, non rattachée au noyau, aucun lien prouvé avec Maria Vampo.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Cosimo Damiano Vampo × Agata Santa Cinieri (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Vampo&q.anyPlace=Taranto%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Cosimo%20Damiano&q.fatherSurname=Vampo&q.motherGivenName=Agata%20Santa&q.motherSurname=Cinieri"
+    }
+   ]
+  },
+  {
+   "id": "leonardo-vampo-1885",
+   "name": "Leonardo Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "28 oct. 1885 Grottaglie 🇮🇹",
+    "year": 1885,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cosimo-damiano-vampo",
+    "agata-santa-cinieri"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Cosimo Damiano Vampo × Angela Santa Cinieri selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026) : prénom de la mère affiché « Angela Santa » contre « Agata Santa » sur les cartes de ses frères et sœurs, variante à vérifier sur acte, rattaché ici à la même chaîne en hypothèse. Non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Cosimo Damiano Vampo × Agata Santa Cinieri (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Vampo&q.anyPlace=Taranto%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Cosimo%20Damiano&q.fatherSurname=Vampo&q.motherGivenName=Agata%20Santa&q.motherSurname=Cinieri"
+    }
+   ]
+  },
+  {
+   "id": "cosima-vampo-1890",
+   "name": "Cosima Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "15 nov. 1890 Grottaglie 🇮🇹",
+    "year": 1890,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cosimo-damiano-vampo",
+    "agata-santa-cinieri"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Cosimo Damiano Vampo × Agata Santa Cinieri selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026). Une carte de décès affiche une Cosima Vampo née en 1891 à Grottaglie, décédée le 2 avr. 1892 à Tarente, fille de Cosimo Vampo × Agata Cinieri : même enfant avec année de naissance décalée ou sœur homonyme, identité non établie, décès non inscrit ici. Acte non lu, non rattachée au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Cosimo Damiano Vampo × Agata Santa Cinieri (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Vampo&q.anyPlace=Taranto%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Cosimo%20Damiano&q.fatherSurname=Vampo&q.motherGivenName=Agata%20Santa&q.motherSurname=Cinieri"
+    }
+   ]
+  },
+  {
+   "id": "onofrio-acquaviva-1863",
+   "name": "Onofrio Acquaviva",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1863 🇮🇹",
+    "year": 1863,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "22 juin 1863 Tarente 🇮🇹",
+    "year": 1863,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "mose-acquaviva-1832",
+    "maria-lucia-gerunda"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Mosè Acquaviva × Maria Gerunda (forme courte de Maria Lucia Gerunda) selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), né et décédé en 1863, entre Francesca née en 1860 et Elisabetta née en 1870. Prénom repris de son grand-père paternel Onofrio. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Mosè Acquaviva × Maria Lucia Gerunda (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Mos%C3%A8&q.fatherSurname=Acquaviva&q.motherGivenName=Maria%20Lucia&q.motherSurname=Gerunda"
     }
    ]
   }
