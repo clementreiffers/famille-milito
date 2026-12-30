@@ -4680,11 +4680,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père de Mosè Acquaviva né en 1832 à Montemesola, selon index. Aucun lien prouvé avec Speramante Aquaviva, mère de Michele et Angelino.",
+   "notes": "Père de Mosè Acquaviva né en 1832 à Montemesola, selon index. Une carte d'index du 30 déc. 2026 le donne époux de « Francesca Mricala » (probablement Francesca Imbricola, voir sa fiche) et fils de Matteo × Maria Internò, mais la carte de Francesca lui attribue les mêmes parents : filiation seulement possible, aucun lien parent dessiné, à trancher sur actes. Aucun lien prouvé avec Speramante Aquaviva, mère de Michele et Angelino.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    },
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Onofrio Acquaviva (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Onofrio&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
     }
    ]
   },
@@ -4694,15 +4698,15 @@
    "generation": 8,
    "branch": "milito",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "1791 Montemesola 🇮🇹",
+    "year": 1791,
+    "place": "Montemesola 🇮🇹",
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "16 juin 1872 Tarente 🇮🇹",
+    "year": 1872,
+    "place": "Tarente 🇮🇹",
     "actUrl": null
    },
    "job": null,
@@ -4715,11 +4719,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère de Mosè Acquaviva né en 1832, selon index. Non rattachée au noyau.",
+   "notes": "Mère de Mosè Acquaviva né en 1832, selon index. Identification probable, acte non lu, avec « Francesca Mricala » née en 1791 à Montemesola, décédée le 16 juin 1872 à Tarente, épouse d'Onofrio Acquaviva selon l'index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026) : même conjoint, même lieu, environ 41 ans à la naissance de Mosè, aucun autre porteur de « Mricala » dans les aperçus, Imbricola étant un nom local attesté. Cette carte lui donne pour parents Matteo × Maria Internò, mais une autre carte donne les mêmes parents à Onofrio : attribution contradictoire d'index, aucun lien parent dessiné, à trancher sur l'acte de décès de 1872 ou l'acte de mariage. Non rattachée au noyau.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy"
+    },
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesca Mricala (carte publique du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Francesca&q.surname=Mricala&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
     }
    ]
   },
@@ -7960,6 +7968,80 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 30 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Bagordo&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy&q.birthLikeDate.from=1880"
+    }
+   ]
+  },
+  {
+   "id": "matteo-pere-onofrio-ou-francesca",
+   "name": "Matteo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-interno",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Couple nommé par l'index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026) comme parents tantôt d'Onofrio Acquaviva, tantôt de son épouse Francesca Imbricola dite « Mricala » (1791-1872) : les deux attributions ne peuvent pas être vraies ensemble, donc aucun enfant dessiné et nom de famille de Matteo non tranché. Hypothèse non rattachée au noyau, à trancher sur l'acte de décès de Francesca en 1872 ou l'acte de mariage.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesca Mricala (carte publique du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Francesca&q.surname=Mricala&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
+    },
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Onofrio Acquaviva (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Onofrio&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
+    }
+   ]
+  },
+  {
+   "id": "maria-interno",
+   "name": "Maria Internò",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "matteo-pere-onofrio-ou-francesca",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Couple nommé par l'index FamilySearch Tarente 1809-1926 (cartes publiques du 30 déc. 2026) comme parents tantôt d'Onofrio Acquaviva, tantôt de son épouse Francesca Imbricola dite « Mricala » (1791-1872) : les deux attributions ne peuvent pas être vraies ensemble, donc aucun enfant dessiné et nom de famille de Matteo non tranché. Hypothèse non rattachée au noyau, à trancher sur l'acte de décès de Francesca en 1872 ou l'acte de mariage.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Francesca Mricala (carte publique du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Francesca&q.surname=Mricala&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
+    },
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Onofrio Acquaviva (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.givenName=Onofrio&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Lecce%2C%20Apulia%2C%20Italy"
     }
    ]
   }
