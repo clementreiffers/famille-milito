@@ -3421,7 +3421,12 @@
    "parentsUncertain": true,
    "parentLinkNote": "Hypothèse Geneanet sans source, à vérifier sur acte",
    "childrenIds": [
-    "cosimo-pinto-1879"
+    "cosimo-pinto-1879",
+    "lionardo-antonio-pinto-1863",
+    "leonardo-antonio-pinto-1872",
+    "maria-francesca-pinto-1874",
+    "ciro-leonardo-pinto-1876",
+    "eligia-pinto-1883"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -3456,7 +3461,12 @@
    "parentsUncertain": true,
    "parentLinkNote": "Hypothèse Geneanet sans source, à vérifier sur acte",
    "childrenIds": [
-    "cosimo-pinto-1879"
+    "cosimo-pinto-1879",
+    "lionardo-antonio-pinto-1863",
+    "leonardo-antonio-pinto-1872",
+    "maria-francesca-pinto-1874",
+    "ciro-leonardo-pinto-1876",
+    "eligia-pinto-1883"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -4119,7 +4129,9 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "bellisario-milito-1873"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Épouse de Pietro Milito né en 1849, selon index. Non rattachée au noyau.",
@@ -4155,7 +4167,9 @@
    ],
    "parentsUncertain": true,
    "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
-   "childrenIds": [],
+   "childrenIds": [
+    "bellisario-milito-1873"
+   ],
    "migration": null,
    "certainty": "hypothese",
    "notes": "Fils de Bellisario Milito × Annunziata Pesola, époux de Cosima Corrente, selon index (une carte le transcrit Pietro Melito). Distinct des Pietro époux de Nunzia Tramonte, époux de Grazia Sgobio et de la fiche 1852. Rattachement au noyau non prouvé.",
@@ -7650,6 +7664,222 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index Mosè Acquaviva × Maria Lucia Gerunda (cartes publiques du 30 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Acquaviva&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Mos%C3%A8&q.fatherSurname=Acquaviva&q.motherGivenName=Maria%20Lucia&q.motherSurname=Gerunda"
+    }
+   ]
+  },
+  {
+   "id": "lionardo-antonio-pinto-1863",
+   "name": "Lionardo Antonio Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1863 🇮🇹",
+    "year": 1863,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "10 nov. 1864 Tarente 🇮🇹",
+    "year": 1864,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Giuseppe Pinto × Pasqua Maria La Grotta selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), frère de Cosimo Pinto né en 1879. Prénom transcrit « Lionardo » sur la carte, à vérifier sur acte ; mort enfant. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Giuseppe Pinto × Pasqua Maria La Grotta (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Pinto&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Giuseppe&q.fatherSurname=Pinto&q.motherGivenName=Pasqua%20Maria&q.motherSurname=La%20Grotta"
+    }
+   ]
+  },
+  {
+   "id": "leonardo-antonio-pinto-1872",
+   "name": "Leonardo Antonio Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1872 Grottaglie 🇮🇹",
+    "year": 1872,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "17 août 1872 Tarente 🇮🇹",
+    "year": 1872,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Giuseppe Pinto × Pasqua Maria La Grotta selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), frère de Cosimo Pinto né en 1879, mort l'année de sa naissance. Prénom repris après Lionardo Antonio né en 1863, homonymes séparés. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Giuseppe Pinto × Pasqua Maria La Grotta (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Pinto&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Giuseppe&q.fatherSurname=Pinto&q.motherGivenName=Pasqua%20Maria&q.motherSurname=La%20Grotta"
+    }
+   ]
+  },
+  {
+   "id": "maria-francesca-pinto-1874",
+   "name": "Maria Francesca Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1874 Grottaglie 🇮🇹",
+    "year": 1874,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "23 juin 1874 Tarente 🇮🇹",
+    "year": 1874,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Giuseppe Pinto × Pasqua Maria La Grotta selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), sœur de Cosimo Pinto né en 1879, morte l'année de sa naissance. Acte non lu, non rattachée au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Giuseppe Pinto × Pasqua Maria La Grotta (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Pinto&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Giuseppe&q.fatherSurname=Pinto&q.motherGivenName=Pasqua%20Maria&q.motherSurname=La%20Grotta"
+    }
+   ]
+  },
+  {
+   "id": "ciro-leonardo-pinto-1876",
+   "name": "Ciro Leonardo Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "23 juill. 1876 Grottaglie 🇮🇹",
+    "year": 1876,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Giuseppe Pinto × Pasqua Maria La Grotta selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), frère de Cosimo Pinto né en 1879. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Giuseppe Pinto × Pasqua Maria La Grotta (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Pinto&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Giuseppe&q.fatherSurname=Pinto&q.motherGivenName=Pasqua%20Maria&q.motherSurname=La%20Grotta"
+    }
+   ]
+  },
+  {
+   "id": "eligia-pinto-1883",
+   "name": "Eligia Pinto",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "11 mars 1883 Tarente 🇮🇹",
+    "year": 1883,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giuseppe-pinto-1833",
+    "pasqua-maria-la-grotta-1841"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Giuseppe Pinto × Pasqua Maria La Grotta selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), sœur de Cosimo Pinto né en 1879 ; lieu de naissance affiché Tarente sur la carte, à vérifier sur acte. Acte non lu, non rattachée au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Giuseppe Pinto × Pasqua Maria La Grotta (cartes publiques du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Pinto&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Giuseppe&q.fatherSurname=Pinto&q.motherGivenName=Pasqua%20Maria&q.motherSurname=La%20Grotta"
+    }
+   ]
+  },
+  {
+   "id": "bellisario-milito-1873",
+   "name": "Bellisario Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1873 Tarente 🇮🇹",
+    "year": 1873,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "13 nov. 1873 Tarente 🇮🇹",
+    "year": 1873,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "pietro-milito-1849",
+    "cosima-corrente"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils de Pietro Milito (né en 1849) × Cosima Corrente selon index FamilySearch Tarente 1809-1926 (carte publique du 30 déc. 2026), mort l'année de sa naissance, prénom repris de son grand-père paternel Bellisario. Acte non lu, non rattaché au noyau.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Pietro Milito × Cosima Corrente (carte publique du 30 déc. 2026)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Apulia%2C%20Italy&q.fatherGivenName=Pietro&q.fatherSurname=Milito&q.motherGivenName=Cosima&q.motherSurname=Corrente"
     }
    ]
   }
