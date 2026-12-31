@@ -1094,7 +1094,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère Cosima et Ciro Michele Milito Relevé connecté du 29 déc. 2026 : fratrie complétée Grazia 1868-1873, Giovanni 1871, Annunziata 1874, Annunziata 1876, Maria 1880, Cosimo 1883, en plus de Cosima 1879, Ciro Michele 1880 et Angelo 1884 déjà présents, sans doublon. Cartes publiques du 31 déc. 2026 : enfants supplémentaires Luigi 1885, Anna Rosa 1889, Grazia 1891, Rosa 1892, Vincenzo 1895 et Vincenzo 1899 ajoutés en hypothèse ; Vincenzo 1899 contredit le décès de Pietro en 1896, homonyme possible.",
+   "notes": "Mère Cosima et Ciro Michele Milito Relevé connecté du 29 déc. 2026 : fratrie complétée Grazia 1868-1873, Giovanni 1871, Annunziata 1874, Annunziata 1876, Maria 1880, Cosimo 1883, en plus de Cosima 1879, Ciro Michele 1880 et Angelo 1884 déjà présents, sans doublon. Cartes publiques du 31 déc. 2026 : enfants supplémentaires Luigi 1885, Anna Rosa 1889, Grazia 1891, Rosa 1892, Vincenzo 1895 et Vincenzo 1899 ajoutés en hypothèse ; Vincenzo 1899 contredit le décès de Pietro en 1896, homonyme possible. Carte FamilySearch du 31 déc. 2026 affichant pour une Grazia Sgobio épouse de Pietro Milito un père « Vito Milito » et une mère Caterina Internò : conflit d'index probable sur le père (nom Milito pour une Sgobio), identité de Caterina Internò avec celle de l'arbre non établie, parents non dessinés sans acte.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index",
@@ -1107,6 +1107,10 @@
     {
      "label": "FamilySearch connecté, index Tarente 1809-1926 / arbre (relevé du 29 déc. 2026)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&q=Grazia%20Sgobio%20Montemesola"
+    },
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Grazia Sgobio/Sgobbio (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Grazia&q.surname=Sgobio&tab=records"
     }
    ]
   },
@@ -8764,6 +8768,2153 @@
     {
      "label": "FamilySearch Tarente 1809-1926, index Vito Milito × Maria Casarano (cartes publiques du 31 déc. 2026, 12 cartes, session non connectée)",
      "url": "https://www.familysearch.org/en/search/discovery/results?tab=records&page=1&results=12&f.collectionId=1937541&q.fatherGivenName=Vito&q.fatherSurname=Milito&q.motherGivenName=Maria&q.motherSurname=Casarano&q.surname=Milito"
+    }
+   ]
+  },
+  {
+   "id": "francesco-fornaro-montemesola",
+   "name": "Francesco Fornaro",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giuseppa-annichiarico",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-rosaria-fornaro-1899"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Maria Rosaria Fornaro née en 1899 à Montemesola, avec Giuseppa Annichiarico. Distinct sans preuve des Fornaro de Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Rosaria Fornaro (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria%20Rosaria&q.surname=Fornaro&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "giuseppa-annichiarico",
+   "name": "Giuseppa Annichiarico",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-fornaro-montemesola",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-rosaria-fornaro-1899"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée de Maria Rosaria Fornaro née en 1899 à Montemesola, orthographe de l'index. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Rosaria Fornaro (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria%20Rosaria&q.surname=Fornaro&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-rosaria-fornaro-1899",
+   "name": "Maria Rosaria Fornaro",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "24 déc. 1899 Montemesola 🇮🇹",
+    "year": 1899,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-fornaro-montemesola",
+    "giuseppa-annichiarico"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Une autre carte la donne épouse d'un Vito Milito, sans dire lequel : identité avec Vito né en 1880 fils de Giovanni × Caterina Morelli possible mais non prouvée, écart d'âge d'environ 19 ans, aucun lien de conjoint dessiné. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Rosaria Fornaro (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria%20Rosaria&q.surname=Fornaro&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "immacolata-galianda",
+   "name": "Immacolata Galianda",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Carte Tarente la donnant épouse d'un Vito Milito, sans événement affiché ni identification du Vito concerné, aucun lien de conjoint dessiné. Distincte d'Immacolata Galianda née et décédée en 1877 à Monteiasi, homonymes séparées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Vito Milito (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Vito&q.surname=Milito&q.birthLikeDate.from=1880&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cosima-maria-milito-1862",
+   "name": "Cosima Maria Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1862",
+    "year": 1862,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché Giuseppe Milito, mère tronquée dans l'aperçu public ; lien avec les chaînes Milito connues non établi, parents non dessinés. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Cosima Damiana Milito (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Cosima%20Damiana&q.surname=Milito&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-sgobbio",
+   "name": "Francesco Sgobbio",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-assunta-gemma",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "grazia-sgobbio-1894"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Grazia Sgobbio née en 1894. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Grazia Sgobio/Sgobbio (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Grazia&q.surname=Sgobio&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-assunta-gemma",
+   "name": "Maria Assunta Gemma",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-sgobbio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "grazia-sgobbio-1894"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée de Grazia Sgobbio née en 1894. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Grazia Sgobio/Sgobbio (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Grazia&q.surname=Sgobio&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "grazia-sgobbio-1894",
+   "name": "Grazia Sgobbio",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "16 févr. 1894 Tarente 🇮🇹",
+    "year": 1894,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-sgobbio",
+    "maria-assunta-gemma"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Variante Sgobbio, trop jeune pour être Grazia Sgobio épouse de Pietro Milito : homonyme séparée. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Grazia Sgobio/Sgobbio (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Grazia&q.surname=Sgobio&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "bellisario-scaglioso",
+   "name": "Bellisario Scaglioso",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "grazia-arcadio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "cira-scaglioso-1847"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Cira Scaglioso née en 1847 à Grottaglie, avec Grazia Arcadio. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "grazia-arcadio",
+   "name": "Grazia Arcadio",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "bellisario-scaglioso",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "cira-scaglioso-1847"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée de Cira Scaglioso née en 1847 à Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cira-scaglioso-1847",
+   "name": "Cira Scaglioso",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1847 Grottaglie 🇮🇹",
+    "year": 1847,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1867 Tarente 🇮🇹",
+    "year": 1867,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "bellisario-scaglioso",
+    "grazia-arcadio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Distincte d'Angela Cira Scaglioso épouse d'Angelo Ciro Acquaviva, homonymes séparées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-scaglioso",
+   "name": "Francesco Scaglioso",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "oronza-muscella",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "pasqua-cira-scaglioso-1876"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Pasqua Cira Scaglioso née en 1876. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "oronza-muscella",
+   "name": "Oronza Muscella",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-scaglioso",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "pasqua-cira-scaglioso-1876"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée de Pasqua Cira Scaglioso née en 1876. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-cira-scaglioso-1876",
+   "name": "Pasqua Cira Scaglioso",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1876",
+    "year": 1876,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "15 oct. 1876 Grottaglie 🇮🇹",
+    "year": 1876,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-scaglioso",
+    "oronza-muscella"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Décédée nourrisson selon l'index. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Angela Cira Scaglioso (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Angela%20Cira&q.surname=Scaglioso&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cosimo-cinieri",
+   "name": "Cosimo Cinieri",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "annunziata-mancino",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "agata-elena-cinieri-1890"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché d'Agata Elena Cinieri née en 1890 à Tarente. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Agata Cinieri (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Agata&q.surname=Cinieri&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "annunziata-mancino",
+   "name": "Annunziata Mancino",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "cosimo-cinieri",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "agata-elena-cinieri-1890"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée d'Agata Elena Cinieri née en 1890 à Tarente. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Agata Cinieri (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Agata&q.surname=Cinieri&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "agata-elena-cinieri-1890",
+   "name": "Agata Elena Cinieri",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "25 sept. 1890 Tarente 🇮🇹",
+    "year": 1890,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cosimo-cinieri",
+    "annunziata-mancino"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Distincte d'Agata Santa Cinieri épouse de Cosimo Damiano Vampo ; parenté éventuelle non prouvée. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Agata Cinieri (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Agata&q.surname=Cinieri&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "luca-vampo-angiulli",
+   "name": "Luca Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-carmela-angiulli",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "eligia-antonia-maria-vampo-1880",
+    "maria-antonia-vampo-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Carmela Angiulli à Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-carmela-angiulli",
+   "name": "Maria Carmela Angiulli",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "luca-vampo-angiulli",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "eligia-antonia-maria-vampo-1880",
+    "maria-antonia-vampo-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Luca Vampo à Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "eligia-antonia-maria-vampo-1880",
+   "name": "Eligia Antonia Maria Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "16 janv. 1880 Grottaglie 🇮🇹",
+    "year": 1880,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "luca-vampo-angiulli",
+    "maria-carmela-angiulli"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Luca Vampo × Maria Carmela Angiulli. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-antonia-vampo-1884",
+   "name": "Maria Antonia Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "12 déc. 1884 Grottaglie 🇮🇹",
+    "year": 1884,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "luca-vampo-angiulli",
+    "maria-carmela-angiulli"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Luca Vampo × Maria Carmela Angiulli. Aucune Antonietta Vampo exacte vue dans cet aperçu. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "ciro-francesco-vampo",
+   "name": "Ciro Francesco Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "cosima-damiana-cicala",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonia-leonarda-vampo-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Cosima Damiana Cicala à Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cosima-damiana-cicala",
+   "name": "Cosima Damiana Cicala",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "ciro-francesco-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonia-leonarda-vampo-1884"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Ciro Francesco Vampo à Grottaglie. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonia-leonarda-vampo-1884",
+   "name": "Antonia Leonarda Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "1er févr. 1884 Grottaglie 🇮🇹",
+    "year": 1884,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "ciro-francesco-vampo",
+    "cosima-damiana-cicala"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Ciro Francesco Vampo × Cosima Damiana Cicala. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "michele-vampo-annicchiarico",
+   "name": "Michele Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-elisabetta-annicchiarico",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonio-vampo-1880",
+    "antonio-vampo-1882"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Elisabetta Annicchiarico. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-elisabetta-annicchiarico",
+   "name": "Maria Elisabetta Annicchiarico",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "michele-vampo-annicchiarico",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonio-vampo-1880",
+    "antonio-vampo-1882"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Michele Vampo. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-vampo-1880",
+   "name": "Antonio Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "21 févr. 1880 Grottaglie 🇮🇹",
+    "year": 1880,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-vampo-annicchiarico",
+    "maria-elisabetta-annicchiarico"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils affiché de Michele Vampo × Maria Elisabetta Annicchiarico ; homonyme séparé d'Antonio Vampo né en 1882, mêmes parents affichés, prénom peut-être repris. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-vampo-1882",
+   "name": "Antonio Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "16 juin 1882 Tarente 🇮🇹",
+    "year": 1882,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "michele-vampo-annicchiarico",
+    "maria-elisabetta-annicchiarico"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils affiché de Michele Vampo × Maria Elisabetta Annicchiarico ; homonyme séparé d'Antonio Vampo né en 1880, mêmes parents affichés, prénom peut-être repris. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "lucia-vampo-mere-leonardo",
+   "name": "Lucia Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "leonardo-antonio-vampo-1824"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère affichée de Leonardo Antonio Vampo né en 1824 à Grottaglie, père non affiché dans l'aperçu. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "leonardo-antonio-vampo-1824",
+   "name": "Leonardo Antonio Vampo",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": "1824 Grottaglie 🇮🇹",
+    "year": 1824,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "24 nov. 1878",
+    "year": 1878,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "agnese-chirico",
+   "parentIds": [
+    "lucia-vampo-mere-leonardo"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [
+    "antonio-vampo-1868"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Aussi affiché Leonardantonio, fils de Lucia Vampo, époux d'Agnese Chirico. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "agnese-chirico",
+   "name": "Agnese Chirico",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "leonardo-antonio-vampo-1824",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonio-vampo-1868"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Leonardo Antonio Vampo (1824-1878). Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-vampo-1868",
+   "name": "Antonio Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1868",
+    "year": 1868,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "10 oct. 1868",
+    "year": 1868,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "leonardo-antonio-vampo-1824",
+    "agnese-chirico"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fils affiché de Leonardo Antonio Vampo × Agnese Chirico, décédé nourrisson. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-vampo-sanarica",
+   "name": "Francesco Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-sanarica",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonia-maria-vampo-1861"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Sanarica, nom de famille sous-entendu par la carte de leur fille. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-sanarica",
+   "name": "Maria Sanarica",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-vampo-sanarica",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "antonia-maria-vampo-1861"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Francesco Vampo. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonia-maria-vampo-1861",
+   "name": "Antonia Maria Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1861 Grottaglie 🇮🇹",
+    "year": 1861,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1865 Tarente 🇮🇹",
+    "year": 1865,
+    "place": "Tarente 🇮🇹",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-vampo-sanarica",
+    "maria-sanarica"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Francesco Vampo × Maria Sanarica. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Antonietta Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Antonietta&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "gaetano-vampo",
+   "name": "Gaetano Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "agata-quaranta",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-concetta-immacolata-vampo-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché d'Agata Quaranta. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "agata-quaranta",
+   "name": "Agata Quaranta",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "gaetano-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-concetta-immacolata-vampo-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Gaetano Vampo. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-concetta-immacolata-vampo-1879",
+   "name": "Maria Concetta Immacolata Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "1879",
+    "year": 1879,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "29 juin 1879",
+    "year": 1879,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "gaetano-vampo",
+    "agata-quaranta"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Gaetano Vampo × Agata Quaranta, décédée nourrisson. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "ciro-vampo-arcadio",
+   "name": "Ciro Vampo",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giuseppa-arcadio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-carmela-vampo-1810"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Giuseppa Arcadio ; distinct des autres Ciro Vampo de l'arbre, homonymes séparés. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "giuseppa-arcadio",
+   "name": "Giuseppa Arcadio",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "ciro-vampo-arcadio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-carmela-vampo-1810"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Ciro Vampo, mère de Maria Carmela Vampo née en 1810. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-carmela-vampo-1810",
+   "name": "Maria Carmela Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1810",
+    "year": 1810,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "25 déc. 1887",
+    "year": 1887,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-quaranta",
+   "parentIds": [
+    "ciro-vampo-arcadio",
+    "giuseppa-arcadio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Ciro Vampo × Giuseppa Arcadio, épouse de Francesco Quaranta. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-quaranta",
+   "name": "Francesco Quaranta",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-carmela-vampo-1810",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Carmela Vampo (1810-1887). Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "gesue-vampo",
+   "name": "Gesuè Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-vampo-1821"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Maria Vampo née en 1821, nom de famille sous-entendu. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-vampo-1821",
+   "name": "Maria Vampo",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": "1821",
+    "year": 1821,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1866",
+    "year": 1866,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pietro-corrente",
+   "parentIds": [
+    "gesue-vampo"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Gesuè Vampo, épouse de Pietro Corrente. Distincte de Maria Vampo mère d'Anna née Vampo et de Maria Vampo née en 1819, homonymes séparées, aucun conjoint Pinto affiché. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "pietro-corrente",
+   "name": "Pietro Corrente",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-vampo-1821",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Vampo née en 1821. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "luca-vampo-ancien",
+   "name": "Luca Vampo",
+   "generation": 9,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-vampo-1819"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père affiché de Maria Vampo née en 1819 ; distinct, vu l'écart d'âge, du Luca Vampo époux de Maria Carmela Angiulli vers 1880, homonymes séparés. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-vampo-1819",
+   "name": "Maria Vampo",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": "1819",
+    "year": 1819,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1867",
+    "year": 1867,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vito-corrente",
+   "parentIds": [
+    "luca-vampo-ancien"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Luca Vampo, épouse de Vito Corrente. Distincte de Maria Vampo mère d'Anna née Vampo et de Maria Vampo née en 1821, homonymes séparées, aucun conjoint Pinto affiché. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "vito-corrente",
+   "name": "Vito Corrente",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-vampo-1819",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Vampo née en 1819. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-lionardo-vampo",
+   "name": "Antonio Lionardo Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-addolorata-chiuna",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-geltrude-vampo-1875"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Addolorata Chiuna. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-addolorata-chiuna",
+   "name": "Maria Addolorata Chiuna",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "antonio-lionardo-vampo",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-geltrude-vampo-1875"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée d'Antonio Lionardo Vampo ; Chiuna/Chisena variantes possibles non fusionnées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-geltrude-vampo-1875",
+   "name": "Maria Geltrude Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "28 nov. 1875",
+    "year": 1875,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-lionardo-vampo",
+    "maria-addolorata-chiuna"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée d'Antonio Lionardo Vampo × Maria Addolorata Chiuna. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-vampo-chisena",
+   "name": "Antonio Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-addolorata-chisena",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-vittoria-vampo-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Addolorata Chisena ; identité avec Antonio Lionardo Vampo non établie, fiches séparées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-addolorata-chisena",
+   "name": "Maria Addolorata Chisena",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "antonio-vampo-chisena",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-vittoria-vampo-1879"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée d'Antonio Vampo ; Chisena/Chiuna variantes possibles non fusionnées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-vittoria-vampo-1879",
+   "name": "Maria Vittoria Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": "2 oct. 1879",
+    "year": 1879,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-vampo-chisena",
+    "maria-addolorata-chisena"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée d'Antonio Vampo × Maria Addolorata Chisena. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "luca-vampo-cafforio",
+   "name": "Luca Vampo",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-cira-cafforio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-illuminata-vampo-1842"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Cira Cafforio ; identité avec les autres Luca Vampo non établie, fiches séparées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-cira-cafforio",
+   "name": "Maria Cira Cafforio",
+   "generation": 8,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "luca-vampo-cafforio",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-illuminata-vampo-1842"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Luca Vampo. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-illuminata-vampo-1842",
+   "name": "Maria Illuminata Vampo",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": "1842",
+    "year": 1842,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "4 sept. 1886",
+    "year": 1886,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "ciro-motolese",
+   "parentIds": [
+    "luca-vampo-cafforio",
+    "maria-cira-cafforio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Luca Vampo × Maria Cira Cafforio, épouse de Ciro Motolese. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "ciro-motolese",
+   "name": "Ciro Motolese",
+   "generation": 7,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-illuminata-vampo-1842",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Maria Illuminata Vampo (1842-1886). Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-vampo-annicchiarico",
+   "name": "Francesco Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "rosa-annicchiarico",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-crocifissa-vampo-1890"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux affiché de Rosa Annicchiarico ; identité avec Francesco Vampo époux de Maria Sanarica non établie, fiches séparées. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "rosa-annicchiarico",
+   "name": "Rosa Annicchiarico",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "francesco-vampo-annicchiarico",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "maria-crocifissa-vampo-1890"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse affichée de Francesco Vampo. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-crocifissa-vampo-1890",
+   "name": "Maria Crocifissa Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "8 juin 1890",
+    "year": 1890,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francesco-vampo-annicchiarico",
+    "rosa-annicchiarico"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement au noyau d'Anna non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille affichée de Francesco Vampo × Rosa Annicchiarico. Index FamilySearch Tarente 1809-1926, cartes publiques du 31 déc. 2026, acte non lu, hypothèse non rattachée au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index Maria Vampo, cartes Vampo de Grottaglie (cartes publiques du 31 déc. 2026, session non connectée, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results/?q.givenName=Maria&q.surname=Vampo&tab=records"
     }
    ]
   }
