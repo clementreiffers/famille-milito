@@ -1256,7 +1256,8 @@
     "cosimo-milito-1889-casarano",
     "palma-milito-1892-casarano",
     "giuseppe-milito-1894-casarano",
-    "luigi-milito-1897-casarano"
+    "luigi-milito-1897-casarano",
+    "antonio-milito-1900-casarano"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -1305,7 +1306,8 @@
     "cosimo-milito-1889-casarano",
     "palma-milito-1892-casarano",
     "giuseppe-milito-1894-casarano",
-    "luigi-milito-1897-casarano"
+    "luigi-milito-1897-casarano",
+    "antonio-milito-1900-casarano"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -3641,7 +3643,8 @@
     "cosimo-milito-1890-morelli",
     "leonardo-milito-1891-morelli",
     "giovanni-milito-pere",
-    "nunziata-milito-1892-morelli"
+    "nunziata-milito-1892-morelli",
+    "cosimo-milito-1900-morelli"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -3699,7 +3702,8 @@
     "cosimo-milito-1890-morelli",
     "leonardo-milito-1891-morelli",
     "giovanni-milito-pere",
-    "nunziata-milito-1892-morelli"
+    "nunziata-milito-1892-morelli",
+    "cosimo-milito-1900-morelli"
    ],
    "migration": null,
    "certainty": "hypothese",
@@ -4738,7 +4742,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Fille de Cosimo Milito × Marina Renò, selon index. Rattachement au noyau non prouvé. Carte relue le 28 déc. 2026 au soir : naissance affichée le 1er févr. 1900 à Montemesola, Cosimo × Marina Renò, contre 8 avr. 1900 noté plus tôt ; écart de date d'index non tranché, acte à lire. Correction 2e passe FamilySearch connectée : naissance 13 septembre 1900 dans la fratrie exacte Cosimo × Marina Renò ; les dates 1er févr. et 8 avr. 1900 relevées avant restent un conflit d'index à trancher sur l'acte.",
+   "notes": "Fille de Cosimo Milito × Marina Renò, selon index. Rattachement au noyau non prouvé. Carte relue le 28 déc. 2026 au soir : naissance affichée le 1er févr. 1900 à Montemesola, Cosimo × Marina Renò, contre 8 avr. 1900 noté plus tôt ; écart de date d'index non tranché, acte à lire. Correction 2e passe FamilySearch connectée : naissance 13 septembre 1900 dans la fratrie exacte Cosimo × Marina Renò ; les dates 1er févr. et 8 avr. 1900 relevées avant restent un conflit d'index à trancher sur l'acte. Aperçu public du 31 déc. 2026 : naissance affichée le 8 avril 1900, mêmes parents Cosimo × Marina Renò, conflit de date d'index toujours non tranché.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (cartes publiques du 28 déc. 2026)",
@@ -11117,6 +11121,866 @@
     {
      "label": "FamilySearch connecté, collection Tarente 1809-1926, relevé du 31 déc. 2026 (actes/index, images non jointes)",
      "url": "https://www.familysearch.org/"
+    }
+   ]
+  },
+  {
+   "id": "raffaele-milito-pasqua",
+   "name": "Raffaele Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pasqua-ligorio-raffaele",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "francesco-milito-1900-raffaele",
+    "giuseppe-milito-1900-raffaele"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito : identité non établie, acte à lire. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-ligorio-raffaele",
+   "name": "Pasqua Ligorio",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "raffaele-milito-pasqua",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "francesco-milito-1900-raffaele",
+    "giuseppe-milito-1900-raffaele"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Raffaele Milito, mère d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito : identité non établie, acte à lire. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "vito-milito-nunzia-1900",
+   "name": "Vito Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "nunzia-tramonte-1900",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "luigi-milito-1900-nunzia",
+    "lucia-milito-1900-nunzia"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Nunzia Tramonte, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Nunzia Tramonte homonyme gardée séparée de Nunzia Tramonte (1794), épouse de Pietro Milito : une mère en 1900 ne peut pas être celle de 1794, identité non établie. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "nunzia-tramonte-1900",
+   "name": "Nunzia Tramonte",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vito-milito-nunzia-1900",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "luigi-milito-1900-nunzia",
+    "lucia-milito-1900-nunzia"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Vito Milito, mère d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Nunzia Tramonte homonyme gardée séparée de Nunzia Tramonte (1794), épouse de Pietro Milito : une mère en 1900 ne peut pas être celle de 1794, identité non établie. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cataldo-milito-grazia-1900",
+   "name": "Cataldo Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "grazia-sgobio-cataldo",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "maria-milito-1900-cataldo"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Grazia Sgobio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Cataldo non identifié à Cataldo Milito né en 1874 (fils de Pietro × Grazia Sgobio) ni à Cataldo né en 1892 (fils de Giovanni × Caterina Morelli) ; Grazia Sgobio homonyme gardée séparée de l'épouse de Pietro Milito. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "grazia-sgobio-cataldo",
+   "name": "Grazia Sgobio",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "cataldo-milito-grazia-1900",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "maria-milito-1900-cataldo"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Cataldo Milito, mère d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Cataldo non identifié à Cataldo Milito né en 1874 (fils de Pietro × Grazia Sgobio) ni à Cataldo né en 1892 (fils de Giovanni × Caterina Morelli) ; Grazia Sgobio homonyme gardée séparée de l'épouse de Pietro Milito. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-milito-caterina-1900",
+   "name": "Antonio Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "caterina-interno-antonio",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "antonia-milito-1900-antonio",
+    "giuseppe-milito-1900-antonio",
+    "michele-milito-1900-antonio"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Caterina Internò, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Caterina Internò homonyme gardée séparée de Caterina Interno' née en 1818, épouse de Vito Michele Giuseppe Milito : identité non établie. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "caterina-interno-antonio",
+   "name": "Caterina Internò",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "antonio-milito-caterina-1900",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "antonia-milito-1900-antonio",
+    "giuseppe-milito-1900-antonio",
+    "michele-milito-1900-antonio"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Antonio Milito, mère d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Caterina Internò homonyme gardée séparée de Caterina Interno' née en 1818, épouse de Vito Michele Giuseppe Milito : identité non établie. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "vincenzo-milito-pasqua",
+   "name": "Vincenzo Milito",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pasqua-ligorio-vincenzo",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "pasquale-milito-1900-vincenzo"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Vincenzo non identifié aux Vincenzo Milito nés en 1895 et 1899 (fils de Pietro × Grazia Sgobio) ; Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito et de celle de Raffaele Milito. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "pasqua-ligorio-vincenzo",
+   "name": "Pasqua Ligorio",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "vincenzo-milito-pasqua",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "pasquale-milito-1900-vincenzo"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Vincenzo Milito, mère d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Vincenzo non identifié aux Vincenzo Milito nés en 1895 et 1899 (fils de Pietro × Grazia Sgobio) ; Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito et de celle de Raffaele Milito. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "francesco-milito-1900-raffaele",
+   "name": "Francesco Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "11 juin 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "raffaele-milito-pasqua",
+    "pasqua-ligorio-raffaele"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Raffaele Milito × Pasqua Ligorio, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-milito-1900-raffaele",
+   "name": "Giuseppe Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "11 janv. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "raffaele-milito-pasqua",
+    "pasqua-ligorio-raffaele"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Raffaele Milito × Pasqua Ligorio, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "luigi-milito-1900-nunzia",
+   "name": "Luigi Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "18 mars 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-nunzia-1900",
+    "nunzia-tramonte-1900"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Vito Milito × Nunzia Tramonte, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "lucia-milito-1900-nunzia",
+   "name": "Lucia Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "22 janv. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-nunzia-1900",
+    "nunzia-tramonte-1900"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Vito Milito × Nunzia Tramonte, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-milito-1900-cataldo",
+   "name": "Maria Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "12 juin 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "cataldo-milito-grazia-1900",
+    "grazia-sgobio-cataldo"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Cataldo Milito × Grazia Sgobio, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonio-milito-1900-casarano",
+   "name": "Antonio Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "7 janv. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vito-milito-casarano",
+    "maria-casarano"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Vito Milito × Maria Casarano, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonia-milito-1900-antonio",
+   "name": "Antonia Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "15 févr. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-milito-caterina-1900",
+    "caterina-interno-antonio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Antonio Milito × Caterina Internò, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "giuseppe-milito-1900-antonio",
+   "name": "Giuseppe Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "9 janv. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-milito-caterina-1900",
+    "caterina-interno-antonio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Antonio Milito × Caterina Internò, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "michele-milito-1900-antonio",
+   "name": "Michele Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "23 mars 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "antonio-milito-caterina-1900",
+    "caterina-interno-antonio"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Antonio Milito × Caterina Internò, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "pasquale-milito-1900-vincenzo",
+   "name": "Pasquale Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "21 févr. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "vincenzo-milito-pasqua",
+    "pasqua-ligorio-vincenzo"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Vincenzo Milito × Pasqua Ligorio, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "cosimo-milito-1900-morelli",
+   "name": "Cosimo Milito",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "15 avr. 1900 Montemesola 🇮🇹",
+    "year": 1900,
+    "place": "Montemesola 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-milito-1857",
+    "caterina-morelli-1864"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Giovanni Milito × Caterina Morelli, né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public du 31 déc. 2026, acte non lu). Rattachement au noyau d'Anna non prouvé, homonymes gardés séparés.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "giovanni-vampo-pignatelli",
+   "name": "Giovanni Vampo",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "maria-giuseppa-pignatelli-giovanni",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "antonia-maria-vampo-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Maria Giuseppa Pignatelli, père d'Antonia Maria Vampo née en 1891 à Grottaglie selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Non identifié à Giovanni Vampo né en 1929 à Matera. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Vampo&q.givenName=Antonietta&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "maria-giuseppa-pignatelli-giovanni",
+   "name": "Maria Giuseppa Pignatelli",
+   "generation": 6,
+   "branch": "milito",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "giovanni-vampo-pignatelli",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [
+    "antonia-maria-vampo-1891"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Giovanni Vampo, mère d'Antonia Maria Vampo née en 1891 à Grottaglie selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Homonyme gardée séparée de Maria Giuseppa Pignatelli vers 1700. Rattachement au noyau d'Anna non prouvé.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Vampo&q.givenName=Antonietta&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    }
+   ]
+  },
+  {
+   "id": "antonia-maria-vampo-1891",
+   "name": "Antonia Maria Vampo",
+   "generation": 5,
+   "branch": "milito",
+   "birth": {
+    "label": "30 oct. 1891 Grottaglie 🇮🇹",
+    "year": 1891,
+    "place": "Grottaglie 🇮🇹",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "giovanni-vampo-pignatelli",
+    "maria-giuseppa-pignatelli-giovanni"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Chaîne ancienne indexée, rattachement à la famille non prouvé",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Fille de Giovanni Vampo × Maria Giuseppa Pignatelli, née le 30 octobre 1891 à Grottaglie selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu) ; une carte doublon l'affiche « Maria Antonia Vampo » même date et mêmes parents, une seule fiche gardée. Ce n'est pas une Antonietta exacte : aucun élément ne l'identifie à Antonietta, tante d'Anna née Vampo, ni ne la rattache au noyau d'Anna.",
+   "sources": [
+    {
+     "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
+     "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Vampo&q.givenName=Antonietta&q.anyPlace=Grottaglie%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
     }
    ]
   }
