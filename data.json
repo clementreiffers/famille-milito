@@ -11121,7 +11121,44 @@
    ]
   }
  ],
- "stories": [],
+ "stories": [
+  {
+   "id": "aux-delices-italie",
+   "title": "🇮🇹🇫🇷 Aux Délices d’Italie, l’épicerie d’Anna née Vampo",
+   "certainty": "famille",
+   "text": "Anna Milito née Vampo, grand-mère d’Anna, a tenu l’épicerie italienne « Aux Délices d’Italie ». La fiche d’entreprise « Vampo Milito Anna » est active de 2004 à 2010, inactive depuis le 31 juillet 2010. Certitude : dit par la famille pour l’épicerie, fiche d’entreprise pour les dates.",
+   "sources": [
+    {
+     "label": "Verif, Vampo Milito Anna, Aux Délices d’Italie, 2004-2010",
+     "url": "https://www.verif.com/societe/VAMPO-MILITO-ANNA-478467764/"
+    }
+   ]
+  },
+  {
+   "id": "epicerie-milito-michel",
+   "title": "🇫🇷 Une épicerie « Milito Michel » à Lille",
+   "certainty": "probable",
+   "text": "Un annuaire web signale une épicerie « Milito Michel » à Lille. Identité probable avec Michele Milito, grand-père d’Anna : prénom francisé, même ville et même milieu d’épicerie que son épouse Anna née Vampo. À confirmer par la famille, ce n’est pas un article de journal.",
+   "sources": [
+    {
+     "label": "Annuaire web, Milito Michel, épicerie à Lille (identité probable)",
+     "url": "https://commerce.e-pro.fr/nord/milito-michel_f1637776"
+    }
+   ]
+  },
+  {
+   "id": "sports-loos-jean-pierre-vampo",
+   "title": "⚽ Jean Pierre Vampo chez les pupilles de Sports Loos, vers 1972",
+   "certainty": "probable",
+   "text": "Une photo annotée des pupilles de Sports Loos, vers 1972, nomme Jean Pierre Vampo, et aussi Cosimo Vampo. Identité probable dans le contexte familial lillois et loossois, à confirmer par la famille.",
+   "sources": [
+    {
+     "label": "Facebook, groupe T’es vraiment de Loos, photo annotée vers 1972 (identité probable)",
+     "url": "https://www.facebook.com/groups/152742095096357/permalink/2760138357690038/"
+    }
+   ]
+  }
+ ],
  "schemaVersion": 1,
  "certaintyLevels": {
   "prouve": {

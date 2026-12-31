@@ -425,6 +425,28 @@ function FocusView({ data, selectedId, onSelect }) {
     </div>`;
 }
 
+function Stories({ data }) {
+  const stories = data.stories || [];
+  if (!stories.length) return null;
+  return html`
+    <section className="stories">
+      <h2 className="stories-title">Histoires de famille</h2>
+      <div className="stories-grid">
+        ${stories.map((s) => html`
+          <article key=${s.id} className="tile story-tile">
+            <h3>${s.title}</h3>
+            <p>${s.text}</p>
+            ${s.certainty && data.certaintyLevels[s.certainty] && html`
+              <p className="story-note"><span className="dot" style=${{ background: data.certaintyLevels[s.certainty].color }}></span>${data.certaintyLevels[s.certainty].label}</p>`}
+            ${(s.sources || []).map((src, i) => html`
+              <p key=${i} className="story-note">${src.url
+                ? html`<a href=${src.url} target="_blank" rel="noopener">${src.label}</a>`
+                : src.label}</p>`)}
+          </article>`)}
+      </div>
+    </section>`;
+}
+
 function App() {
   const [data, setData] = useState(null);
   const [dark, setDark] = useState(() =>
@@ -703,7 +725,8 @@ function App() {
       ? html`<${FocusView} data=${data} selectedId=${selectedId} onSelect=${setSelectedId} />`
       : html`<${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
              onSelect=${setSelectedId} view=${view} scrollRef=${scrollRef} handlers=${handlers} />`}
-    <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
+    <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />
+    <${Stories} data=${data} />`;
 }
 
 ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
