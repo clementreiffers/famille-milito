@@ -12067,6 +12067,42 @@
      "url": "https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/059/C1059553L004.php"
     }
    ]
+  },
+  {
+   "id": "angelino-milito-lille",
+   "title": "🕊️ Angelino Milito, de Montemesola à Lille (1946-2011)",
+   "certainty": "famille",
+   "text": "Angelino Milito, frère de Michele confirmé par Anna, est né le 17 novembre 1946 à Montemesola et décédé le 28 mai 2011 à Lille, à 64 ans (acte de décès n°1702, fichier INSEE). Aucun avis de décès ni article de presse retrouvé en ligne à ce jour.",
+   "sources": [
+    {
+     "label": "Fichier INSEE des décès, Angelino Milito",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-milito"
+    }
+   ]
+  },
+  {
+   "id": "palma-milito-lille",
+   "title": "🕊️ Palma Milito, née en 1932, décédée à Lille en 1992 (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "Palma Milito est née le 6 août 1932 à Montemesola et décédée le 7 avril 1992 à Lille, à 59 ans (acte n°01240, fichier INSEE). Même nom, même génération et même parcours Italie → Lille que Michele et Angelino : sœur ou parente possible, en hypothèse seulement, aucun acte lu ne nomme ses parents.",
+   "sources": [
+    {
+     "label": "Fichier INSEE des décès, Palma Milito",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-milito"
+    }
+   ]
+  },
+  {
+   "id": "cretaglie-vampo-valerio",
+   "title": "🏺 Cretaglie di Vampo Valerio, céramique à Grottaglie (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "À Grottaglie, l'entreprise Cretaglie di Vampo Valerio fabrique de la céramique domestique et ornementale. Écho du métier céramiste et du nom Vampo à Grottaglie, mais aucun lien démontré avec Maria Vampo ni Anna née Vampo ; Valerio est d'une génération récente.",
+   "sources": [
+    {
+     "label": "Cretaglie di Vampo Valerio, Grottaglie",
+     "url": "https://www.informazione-aziende.it/Azienda_CRETAGLIE-DI-VAMPO-VALERIO"
+    }
+   ]
   }
  ],
  "schemaVersion": 1,
