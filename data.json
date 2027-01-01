@@ -12139,6 +12139,18 @@
      "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaArticolo?art.versione=1&art.idGruppo=0&art.codiceRedazionale=22E08801&art.idArticolo=9999&art.idSottoArticolo=1&art.dataPubblicazioneGazzetta=2022-07-15&art.progressivo=0"
     }
    ]
+  },
+  {
+   "id": "salvatore-vampo-petitions-1999",
+   "title": "🏛️ Salvatore Vampo, de Grottaglie, pétitionnait déjà en 1999 (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "Le 29 juillet 1999, la Chambre des députés italienne a annoncé deux pétitions d'un Salvatore Vampo, présenté comme « da Grottaglie (Taranto) » : la n°1185, pour permettre à l'électeur de verbaliser son refus en cas de pluralité de votations, et la n°1186, pour un Parlement monocaméral et une réforme électorale proportionnelle à tour unique. Même nom et même commune que le Salvatore Vampo des pétitions au Sénat de 2012, probablement le même homme, mais aucun lien établi avec Maria Vampo, mère d'Anna née Vampo : hypothèse seulement.",
+   "sources": [
+    {
+     "label": "Camera dei Deputati, compte rendu sténographique, séance n°579 du 29 juill. 1999, pétitions n°1185 et 1186 de Salvatore Vampo de Grottaglie",
+     "url": "https://documenti.camera.it/_dati/leg13/lavori/stenografici/sed579/s020.htm"
+    }
+   ]
   }
  ],
  "schemaVersion": 1,
