@@ -11157,11 +11157,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito : identité non établie, acte à lire. Rattachement au noyau d'Anna non prouvé.",
+   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito : identité non établie, acte à lire. Rattachement au noyau d'Anna non prouvé. FamilySearch connecté 1er janv. 2027 : 0 acte exact dans la collection Taranto 1809-1926 pour ce couple avec Pasqua Ligorio ; seul Michele × Pasqua Ligorio y est attesté.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
      "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    },
+    {
+     "label": "FamilySearch Taranto, Michele × Pasqua Ligorio exact",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.fatherGivenName=Michele&q.fatherGivenName.exact=on&q.fatherSurname=Milito&q.fatherSurname.exact=on&q.motherGivenName=Pasqua&q.motherGivenName.exact=on&q.motherSurname=Ligorio&q.motherSurname.exact=on&f.collectionId=1937541&count=100"
     }
    ]
   },
@@ -11373,11 +11377,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Vincenzo non identifié aux Vincenzo Milito nés en 1895 et 1899 (fils de Pietro × Grazia Sgobio) ; Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito et de celle de Raffaele Milito. Rattachement au noyau d'Anna non prouvé.",
+   "notes": "Époux de Pasqua Ligorio, père d'un enfant né en 1900 à Montemesola selon l'index FamilySearch Tarente 1809-1926 (aperçu public, acte non lu). Vincenzo non identifié aux Vincenzo Milito nés en 1895 et 1899 (fils de Pietro × Grazia Sgobio) ; Pasqua Ligorio homonyme gardée séparée de l'épouse de Michele Milito et de celle de Raffaele Milito. Rattachement au noyau d'Anna non prouvé. FamilySearch connecté 1er janv. 2027 : 0 acte exact dans la collection Taranto 1809-1926 pour ce couple avec Pasqua Ligorio ; seul Michele × Pasqua Ligorio y est attesté.",
    "sources": [
     {
      "label": "FamilySearch Tarente 1809-1926, index (aperçu public du 31 déc. 2026, acte non lu)",
      "url": "https://www.familysearch.org/en/search/discovery/results?q.surname=Milito&q.anyPlace=Montemesola%2C%20Taranto%2C%20Puglia%2C%20Italia&tab=records"
+    },
+    {
+     "label": "FamilySearch Taranto, Michele × Pasqua Ligorio exact",
+     "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Milito&q.surname.exact=on&q.fatherGivenName=Michele&q.fatherGivenName.exact=on&q.fatherSurname=Milito&q.fatherSurname.exact=on&q.motherGivenName=Pasqua&q.motherGivenName.exact=on&q.motherSurname=Ligorio&q.motherSurname.exact=on&f.collectionId=1937541&count=100"
     }
    ]
   },
