@@ -12115,6 +12115,22 @@
      "url": "https://artsupp.com/fr/grottaglie/expositions/45-mostra-del-presepe"
     }
    ]
+  },
+  {
+   "id": "alapide-revisori-grottaglie",
+   "title": "🧮 Leonardo et Annalisa Alapide, réviseurs légaux nés à Grottaglie (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "La Gazzetta Ufficiale publie au registre des réviseurs légaux Leonardo Alapide, né le 11 juillet 1944 à Grottaglie et y résidant, et Annalisa Alapide, née le 3 octobre 1973 à Grottaglie : ce sont les deux Alapide de Grottaglie déjà présents dans l'arbre en hypothèse non rattachée. Leur profession comptable est donc attestée par une source officielle, mais aucun lien prouvé avec Cosimo Alapide, cousin d'Anna, ni avec la famille d'Anna ; tuile en hypothèse.",
+   "sources": [
+    {
+     "label": "Gazzetta Ufficiale, registre des réviseurs légaux : Leonardo Alapide né en 1944 à Grottaglie",
+     "url": "https://www.gazzettaufficiale.it/do/atto/concorsi/caricaPdf?cdimg=22E07987999901001&dgu=2022-06-28&art.dataPubblicazioneGazzetta=2022-06-28&art.codiceRedazionale=22E07987&art.num=9999&art.tiposerie=S4"
+    },
+    {
+     "label": "Gazzetta Ufficiale, registre des réviseurs légaux : Annalisa Alapide née en 1973 à Grottaglie",
+     "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaArticolo?art.versione=1&art.idGruppo=0&art.codiceRedazionale=22E08801&art.idArticolo=9999&art.idSottoArticolo=1&art.dataPubblicazioneGazzetta=2022-07-15&art.progressivo=0"
+    }
+   ]
   }
  ],
  "schemaVersion": 1,
