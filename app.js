@@ -344,7 +344,7 @@ function estimateBirthYears(persons, byId) {
 // ne se chevauchent jamais, mais des familles d'époques différentes
 // réutilisent la même colonne au lieu de s'étendre indéfiniment vers la
 // droite, ce qui rendait la fresque immense et presque vide.
-function layoutTree(persons, byId) {
+function layoutZone(persons, byId, forcedStartYear) {
   // Espacement aéré demandé par Clément le 2 janvier 2027 : 8 px par année
   // (200 px entre deux graduations de 25 ans) et grand écart minimal
   // parent-enfant, pour que cases et traits respirent à l'œil.
@@ -388,7 +388,7 @@ function layoutTree(persons, byId) {
 
   // Axe du temps, arrondi au quart de siècle pour les graduations.
   const years = units.map((u) => u.year);
-  const startYear = Math.floor(Math.min(...years) / 25) * 25;
+  const startYear = forcedStartYear ?? Math.floor(Math.min(...years) / 25) * 25;
   let endYear = Math.ceil(Math.max(...years) / 25) * 25;
   units.forEach((u) => {
     u.y = TOP + (u.year - startYear) * PX_PER_YEAR;
@@ -596,6 +596,80 @@ function layoutTree(persons, byId) {
   };
 }
 
+
+// Deux zones, demandé par Clément le 2 janvier 2027 : à gauche, la famille
+// d'Anna, membres sûrs (dits par la famille) et hypothèses de lien
+// rattachées à Anna (traits pointillés) ; sur le côté, à droite, les
+// morceaux d'arbre non rattachés, dont le lien avec la famille n'est pas
+// prouvé. Chaque zone garde l'ordonnée chronologique.
+function layoutTree(persons, byId) {
+  if (!byId[HOME_ID]) return layoutZone(persons, byId);
+  const adj = new Map(persons.map((p) => [p.id, []]));
+  for (const p of persons) {
+    for (const par of p.parentIds || []) {
+      if (adj.has(par)) { adj.get(p.id).push(par); adj.get(par).push(p.id); }
+    }
+    if (p.spouseId && adj.has(p.spouseId)) {
+      adj.get(p.id).push(p.spouseId);
+      adj.get(p.spouseId).push(p.id);
+    }
+  }
+  const mainIds = new Set([HOME_ID]);
+  const queue = [HOME_ID];
+  while (queue.length) {
+    const cur = queue.pop();
+    for (const next of adj.get(cur) || []) {
+      if (!mainIds.has(next)) { mainIds.add(next); queue.push(next); }
+    }
+  }
+  const mainPersons = persons.filter((p) => mainIds.has(p.id));
+  const sidePersons = persons.filter((p) => !mainIds.has(p.id));
+  if (!sidePersons.length) return layoutZone(persons, byId);
+  const subset = (list) => Object.fromEntries(list.map((p) => [p.id, p]));
+  const knownYears = persons.map((p) => p.birth && p.birth.year).filter(Boolean);
+  const axisStart = Math.floor(Math.min(...knownYears) / 25) * 25;
+  const main = layoutZone(mainPersons, subset(mainPersons), axisStart);
+  const side = layoutZone(sidePersons, subset(sidePersons), axisStart);
+  const LABEL_H = 40;
+  const dx = main.width + 180;
+  const shift = (layout, ox) => {
+    for (const id of Object.keys(layout.pos)) {
+      layout.pos[id] = { x: layout.pos[id].x + ox, y: layout.pos[id].y + LABEL_H };
+    }
+    for (const u of layout.units) { u.x += ox; u.y += LABEL_H; }
+    for (const f of layout.families) {
+      for (const route of f.routes) {
+        route.points = route.points.map(([x, y]) => [x + ox, y + LABEL_H]);
+      }
+    }
+    for (const link of layout.spouseLinks || []) {
+      if (link.points) link.points = link.points.map(([x, y]) => [x + ox, y + LABEL_H]);
+    }
+  };
+  shift(main, 0);
+  shift(side, dx);
+  return {
+    units: [...main.units, ...side.units],
+    pos: { ...main.pos, ...side.pos },
+    families: [...main.families, ...side.families],
+    spouseLinks: [...(main.spouseLinks || []), ...(side.spouseLinks || [])],
+    width: dx + side.width,
+    height: Math.max(main.height, side.height) + LABEL_H,
+    axis: { ...main.axis, top: main.axis.top + LABEL_H },
+    zones: [
+      {
+        x: main.axis.gutter,
+        label: `Famille d'Anna : liens sûrs et hypothèses de lien (${mainPersons.length} personnes)`,
+      },
+      {
+        x: dx + side.axis.gutter,
+        label: `Sur le côté : morceaux non rattachés, lien non prouvé (${sidePersons.length} personnes)`,
+      },
+    ],
+    separatorX: main.width + 90,
+  };
+}
+
 function yearsLabel(p) {
   if (p.birth.year && p.death.year) return `${p.birth.year} – ${p.death.year}`;
   if (p.birth.year) return `${/^(Anna|Maria|Caterina|Nunzia|Grazia|Filomena|Pasqua|Nicolina|Annalisa|Paola|Palma|Cosima|Angela|Speramenthe|Antonietta|Agata|Célina|Juliette|Claire|Gilberte|Alphonsine|Rosalie)/.test(p.name)?"née":"né"} en ${p.birth.year}`;
@@ -785,6 +859,13 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, 
              viewBox=${`0 0 ${layout.width} ${layout.height}`}
              fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
           <${TimeAxis} layout=${layout} dark=${dark} />
+          ${(layout.zones || []).map((zone, i) => html`
+            <text key=${"zone-" + i} x=${zone.x} y="26" fontSize="19" fontWeight="700"
+                  fill=${dark ? "#f3f4f6" : "#1f2937"}>${zone.label}</text>`)}
+          ${layout.separatorX && html`
+            <line x1=${layout.separatorX} y1="40" x2=${layout.separatorX}
+                  y2=${layout.height - 20} stroke=${dark ? "#6b7280" : "#9ca3af"}
+                  strokeWidth="2" strokeDasharray="8 8" />`}
           ${(layout.spouseLinks || []).map((link, i) => html`
             <${SpouseLink} key=${"spouse-" + i} link=${link} pos=${layout.pos} dark=${dark}
                            directAncestor=${ancestorIds.has(link.a) && ancestorIds.has(link.b)} />`)}
