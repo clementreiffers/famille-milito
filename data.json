@@ -11985,6 +11985,10 @@
     {
      "label": "Comune di Grottaglie, 47e Mostra del Presepe et section Segni Maestri, déc. 2026",
      "url": "https://comune.grottaglie.ta.it/it/news/2093090"
+    },
+    {
+     "label": "Corriere di Taranto, Mostra del Presepe à Grottaglie, 1er janv. 2027",
+     "url": "https://www.corriereditaranto.it/2027/01/01/grottaglie-mostra-del-presepe-occasione-per-i-turisti/"
     }
    ]
   },
@@ -12197,6 +12201,18 @@
     {
      "label": "FIDAL, fiche athlète Cataldo Vampo, Podistica Grottaglie",
      "url": "https://www.fidal.it/atleta/Cataldo-Vampo/hKyRkpKkcWY%3D"
+    }
+   ]
+  },
+  {
+   "id": "cinzia-milito-sapienza-taranto",
+   "title": "🩺 Cinzia Milito, médecin-chercheuse née à Tarente (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "Cinzia Milito est née le 3 septembre 1976 à Tarente, selon sa fiche officielle de l'université Sapienza de Rome. Médecin immunologue au Policlinico Umberto I, elle est chercheuse en médecine moléculaire à La Sapienza (titulaire depuis octobre 2024) et travaille sur les immunodéficiences primitives. Discriminant : naissance à Tarente en 1976 et carrière universitaire romaine ; aucun lien prouvé avec les Milito de Montemesola ni avec la famille d'Anna.",
+   "sources": [
+    {
+     "label": "Université Sapienza de Rome, fiche de Cinzia Milito",
+     "url": "https://corsidilaurea.uniroma1.it/docente/aaecc91ca345e8dc5b0f66a0b53a5db1596e5e266480dba7d6981726"
     }
    ]
   }
