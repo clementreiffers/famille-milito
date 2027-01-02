@@ -3348,7 +3348,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Vampo de Grottaglie contemporain : pétitions au Sénat italien présentées les 11 déc. 2012 et 23 mai 2013 comme « Salvatore Vampo, di Grottaglie (Taranto) ». Noyau Vampo toujours présent à Grottaglie, aucun parent nommé, lien avec Maria Vampo en hypothèse seulement, non rattaché.",
+   "notes": "Vampo de Grottaglie contemporain : pétitions au Parlement italien présentées comme « Salvatore Vampo, di/da Grottaglie (Taranto) » les 17 juin 1999 (n°1102 et 1103, Yougoslavie), 29 juill. 1999, 11 déc. 2012 au Sénat et en 2013 à la Chambre (n°100, assignée le 13 juin 2013). Noyau Vampo toujours présent à Grottaglie, aucun parent nommé, lien avec Maria Vampo en hypothèse seulement, non rattaché.",
    "sources": [
     {
      "label": "Sénat italien, pétition n°1678 de Salvatore Vampo de Grottaglie, 2012",
@@ -12245,6 +12245,30 @@
     {
      "label": "FIDAL, cross régional à Grottaglie le 22 janvier 2016, Roberto Vampo (2004), Podistica Taras",
      "url": "https://www.fidal.it/risultati/2016/REG10034/GaraL295.htm"
+    }
+   ]
+  },
+  {
+   "id": "salvatore-vampo-petitions-juin-1999",
+   "title": "🏛️ Salvatore Vampo, de Grottaglie, pétitionnait déjà en juin 1999 (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "Le 17 juin 1999, la Chambre des députés italienne a annoncé deux pétitions d'un Salvatore Vampo, présenté comme « da Grottaglie (Taranto) » : la n°1102, demandant de vérifier le respect de la Constitution et de la Charte des Nations unies par le gouvernement lors de l'intervention militaire contre la République de Yougoslavie, et la n°1103, demandant une intervention européenne de secours humanitaire aux populations yougoslaves. Même nom et même commune que le Salvatore Vampo des pétitions de juillet 1999 et de 2012, probablement le même homme, mais aucun lien établi avec Maria Vampo, mère d'Anna née Vampo : hypothèse seulement.",
+   "sources": [
+    {
+     "label": "Camera dei Deputati, compte rendu sténographique, séance n°551 du 17 juin 1999, pétitions n°1102 et 1103 de Salvatore Vampo de Grottaglie",
+     "url": "https://legislature.camera.it/_dati/leg13/lavori/stenografici/sed551/pdfs002.pdf"
+    }
+   ]
+  },
+  {
+   "id": "salvatore-vampo-petition-2013",
+   "title": "🏛️ Salvatore Vampo, de Grottaglie, pétition de 2013 à la Chambre (lien familial non prouvé)",
+   "certainty": "hypothese",
+   "text": "En 2013, un Salvatore Vampo, présenté comme « da Grottaglie (Taranto) », a adressé à la Chambre des députés italienne la pétition n°100, demandant la fermeture immédiate des hôpitaux psychiatriques judiciaires ; elle a été assignée à la XIIe commission (Affaires sociales) le 13 juin 2013. Même nom, même commune et même sujet qu'une de ses pétitions au Sénat en décembre 2012, probablement le même homme, mais aucun lien établi avec Maria Vampo, mère d'Anna née Vampo : hypothèse seulement.",
+   "sources": [
+    {
+     "label": "Camera dei Deputati, XVIIe législature, XIIe commission, pétition n°100 de Salvatore Vampo de Grottaglie, assignée le 13 juin 2013",
+     "url": "https://www.camera.it/leg17/1173?shadow_organo_parlamentare=2086&id_commissione=12"
     }
    ]
   }
