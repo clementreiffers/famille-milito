@@ -4,8 +4,9 @@
 const { useState, useEffect, useRef, useMemo } = React;
 const html = htm.bind(React.createElement);
 
-const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
+const NODE_W = 168, NODE_H = 58, GAP_X = 30, GAP_Y = 64, COUPLE_GAP = 36;
 const HOME_ID = "anna-milito"; // personne sur laquelle la vue s'ouvre
+const ANCESTOR_RED = "#dc2626"; // ancêtres directs de la personne sélectionnée
 
 function ancestorsOf(byId, id) {
   const set = new Set();
@@ -20,126 +21,337 @@ function ancestorsOf(byId, id) {
   return set;
 }
 
-// Mise en page : une ligne par génération (profondeur de filiation),
-// chaque couple est une unité horizontale (conjoints toujours alignés).
-function layoutTree(persons, byId) {
-  const depth = {};
-  function depthOf(p, seen) {
-    if (depth[p.id] != null) return depth[p.id];
-    if (seen.has(p.id)) return 0;
-    seen.add(p.id);
-    const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean);
-    depth[p.id] = parents.length
-      ? Math.max(...parents.map((par) => depthOf(par, seen))) + 1
-      : 0;
-    return depth[p.id];
-  }
-  persons.forEach((p) => depthOf(p, new Set()));
-  for (const p of persons) {
-    if (p.spouseId && byId[p.spouseId]) {
-      const d = Math.max(depth[p.id], depth[p.spouseId]);
-      depth[p.id] = d;
-      depth[p.spouseId] = d;
+// Année de naissance estimée pour placer chaque carte sur l'axe du temps.
+// Une année connue ne bouge jamais. Pour une année inconnue, on déduit une
+// position approximative des proches : conjoint à peu près contemporain,
+// parents environ 30 ans avant, enfants environ 30 ans après. Cette
+// estimation ne sert qu'au placement, elle n'est jamais affichée comme une
+// date. Elle évite surtout l'ancien repli fondé sur le champ "generation",
+// dont le sens varie d'une branche à l'autre et qui envoyait des ancêtres
+// sans année connue tout en bas de l'arbre, sous leurs descendants.
+function estimateBirthYears(persons, byId) {
+  const est = {};
+  const fixed = new Set();
+  const children = {};
+  persons.forEach((p) => { children[p.id] = []; });
+  persons.forEach((p) => {
+    if (p.birth && p.birth.year) {
+      est[p.id] = p.birth.year;
+      fixed.add(p.id);
+    } else if (p.death && p.death.year) {
+      est[p.id] = p.death.year - 70;
+    }
+    (p.parentIds || []).forEach((id) => {
+      if (byId[id]) children[id].push(p.id);
+    });
+  });
+
+  const targetsFor = (p) => {
+    const targets = [];
+    const spouse = p.spouseId && byId[p.spouseId];
+    if (spouse && est[spouse.id] != null) targets.push([est[spouse.id], 2]);
+    (p.parentIds || []).forEach((id) => {
+      if (est[id] != null) targets.push([est[id] + 30, 1]);
+    });
+    (children[p.id] || []).forEach((id) => {
+      if (est[id] != null) targets.push([est[id] - 30, 1]);
+    });
+    return targets;
+  };
+
+  // Amorçage : propager les années connues de proche en proche.
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const p of persons) {
+      if (est[p.id] != null) continue;
+      const targets = targetsFor(p);
+      if (!targets.length) continue;
+      est[p.id] = targets.reduce((s, [y, w]) => s + y * w, 0)
+        / targets.reduce((s, [, w]) => s + w, 0);
+      changed = true;
     }
   }
+
+  // Fragments sans aucune date connue : année médiane des personnes de la
+  // même branche et de la même génération, à défaut de la même génération.
+  const median = (values) => {
+    if (!values.length) return null;
+    const sorted = [...values].sort((a, b) => a - b);
+    return sorted[Math.floor(sorted.length / 2)];
+  };
+  for (const p of persons) {
+    if (est[p.id] != null) continue;
+    const sameBranch = persons
+      .filter((q) => q.branch === p.branch && q.generation === p.generation
+        && q.birth && q.birth.year)
+      .map((q) => q.birth.year);
+    const sameGeneration = persons
+      .filter((q) => q.generation === p.generation && q.birth && q.birth.year)
+      .map((q) => q.birth.year);
+    est[p.id] = median(sameBranch) ?? median(sameGeneration) ?? 1950;
+  }
+
+  // Relaxation : rapprocher chaque estimation de l'ensemble de ses proches,
+  // sans jamais déplacer une année de naissance connue.
+  for (let iter = 0; iter < 160; iter++) {
+    let maxDelta = 0;
+    for (const p of persons) {
+      if (fixed.has(p.id)) continue;
+      const targets = targetsFor(p);
+      if (p.death && p.death.year) targets.push([p.death.year - 70, 0.15]);
+      if (!targets.length) continue;
+      const next = targets.reduce((s, [y, w]) => s + y * w, 0)
+        / targets.reduce((s, [, w]) => s + w, 0);
+      maxDelta = Math.max(maxDelta, Math.abs(next - est[p.id]));
+      est[p.id] += (next - est[p.id]) * 0.55;
+    }
+    if (maxDelta < 0.01) break;
+  }
+  return est;
+}
+
+// Mise en page chronologique : l'ordonnée est le temps. Plus on descend,
+// plus on se rapproche d'aujourd'hui. Chaque couple forme une unité
+// horizontale (conjoints toujours sur la même ligne), placée à l'année
+// moyenne des deux conjoints. L'abscisse est ensuite tassée : deux unités
+// ne se chevauchent jamais, mais des familles d'époques différentes
+// réutilisent la même colonne au lieu de s'étendre indéfiniment vers la
+// droite, ce qui rendait la fresque immense et presque vide.
+function layoutTree(persons, byId) {
+  // Espacement aéré demandé par Clément le 2 janvier 2027 : 8 px par année
+  // (200 px entre deux graduations de 25 ans) et grand écart minimal
+  // parent-enfant, pour que cases et traits respirent à l'œil.
+  const PX_PER_YEAR = 8;
+  const AXIS_GUTTER = 76;
+  const TOP = 28;
+  const MIN_PARENT_GAP = NODE_H + 70;
+  const estYear = estimateBirthYears(persons, byId);
+
+  // Unités : couples d'abord (conjoints réciproques), puis personnes seules.
+  // Un conjoint d'un remariage dont l'autre moitié est déjà en couple reste
+  // une unité seule, reliée par un trait de conjoint séparé.
   const units = [];
   const placed = new Set();
   for (const p of persons) {
-    if (placed.has(p.id)) continue;
-    if (p.spouseId && byId[p.spouseId] && !placed.has(p.spouseId)) {
-      units.push({ members: [p, byId[p.spouseId]], depth: depth[p.id] });
-      placed.add(p.id); placed.add(p.spouseId);
-    } else {
-      units.push({ members: [p], depth: depth[p.id] });
+    const spouse = p.spouseId && byId[p.spouseId];
+    if (!placed.has(p.id) && spouse && spouse.spouseId === p.id
+        && !placed.has(spouse.id)) {
+      units.push({ members: [p, spouse] });
+      placed.add(p.id); placed.add(spouse.id);
+    }
+  }
+  for (const p of persons) {
+    if (!placed.has(p.id)) {
+      units.push({ members: [p] });
       placed.add(p.id);
     }
   }
   const unitOf = {};
-  units.forEach((u) => u.members.forEach((m) => (unitOf[m.id] = u)));
+  units.forEach((u) => u.members.forEach((m) => { unitOf[m.id] = u; }));
   units.forEach((u) => {
     u.w = u.members.length * NODE_W + (u.members.length - 1) * COUPLE_GAP;
+    u.year = u.members.reduce((s, m) => s + estYear[m.id], 0) / u.members.length;
     u.parentUnits = [...new Set(
-      u.members.flatMap((m) => (m.parentIds || []).map((id) => unitOf[id]).filter(Boolean))
+      u.members.flatMap((m) => (m.parentIds || [])
+        .map((id) => unitOf[id]).filter((v) => v && v !== u))
     )];
+    u.childUnits = [];
   });
-  // Mise en page par sous-arbres : les enfants d'une famille restent groupés
-  // sous leurs parents, les cousins sont séparés par un espace plus large.
-  const FAMILY_GAP = 36;
-  units.forEach((u) => { u.childUnits = []; });
-  for (const u of units) {
-    const primary = u.parentUnits[0];
-    if (primary) primary.childUnits.push(u);
+  units.forEach((u) => u.parentUnits.forEach((par) => par.childUnits.push(u)));
+
+  // Axe du temps, arrondi au quart de siècle pour les graduations.
+  const years = units.map((u) => u.year);
+  const startYear = Math.floor(Math.min(...years) / 25) * 25;
+  let endYear = Math.ceil(Math.max(...years) / 25) * 25;
+  units.forEach((u) => {
+    u.y = TOP + (u.year - startYear) * PX_PER_YEAR;
+  });
+  // Un parent reste toujours au-dessus de son enfant, même quand les années
+  // connues sont très rapprochées ou qu'une estimation est approximative.
+  for (let iter = 0; iter < units.length + 2; iter++) {
+    let moved = false;
+    for (const u of [...units].sort((a, b) => a.y - b.y)) {
+      for (const child of u.childUnits) {
+        const minY = u.y + MIN_PARENT_GAP;
+        if (child.y < minY) { child.y = minY; moved = true; }
+      }
+    }
+    if (!moved) break;
   }
-  function subtreeWidth(u, seen) {
-    if (seen.has(u)) return u.w;
-    seen.add(u);
-    if (!u.childUnits.length) return u.w;
-    const kids = u.childUnits.reduce((s, c) => s + subtreeWidth(c, seen), 0)
-      + GAP_X * (u.childUnits.length - 1);
-    return Math.max(u.w, kids);
+  const maxUnitY = Math.max(...units.map((u) => u.y));
+  endYear = Math.max(endYear,
+    Math.ceil((startYear + (maxUnitY - TOP) / PX_PER_YEAR) / 25) * 25);
+
+  // Rang de parcours en profondeur : il garde les membres d'une même famille
+  // voisins quand on tasse l'abscisse, et trie les fragments déconnectés du
+  // plus ancien au plus récent.
+  let rank = 0;
+  const ranked = new Set();
+  const visit = (u) => {
+    if (ranked.has(u)) return;
+    ranked.add(u);
+    u.rank = rank++;
+    [...u.childUnits]
+      .sort((a, b) => a.year - b.year || a.members[0].name.localeCompare(b.members[0].name))
+      .forEach(visit);
+  };
+  units.filter((u) => !u.parentUnits.length)
+    .sort((a, b) => a.year - b.year || a.members[0].name.localeCompare(b.members[0].name))
+    .forEach(visit);
+  [...units].sort((a, b) => a.year - b.year).forEach(visit);
+
+  // Décalage souhaité dans la fratrie, pour garder l'ordre de naissance
+  // de gauche à droite autant que le tassement le permet.
+  units.forEach((u) => {
+    const parent = u.parentUnits[0];
+    if (!parent) { u.siblingOffset = 0; return; }
+    const siblings = [...parent.childUnits].sort((a, b) => a.year - b.year);
+    const total = siblings.reduce((s, v) => s + v.w, 0)
+      + GAP_X * Math.max(0, siblings.length - 1);
+    let cursor = -total / 2;
+    for (const sibling of siblings) {
+      if (sibling === u) u.siblingOffset = cursor + u.w / 2;
+      cursor += sibling.w + GAP_X;
+    }
+  });
+
+  const yOverlap = (a, b) => Math.abs(a.y - b.y) < NODE_H + 10;
+  const overlapsAt = (u, x, others) => others.some((v) => v !== u
+    && yOverlap(u, v) && x < v.x + v.w + GAP_X && v.x < x + u.w + GAP_X);
+  const findX = (u, desired, others) => {
+    const candidates = new Set([Math.max(0, desired), 0]);
+    for (const v of others) {
+      if (v === u || !yOverlap(u, v)) continue;
+      candidates.add(v.x + v.w + GAP_X);
+      candidates.add(v.x - u.w - GAP_X);
+    }
+    const siblings = u.parentUnits[0]
+      ? u.parentUnits[0].childUnits.filter((v) => v !== u && v.x != null)
+      : [];
+    let best = null;
+    for (const x of candidates) {
+      if (x < 0 || overlapsAt(u, x, others)) continue;
+      let score = Math.abs(x - desired) + x * 0.001;
+      // Garder l'ordre de naissance dans la fratrie, de gauche à droite.
+      for (const sibling of siblings) {
+        const before = sibling.year < u.year
+          && x + u.w / 2 < sibling.x + sibling.w / 2;
+        const after = sibling.year > u.year
+          && x + u.w / 2 > sibling.x + sibling.w / 2;
+        if (before || after) score += 500;
+      }
+      if (!best || score < best.score) best = { x, score };
+    }
+    return best ? best.x : Math.max(0, desired);
+  };
+
+  // Placement du haut vers le bas : les parents sont placés avant leurs
+  // enfants, qui viennent se ranger sous eux.
+  const done = [];
+  for (const u of [...units].sort((a, b) => a.y - b.y || a.rank - b.rank)) {
+    const placedParents = u.parentUnits.filter((par) => par.x != null);
+    const desired = placedParents.length
+      ? placedParents.reduce((s, par) => s + par.x + par.w / 2, 0)
+          / placedParents.length - u.w / 2 + u.siblingOffset
+      : 0;
+    u.x = findX(u, desired, done);
+    done.push(u);
   }
-  function place(u, x, seen) {
-    if (seen.has(u)) return;
-    seen.add(u);
-    const total = subtreeWidth(u, new Set());
-    u.x = x + (total - u.w) / 2;
-    const years=u.members.map(m=>m.birth&&m.birth.year).filter(Boolean);
-    const estYear=years.length?Math.min(...years):(2025-(Math.max(...u.members.map(m=>m.generation||1))-1)*28);
-    u.year=estYear; u.y=Math.max(0,Math.floor((estYear-1700)/25))*112;
-    let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
-      + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
-    for (const c of u.childUnits) {
-      place(c, cx, seen);
-      cx += subtreeWidth(c, new Set()) + GAP_X;
+  // Recentrages successifs : chaque unité se rapproche du centre de ses
+  // parents et de ses enfants, sans jamais créer de chevauchement.
+  for (let pass = 0; pass < 8; pass++) {
+    const order = [...units].sort((a, b) => (pass % 2 ? b.y - a.y : a.y - b.y));
+    for (const u of order) {
+      const centres = [];
+      if (u.parentUnits.length) {
+        centres.push(u.parentUnits.reduce((s, v) => s + v.x + v.w / 2, 0)
+          / u.parentUnits.length + u.siblingOffset);
+      }
+      if (u.childUnits.length) {
+        centres.push(u.childUnits.reduce((s, v) => s + v.x + v.w / 2, 0)
+          / u.childUnits.length);
+      }
+      if (!centres.length) continue;
+      const desired = centres.reduce((s, c) => s + c, 0) / centres.length - u.w / 2;
+      const next = findX(u, desired, units);
+      if (Math.abs(next - desired) < Math.abs(u.x - desired) - 2) u.x = next;
     }
   }
-  const roots = units.filter((u) => !u.parentUnits.length)
-    .sort((a, b) => a.depth - b.depth);
-  const seen = new Set();
-  let rx = 0;
-  for (const r of roots) {
-    place(r, rx, seen);
-    rx += subtreeWidth(r, new Set()) + FAMILY_GAP;
-  }
-  // Unités non atteintes (cycles ou parents secondaires) : à la suite
-  for (const u of units) {
-    if (!seen.has(u)) { place(u, rx, seen); rx += subtreeWidth(u, new Set()) + FAMILY_GAP; }
-  }
-  for(let iter=0;iter<20;iter++){let moved=false;for(const u of units){for(const c of u.childUnits){const minY=u.y+NODE_H+42;if(c.y<minY){c.y=minY;moved=true;}}}if(!moved)break;}
-  let minX = Infinity, maxX = -Infinity;
-  units.forEach((u) => { minX = Math.min(minX, u.x); maxX = Math.max(maxX, u.x + u.w); });
+
+  const minX = Math.min(...units.map((u) => u.x));
   const pos = {};
   units.forEach((u) => {
-    u.x -= minX;
+    u.x = u.x - minX + AXIS_GUTTER;
     u.members.forEach((m, i) => {
       pos[m.id] = { x: u.x + i * (NODE_W + COUPLE_GAP), y: u.y };
     });
   });
-  const depths = units.map((u) => u.depth);
+  const width = Math.max(...units.map((u) => u.x + u.w)) + 24;
+  const height = Math.max(TOP + (endYear - startYear) * PX_PER_YEAR,
+    maxUnitY + NODE_H) + 40;
+
+  // Familles : un bus par jeu de parents exact, partant du milieu du couple
+  // quand les deux parents sont dans la même unité, sinon du milieu des
+  // deux cartes parentales.
   const families = new Map();
   for (const p of persons) {
-    if (!p.parentIds?.length) continue;
-    const unit = unitOf[p.parentIds[0]];
-    if (!unit) continue;
-    const key = unit.members.map((m) => m.id).sort().join("|");
-    if (!families.has(key)) families.set(key, { unit, children: [] });
+    const parentIds = (p.parentIds || []).filter((id) => byId[id]);
+    if (!parentIds.length) continue;
+    const key = [...parentIds].sort().join("|");
+    if (!families.has(key)) families.set(key, { parentIds, children: [] });
     families.get(key).children.push(p);
   }
-  const famList = [...families.values()];
-  const byRow = new Map();
-  famList.forEach((f) => {
-    const row = f.unit.y;
-    if (!byRow.has(row)) byRow.set(row, []);
-    byRow.get(row).push(f);
+  const famList = [...families.values()].map((f) => {
+    const parentUnits = [...new Set(f.parentIds.map((id) => unitOf[id]))];
+    const sameUnit = parentUnits.length === 1 && f.parentIds.length === 2;
+    f.unit = parentUnits[0];
+    f.originX = sameUnit
+      ? parentUnits[0].x + parentUnits[0].w / 2
+      : f.parentIds.reduce((s, id) => s + pos[id].x + NODE_W / 2, 0)
+          / f.parentIds.length;
+    f.originY = sameUnit
+      ? parentUnits[0].y + NODE_H / 2
+      : Math.max(...f.parentIds.map((id) => pos[id].y + NODE_H));
+    f.minChildY = Math.min(...f.children.map((c) => pos[c.id].y));
+    const childCenters = f.children.map((c) => pos[c.id].x + NODE_W / 2);
+    f.xMin = Math.min(f.originX, ...childCenters);
+    f.xMax = Math.max(f.originX, ...childCenters);
+    return f;
   });
-  byRow.forEach((list) => {
-    list.sort((a, b) => a.unit.x - b.unit.x);
-    list.forEach((f, i) => { f.busLevel = i % 3; });
-  });
+  // Étages de bus : deux barres horizontales proches en hauteur et qui se
+  // recouvrent en largeur sont décalées pour rester distinguables.
+  const placedBuses = [];
+  for (const f of [...famList].sort((a, b) => a.originY - b.originY)) {
+    let level = 0;
+    while (placedBuses.some((g) => g.busLevel === level
+        && Math.abs(g.originY - f.originY) < 70
+        && g.xMin < f.xMax && f.xMin < g.xMax)) level++;
+    f.busLevel = level;
+    const parentBottom = Math.max(...f.parentIds.map((id) => pos[id].y + NODE_H));
+    const wanted = parentBottom + 34 + level * 18;
+    const cap = f.minChildY - 24;
+    f.busY = cap > parentBottom + 8
+      ? Math.min(wanted, cap)
+      : (parentBottom + f.minChildY) / 2;
+    placedBuses.push(f);
+  }
+
+  // Traits de conjoint hors unité commune (remariages).
+  const spouseLinks = [];
+  const seenLink = new Set();
+  for (const p of persons) {
+    const spouse = p.spouseId && byId[p.spouseId];
+    if (!spouse || unitOf[p.id] === unitOf[spouse.id]) continue;
+    const key = [p.id, spouse.id].sort().join("|");
+    if (seenLink.has(key)) continue;
+    seenLink.add(key);
+    spouseLinks.push({ a: p.id, b: spouse.id });
+  }
+
   return {
-    units, pos, families: famList,
-    width: maxX - minX,
-    height: Math.max(...units.map(u=>u.y))+NODE_H+40,
+    units, pos, families: famList, spouseLinks, width, height,
+    axis: { startYear, endYear, pxPerYear: PX_PER_YEAR, top: TOP, gutter: AXIS_GUTTER },
   };
 }
 
@@ -151,14 +363,14 @@ function yearsLabel(p) {
 function wrapName(name) {
   const lines = [""];
   for (const w of name.split(" ")) {
-    if ((lines[lines.length - 1] + " " + w).trim().length > 24 && lines.length < 2) lines.push(w);
+    if ((lines[lines.length - 1] + " " + w).trim().length > 21 && lines.length < 3) lines.push(w);
     else lines[lines.length - 1] = (lines[lines.length - 1] + " " + w).trim();
   }
   return lines;
 }
 
 // ---------- Briques ----------
-function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect }) {
+function PersonCard({ person, x, y, dark, onPath, selected, directAncestor, certainty, onSelect }) {
   const tc = dark ? "#f3f4f6" : "#1f2937";
   const fills = {
     prouve: dark ? "#1b2e1f" : "#eef6ee",
@@ -174,21 +386,24 @@ function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect 
     person.death.place ? `✝ ${person.death.place}` : "",
   ].filter(Boolean);
   const lines = [...nameLines, ...sub];
-  const startY = y + NODE_H / 2 - ((lines.length - 1) * 17) / 2 + 5;
+  const spacing = lines.length > 4 ? 13 : 17;
+  const longest = Math.max(...lines.map((l) => l.length));
+  const nameSize = longest > 28 ? 11 : longest > 23 ? 12.5 : 14.5;
+  const startY = y + NODE_H / 2 - ((lines.length - 1) * spacing) / 2 + 5;
   return html`
-    <g className=${"node" + (selected ? " selected" : "")} data-id=${person.id}
+    <g className=${"node" + (selected ? " selected" : "") + (directAncestor ? " direct-ancestor" : "")} data-id=${person.id}
        style=${{ cursor: "pointer" }} onClick=${(e) => { if (!e.target.closest("a")) onSelect(person.id); }}>
       <rect x=${x} y=${y} width=${NODE_W} height=${NODE_H} rx="7"
             fill=${onPath ? fills.chemin : fills[person.certainty]}
-            stroke=${selected ? (dark ? "#ffffff" : "#111827") : onPath ? "#e91e63" : certainty.color}
-            strokeWidth=${selected || onPath ? 4 : 1.6} />
+            stroke=${selected ? (dark ? "#ffffff" : "#111827") : directAncestor ? ANCESTOR_RED : onPath ? "#e91e63" : certainty.color}
+            strokeWidth=${selected || directAncestor || onPath ? 4 : 1.6} />
       ${lines.map((l, i) => {
         const isName = i < nameLines.length;
         const url = l.startsWith("🎂") ? person.birth.actUrl
                   : l.startsWith("✝") ? person.death.actUrl : null;
         const text = html`
-          <text key=${i} x=${x + NODE_W / 2} y=${startY + i * 17} textAnchor="middle"
-                fontSize=${isName ? 14.5 : 12.5} fontWeight=${isName ? 600 : 400}
+          <text key=${i} x=${x + NODE_W / 2} y=${startY + i * spacing} textAnchor="middle"
+                fontSize=${isName ? nameSize : Math.min(12.5, nameSize)} fontWeight=${isName ? 600 : 400}
                 fill=${url ? (dark ? "#90caf9" : "#1565c0") : tc}
                 textDecoration=${url ? "underline" : "none"}>${l}</text>`;
         return url
@@ -198,63 +413,108 @@ function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect 
     </g>`;
 }
 
-function CoupleLink({ unit, pos, dark, onPath }) {
+function CoupleLink({ unit, pos, dark, onPath, directAncestor }) {
   const [a, b] = unit.members;
   const line = dark ? "#9ca3af" : "#6b7280";
-  const stroke = onPath ? "#e91e63" : line;
+  const stroke = directAncestor ? ANCESTOR_RED : onPath ? "#e91e63" : line;
   const y = pos[a.id].y + NODE_H / 2;
   return html`
     <g>
       <line x1=${pos[a.id].x + NODE_W} y1=${y} x2=${pos[b.id].x} y2=${y}
-            stroke=${stroke} strokeWidth=${onPath ? 5 : 1.6} />
+            stroke=${stroke} strokeWidth=${directAncestor || onPath ? 5 : 1.6} />
       <circle cx=${(pos[a.id].x + NODE_W + pos[b.id].x) / 2} cy=${y} r="4.5" fill=${stroke} />
     </g>`;
 }
 
 // Bus familial : descente du milieu du couple, barre horizontale au-dessus
 // des enfants, puis une flèche par enfant. Un seul tracé propre par famille.
-function FamilyBus({ family, pos, dark, pathIds }) {
+function FamilyBus({ family, pos, dark, pathIds, redIds }) {
   const line = dark ? "#9ca3af" : "#6b7280";
-  const { unit, children } = family;
-  const cx = unit.x + unit.w / 2;
+  const { children } = family;
   // La descente part du point de jonction du couple (milieu de la hauteur),
-  // entre les deux cases ; pour un parent seul, du bas de sa case.
-  const yTop = unit.members.length === 2 ? unit.y + NODE_H / 2 : unit.y + NODE_H;
-  const yBus = unit.y + NODE_H + 22 + (family.busLevel || 0) * 20;
+  // entre les deux cases ; pour des parents dans des unités différentes ou
+  // un parent seul, du milieu du bas des cartes parentales. L'étage du bus
+  // est calculé dans la mise en page pour éviter les barres confondues.
+  const cx = family.originX;
+  const yTop = family.originY;
+  const yBus = family.busY;
   const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
   const xMin = Math.min(cx, ...childCenters);
   const xMax = Math.max(cx, ...childCenters);
   const familyOnPath = children.some((c) => pathIds.has(c.id));
+  const familyRed = children.some((c) => redIds.has(c.id));
   return html`
     <g fill="none">
-      <path d=${`M ${cx} ${yTop} V ${yBus}`} stroke=${familyOnPath ? "#e91e63" : line}
-            strokeWidth=${familyOnPath ? 5 : 1.6} />
+      <path d=${`M ${cx} ${yTop} V ${yBus}`}
+            stroke=${familyRed ? ANCESTOR_RED : familyOnPath ? "#e91e63" : line}
+            strokeWidth=${familyRed || familyOnPath ? 5 : 1.6} />
       ${xMax > xMin && html`
         <path d=${`M ${xMin} ${yBus} H ${xMax}`} stroke=${line} strokeWidth="1.6" />`}
-      ${children.filter((c) => pathIds.has(c.id)).map((c) => {
+      ${children.filter((c) => pathIds.has(c.id) || redIds.has(c.id)).map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
         return html`
           <path key=${"bar-" + c.id}
                 d=${`M ${Math.min(cx, x2)} ${yBus} H ${Math.max(cx, x2)}`}
-                stroke="#e91e63" strokeWidth="5" />`;
+                stroke=${redIds.has(c.id) ? ANCESTOR_RED : "#e91e63"} strokeWidth="5" />`;
       })}
       ${children.map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
         const y2 = pos[c.id].y;
         const onPath = pathIds.has(c.id);
-        const stroke = onPath ? "#e91e63" : line;
+        const red = redIds.has(c.id);
+        const stroke = red ? ANCESTOR_RED : onPath ? "#e91e63" : line;
         return html`
           <g key=${c.id}>
             <path d=${`M ${x2} ${yBus} V ${y2}`} stroke=${stroke}
-                  strokeWidth=${onPath ? 5 : 1.6}
+                  strokeWidth=${red || onPath ? 5 : 1.6}
                   strokeDasharray=${c.parentsUncertain ? "6 5" : "none"} />
             <path d=${`M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z`}
                   fill=${stroke} stroke="none" />
             ${c.parentsUncertain && html`
-              <text x=${x2 + 8} y=${yBus + 16} fontSize="15" fontWeight="700"
+              <text x=${x2 + 8} y=${y2 - 12} fontSize="15" fontWeight="700"
                     fill="#b97a0a" stroke="none">?</text>`}
           </g>`;
       })}
+    </g>`;
+}
+
+// Axe du temps à gauche de la fresque : graduations et étiquettes tous les
+// 25 ans. Il rend l'ordre chronologique lisible dans l'image exportée
+// comme à l'écran.
+function TimeAxis({ layout, dark }) {
+  const { axis } = layout;
+  const ticks = [];
+  for (let year = axis.startYear; year <= axis.endYear; year += 25) ticks.push(year);
+  const line = dark ? "#374151" : "#e5e7eb";
+  const text = dark ? "#9ca3af" : "#6b7280";
+  return html`
+    <g>
+      ${ticks.map((year) => {
+        const y = axis.top + (year - axis.startYear) * axis.pxPerYear;
+        return html`
+          <g key=${year}>
+            <line x1=${axis.gutter - 12} y1=${y} x2=${layout.width} y2=${y}
+                  stroke=${line} strokeWidth="1" />
+            <text x=${axis.gutter - 18} y=${y + 4} textAnchor="end"
+                  fontSize="12" fontWeight="600" fill=${text}>${year}</text>
+          </g>`;
+      })}
+    </g>`;
+}
+
+// Conjoint d'un remariage, hors unité commune : trait pointillé entre les
+// deux cartes, pour ne pas laisser la personne détachée de son conjoint.
+function SpouseLink({ link, pos, dark, directAncestor }) {
+  const a = pos[link.a], b = pos[link.b];
+  if (!a || !b) return null;
+  const x1 = a.x + NODE_W / 2, y1 = a.y + NODE_H / 2;
+  const x2 = b.x + NODE_W / 2, y2 = b.y + NODE_H / 2;
+  const stroke = directAncestor ? ANCESTOR_RED : dark ? "#9ca3af" : "#6b7280";
+  return html`
+    <g fill="none">
+      <path d=${`M ${x1} ${y1} C ${x1} ${(y1 + y2) / 2}, ${x2} ${(y1 + y2) / 2}, ${x2} ${y2}`}
+            stroke=${stroke} strokeWidth=${directAncestor ? 4 : 1.6} strokeDasharray="3 5" />
+      <circle cx=${(x1 + x2) / 2} cy=${(y1 + y2) / 2} r="4.5" fill=${stroke} stroke="none" />
     </g>`;
 }
 
@@ -264,6 +524,16 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, 
   const pathIds = useMemo(
     () => new Set(highlightId ? [highlightId, ...ancestorsOf(byId, highlightId)] : []),
     [highlightId, byId]
+  );
+  // Ancêtres directs de la personne sélectionnée : bord des cases et
+  // flèches de filiation en rouge, dans la fresque comme en vue focus.
+  const ancestorIds = useMemo(
+    () => (selectedId && byId[selectedId] ? ancestorsOf(byId, selectedId) : new Set()),
+    [selectedId, byId]
+  );
+  const redIds = useMemo(
+    () => new Set(selectedId ? [selectedId, ...ancestorIds] : []),
+    [selectedId, ancestorIds]
   );
   useEffect(() => { Tree.layout = layout; }, [layout]);
   return html`
@@ -276,14 +546,21 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, 
         <svg id="tree-svg" width=${layout.width} height=${layout.height}
              viewBox=${`0 0 ${layout.width} ${layout.height}`}
              fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+          <${TimeAxis} layout=${layout} dark=${dark} />
+          ${(layout.spouseLinks || []).map((link, i) => html`
+            <${SpouseLink} key=${"spouse-" + i} link=${link} pos=${layout.pos} dark=${dark}
+                           directAncestor=${ancestorIds.has(link.a) && ancestorIds.has(link.b)} />`)}
           ${layout.families.map((f, i) => html`
-            <${FamilyBus} key=${i} family=${f} pos=${layout.pos} dark=${dark} pathIds=${pathIds} />`)}
+            <${FamilyBus} key=${i} family=${f} pos=${layout.pos} dark=${dark}
+                          pathIds=${pathIds} redIds=${redIds} />`)}
           ${layout.units.filter((u) => u.members.length === 2).map((u, i) => html`
             <${CoupleLink} key=${i} unit=${u} pos=${layout.pos} dark=${dark}
-                           onPath=${pathIds.has(u.members[0].id) && pathIds.has(u.members[1].id)} />`)}
+                           onPath=${pathIds.has(u.members[0].id) && pathIds.has(u.members[1].id)}
+                           directAncestor=${ancestorIds.has(u.members[0].id) && ancestorIds.has(u.members[1].id)} />`)}
           ${data.persons.map((p) => html`
             <${PersonCard} key=${p.id} person=${p} x=${layout.pos[p.id].x} y=${layout.pos[p.id].y}
                            dark=${dark} onPath=${pathIds.has(p.id)} selected=${p.id === selectedId}
+                           directAncestor=${ancestorIds.has(p.id)}
                            certainty=${data.certaintyLevels[p.certainty]} onSelect=${onSelect} />`)}
         </svg>
       </div>
@@ -368,10 +645,10 @@ function SearchBar({ persons, onSearch, onClear, hasPath }) {
     </div>`;
 }
 
-function FocusCard({ person, data, onSelect, main }) {
+function FocusCard({ person, data, onSelect, main, directAncestor }) {
   const initials = person.name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   return html`
-    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "")}
+    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "") + (directAncestor ? " direct-ancestor" : "")}
             onClick=${() => onSelect(person.id)}>
       <span className="focus-avatar">${initials}</span>
       <span className="focus-text">
@@ -385,15 +662,16 @@ function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
   const person = byId[selectedId] || byId[HOME_ID] || data.persons[0];
   if (!person) return null;
-  const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
-                                                 onSelect=${onSelect} main=${main} />`;
+  const card = (p, main, directAncestor) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
+                                                 onSelect=${onSelect} main=${main}
+                                                 directAncestor=${directAncestor} />`;
   const labels = ["Parents", "Grands-parents", "Arrière-grands-parents"];
   const branch = (p, depth, seen) => {
     const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean)
       .filter((par) => !seen.has(par.id));
     return html`
       <li key=${p.id} className="tree-node">
-        ${card(p, depth === 0)}
+        ${card(p, depth === 0, depth > 0)}
         ${parents.length > 0 && depth < 3 && html`
           <div className="tree-label">${labels[depth]}</div>
           <ul className="tree-children">
@@ -409,7 +687,7 @@ function FocusView({ data, selectedId, onSelect }) {
       <p className="focus-hint">Ancêtres en haut, enfants en bas.</p>
       ${parents.length > 0 && html`
         <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
-        <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>
+        <div className="focus-row parents-row">${parents.map((par) => card(par, false, true))}</div>
         ${parents.map((par, i) => html`
           <section key=${par.id} className="side-section">
             <h3 className="focus-title">${i === 0 ? "Côté paternel" : "Côté maternel"} : ascendance de ${par.name}</h3>
@@ -511,7 +789,7 @@ function App() {
             if (!card) return;
             const r = card.getBoundingClientRect();
             const top = window.scrollY + r.top + r.height / 2
-              - window.innerHeight * 0.55;
+              - window.innerHeight * 0.62;
             window.scrollTo(0, Math.max(0, top));
           };
           requestAnimationFrame(() => requestAnimationFrame(bringCard));
